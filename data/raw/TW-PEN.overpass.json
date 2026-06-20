@@ -1,0 +1,2067 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.61.8 b1080abd",
+  "osm3s": {
+    "timestamp_osm_base": "2026-03-22T16:55:00Z",
+    "timestamp_areas_base": "2026-03-22T09:38:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 2990313506,
+      "lat": 23.1954283,
+      "lon": 119.4220089,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿婆肉粽",
+        "name:zh": "阿婆肉粽",
+        "name:zh-Hans": "阿婆肉粽",
+        "name:zh-Hant": "阿婆肉粽"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3869475161,
+      "lat": 23.1962498,
+      "lon": 119.421031,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "七美漁村餐廳",
+        "name:zh": "七美漁村餐廳",
+        "name:zh-Hans": "七美渔村餐厅",
+        "name:zh-Hant": "七美漁村餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4219753091,
+      "lat": 23.1961322,
+      "lon": 119.4219851,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "甜馨早餐店",
+        "name:zh": "甜馨早餐店",
+        "name:zh-Hans": "甜馨早餐店",
+        "name:zh-Hant": "甜馨早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10860031311,
+      "lat": 23.1963448,
+      "lon": 119.4208636,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "七美極品鹽水雞",
+        "name:zh": "七美極品鹽水雞",
+        "name:zh-Hans": "七美极品盐水鸡",
+        "name:zh-Hant": "七美極品鹽水雞"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10073042785,
+      "lat": 23.254703,
+      "lon": 119.6689953,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "福春豆花伯",
+        "name:zh": "福春豆花伯",
+        "name:zh-Hans": "福春豆花伯",
+        "name:zh-Hant": "福春豆花伯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470900393,
+      "lat": 23.5662147,
+      "lon": 119.4809098,
+      "tags": {
+        "amenity": "fast_food",
+        "level": "0",
+        "name": "滿拿炸粿",
+        "name:zh": "滿拿炸粿",
+        "name:zh-Hans": "满拿炸粿",
+        "name:zh-Hant": "滿拿炸粿",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9849273856,
+      "lat": 23.5646483,
+      "lon": 119.4795245,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "外垵刈包 福氣早餐店",
+        "name:zh": "外垵刈包 福氣早餐店",
+        "name:zh-Hans": "外垵刈包 福气早餐店",
+        "name:zh-Hant": "外垵刈包 福氣早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9849297818,
+      "lat": 23.5646997,
+      "lon": 119.4818367,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "麗敏の店",
+        "name:zh": "麗敏の店",
+        "name:zh-Hans": "丽敏の店",
+        "name:zh-Hant": "麗敏の店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9849297819,
+      "lat": 23.5646089,
+      "lon": 119.4828082,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "海村川味活海鮮",
+        "name:zh": "海村川味活海鮮",
+        "name:zh-Hans": "海村川味活海鲜",
+        "name:zh-Hant": "海村川味活海鮮"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9849297843,
+      "lat": 23.5644038,
+      "lon": 119.4831858,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "漁村川菜活海鮮",
+        "name:zh": "漁村川菜活海鮮",
+        "name:zh-Hans": "渔村川菜活海鲜",
+        "name:zh-Hant": "漁村川菜活海鮮"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9900871082,
+      "lat": 23.564737,
+      "lon": 119.4795283,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "三山商號功夫刈包",
+        "name:zh": "三山商號功夫刈包",
+        "name:zh-Hans": "三山商号功夫刈包",
+        "name:zh-Hant": "三山商號功夫刈包"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470900490,
+      "lat": 23.5974542,
+      "lon": 119.5057206,
+      "tags": {
+        "level": "0",
+        "name": "自造興",
+        "name:zh": "自造興",
+        "name:zh-Hans": "自造兴",
+        "name:zh-Hant": "自造興",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470903989,
+      "lat": 23.6015997,
+      "lon": 119.5102116,
+      "tags": {
+        "amenity": "cafe",
+        "level": "0",
+        "name": "咖啡廳",
+        "name:zh": "咖啡廳v",
+        "name:zh-Hans": "咖啡馆",
+        "name:zh-Hant": "咖啡廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13204376963,
+      "lat": 23.5950086,
+      "lon": 119.5168358,
+      "tags": {
+        "amenity": "ice_cream",
+        "name": "Dagoya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470940792,
+      "lat": 23.6023389,
+      "lon": 119.5186207,
+      "tags": {
+        "amenity": "cafe",
+        "level": "0",
+        "name": "牧羊人咖啡館",
+        "name:zh": "牧羊人咖啡館",
+        "name:zh-Hans": "牧羊人咖啡馆",
+        "name:zh-Hant": "牧羊人咖啡館",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843502387,
+      "lat": 23.6532704,
+      "lon": 119.5176725,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿虹の店",
+        "name:zh": "阿虹の店",
+        "name:zh-Hans": "阿虹の店",
+        "name:zh-Hant": "阿虹の店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843502389,
+      "lat": 23.6529008,
+      "lon": 119.5172632,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "阿挺海鮮小吃部",
+        "name:zh": "阿挺海鮮小吃部",
+        "name:zh-Hans": "阿挺海鲜小吃部",
+        "name:zh-Hant": "阿挺海鮮小吃部"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843502785,
+      "lat": 23.6531854,
+      "lon": 119.5174644,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "小萍の店",
+        "name:zh": "小萍の店",
+        "name:zh-Hans": "小萍の店",
+        "name:zh-Hant": "小萍の店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843502786,
+      "lat": 23.6534934,
+      "lon": 119.5177144,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "秀鳳姐の店",
+        "name:zh": "秀鳳姐の店",
+        "name:zh-Hans": "秀凤姐の店",
+        "name:zh-Hant": "秀鳳姐の店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13206227513,
+      "lat": 23.5241948,
+      "lon": 119.5988027,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "澎湖小卷麵館",
+        "name:zh": "澎湖小卷麵館",
+        "name:zh-Hans": "澎湖小卷面馆",
+        "name:zh-Hant": "澎湖小卷麵館",
+        "opening_hours": "Mo-Su 10:00-15:00,16:30-20:00+"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4191831201,
+      "lat": 23.5547315,
+      "lon": 119.6382492,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10101235413,
+      "lat": 23.5633948,
+      "lon": 119.5649307,
+      "tags": {
+        "amenity": "cafe",
+        "name": "壹咖啡",
+        "name:zh": "壹咖啡",
+        "name:zh-Hans": "壹咖啡",
+        "name:zh-Hant": "壹咖啡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3665944279,
+      "lat": 23.5647819,
+      "lon": 119.5654303,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市中正路20號",
+        "addr:housenumber": "20",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "中正路",
+        "name": "媽宮",
+        "name:zh": "媽宮",
+        "name:zh-Hans": "妈宫",
+        "name:zh-Hant": "媽宮",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3665944282,
+      "lat": 23.5639981,
+      "lon": 119.5648372,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市惠安路20號",
+        "addr:housenumber": "20",
+        "addr:province": "台灣省",
+        "addr:street": "惠安路",
+        "name": "御品家",
+        "name:zh": "御品家",
+        "name:zh-Hans": "御品家",
+        "name:zh-Hant": "御品家",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3665944285,
+      "lat": 23.5655649,
+      "lon": 119.5650618,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市仁愛路42號",
+        "addr:housenumber": "42",
+        "addr:place": "澎湖縣",
+        "addr:province": "台灣省",
+        "addr:street": "仁愛路",
+        "name": "源利軒黑糖糕老店",
+        "name:zh": "源利軒黑糖糕老店",
+        "name:zh-Hans": "源利轩黑糖糕老店",
+        "name:zh-Hant": "源利軒黑糖糕老店",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3665944287,
+      "lat": 23.5660682,
+      "lon": 119.5685402,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市民福路32號",
+        "addr:housenumber": "32",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "民福路",
+        "amenity": "ice_cream",
+        "name": "王冠嫩仙草",
+        "name:zh": "王冠嫩仙草",
+        "name:zh-Hans": "王冠嫩仙草",
+        "name:zh-Hant": "王冠嫩仙草",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "phone": "+886 6 926 0356"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4106961789,
+      "lat": 23.5648216,
+      "lon": 119.5644877,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市惠民路71號",
+        "addr:housenumber": "71",
+        "addr:province": "台灣省",
+        "addr:street": "惠民路",
+        "amenity": "cafe",
+        "name": "夏至23.5攝影文創咖啡",
+        "name:zh": "夏至23.5攝影文創咖啡",
+        "name:zh-Hans": "夏至23.5摄影文创咖啡",
+        "name:zh-Hant": "夏至23.5攝影文創咖啡",
+        "phone": "+886 6 926 9220"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5840929685,
+      "lat": 23.566253,
+      "lon": 119.5652371,
+      "tags": {
+        "name": "蔬脆蛋餅",
+        "name:zh": "蔬脆蛋餅",
+        "name:zh-Hans": "蔬脆蛋饼",
+        "name:zh-Hant": "蔬脆蛋餅",
+        "shop": "confectionery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5840929686,
+      "lat": 23.5660287,
+      "lon": 119.5664634,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "廟前燒肉飯",
+        "name:zh": "廟前燒肉飯",
+        "name:zh-Hans": "庙前烧肉饭",
+        "name:zh-Hant": "廟前燒肉飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5841690385,
+      "lat": 23.5671391,
+      "lon": 119.5646085,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市中興路73號",
+        "addr:housenumber": "73",
+        "addr:province": "台灣省",
+        "addr:street": "中興路",
+        "amenity": "restaurant",
+        "name": "福牡蠣屋",
+        "name:zh": "福牡蠣屋",
+        "name:zh-Hans": "福牡蛎屋",
+        "name:zh-Hant": "福牡蠣屋",
+        "phone": "+886 6 926 2270"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5841741585,
+      "lat": 23.5654957,
+      "lon": 119.5639915,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "四海日式串燒",
+        "name:zh": "四海日式串燒",
+        "name:zh-Hans": "四海日式串烧",
+        "name:zh-Hant": "四海日式串燒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5841741586,
+      "lat": 23.5656284,
+      "lon": 119.5640057,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿豹香腸",
+        "name:zh": "阿豹香腸",
+        "name:zh-Hans": "阿豹香肠",
+        "name:zh-Hant": "阿豹香腸"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5841759085,
+      "lat": 23.5654094,
+      "lon": 119.564029,
+      "tags": {
+        "amenity": "bar",
+        "name": "魚市場",
+        "name:en": "Fish Market",
+        "name:zh": "魚市場",
+        "name:zh-Hans": "鱼市场",
+        "name:zh-Hant": "魚市場"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5841766785,
+      "lat": 23.5656274,
+      "lon": 119.5647943,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "鮮食堂",
+        "name:zh": "鮮食堂",
+        "name:zh-Hans": "鲜食堂",
+        "name:zh-Hant": "鮮食堂",
+        "phone": "+886 6 926 7843"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843830685,
+      "lat": 23.5650731,
+      "lon": 119.5671826,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "海之味",
+        "name:zh": "海之味",
+        "name:zh-Hans": "海之味",
+        "name:zh-Hant": "海之味"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843830885,
+      "lat": 23.5651103,
+      "lon": 119.5670924,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "永春小館",
+        "name:zh": "永春小館",
+        "name:zh-Hans": "永春小馆",
+        "name:zh-Hant": "永春小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843868787,
+      "lat": 23.5659508,
+      "lon": 119.5683601,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "富園小吃 (百元海鮮)",
+        "name:zh": "富園小吃 (百元海鮮)",
+        "name:zh-Hans": "富园小吃 (百元海鲜)",
+        "name:zh-Hant": "富園小吃 (百元海鮮)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843935086,
+      "lat": 23.5651529,
+      "lon": 119.5673213,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "teppanyaki",
+        "name": "一級棒鐵板燒",
+        "name:zh": "一級棒鐵板燒",
+        "name:zh-Hans": "一级棒铁板烧",
+        "name:zh-Hant": "一級棒鐵板燒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5847487086,
+      "lat": 23.5685867,
+      "lon": 119.5672979,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市文康街48號",
+        "addr:housenumber": "48",
+        "addr:province": "台灣省",
+        "addr:street": "文康街",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "益豐豆漿店",
+        "name:zh": "益豐豆漿店",
+        "name:zh-Hans": "益丰豆浆店",
+        "name:zh-Hant": "益豐豆漿店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5847492985,
+      "lat": 23.5679606,
+      "lon": 119.5670658,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "香亭魠魚羮",
+        "name:zh": "香亭魠魚羮",
+        "name:zh-Hans": "香亭魠鱼羮",
+        "name:zh-Hant": "香亭魠魚羮"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5847492986,
+      "lat": 23.5683755,
+      "lon": 119.567266,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "北新橋牛雜湯",
+        "name:zh": "北新橋牛雜湯",
+        "name:zh-Hans": "Běi xīnqiáo niú zá tāng 6 / 5,000 北新桥牛杂汤",
+        "name:zh-Hant": "北新橋牛雜湯",
+        "opening_hours": "Mo-Su 05:00-11:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6436549085,
+      "lat": 23.5684722,
+      "lon": 119.5671533,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市文康街37-1號",
+        "addr:housenumber": "37-1",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "文康街",
+        "amenity": "fast_food",
+        "cuisine": "breakfast;asian",
+        "name": "鐘記燒餅",
+        "name:zh": "鐘記燒餅",
+        "name:zh-Hans": "钟记烧饼",
+        "name:zh-Hant": "鐘記燒餅",
+        "opening_hours": "Mo-Su 07:00-10:30",
+        "phone": "+886 6 926 0700"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6436549086,
+      "lat": 23.5642572,
+      "lon": 119.5646631,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市中央街6號",
+        "addr:housenumber": "6",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "中央街",
+        "amenity": "cafe",
+        "name": "麗洋手作伴手禮",
+        "name:zh": "麗洋手作伴手禮",
+        "name:zh-Hans": "丽洋手作伴手礼",
+        "name:zh-Hant": "麗洋手作伴手禮",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "phone": "+886 6 926 7707"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6436608185,
+      "lat": 23.5651869,
+      "lon": 119.5650117,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市中央街42號",
+        "addr:housenumber": "42",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "中央街",
+        "amenity": "fast_food",
+        "name": "乾益堂藥膳蛋",
+        "name:zh": "乾益堂藥膳蛋",
+        "name:zh-Hans": "干益堂药膳蛋",
+        "name:zh-Hant": "乾益堂藥膳蛋",
+        "opening_hours": "Mo-Su 09:00-19:30",
+        "phone": "+886 6 927 2489"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6451385392,
+      "lat": 23.5660739,
+      "lon": 119.5647975,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市中正路七巷5號",
+        "addr:housenumber": "5",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "中正路七巷",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "deli;local",
+        "name": "馬路益燒肉飯",
+        "name:zh": "馬路益燒肉飯",
+        "name:zh-Hans": "马路益烧肉饭",
+        "name:zh-Hant": "馬路益燒肉飯",
+        "opening_hours": "Mo-Su 11:00-14:00, 16:30-22:00",
+        "payment:credit_cards": "no",
+        "payment:debit_cards": "no",
+        "phone": "+886 6 926 2996",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6912087185,
+      "lat": 23.566232,
+      "lon": 119.5690989,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市海埔路27號",
+        "addr:housenumber": "27",
+        "addr:province": "台灣省",
+        "addr:street": "海埔路",
+        "amenity": "restaurant",
+        "cuisine": "fish",
+        "name": "澎湖印地安平價活海鮮餐廳",
+        "name:en": "Yin Di An Fish Restaurant",
+        "name:zh": "澎湖印地安平價活海鮮餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7120029438,
+      "lat": 23.565719,
+      "lon": 119.5649506,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "88041澎湖縣馬公市長安里仁愛路46號",
+        "addr:housenumber": "46",
+        "addr:place": "長安里",
+        "addr:postcode": "88041",
+        "addr:province": "台灣省",
+        "addr:street": "仁愛路",
+        "facebook": "https://www.facebook.com/humamiskitchen/",
+        "fax": "+886-6-9262189",
+        "name": "胡媽媽的灶腳",
+        "name:zh": "胡媽媽的灶腳",
+        "name:zh-Hans": "胡妈妈的灶脚",
+        "name:zh-Hant": "胡媽媽的灶腳",
+        "phone": "+886-6-9261866",
+        "shop": "deli",
+        "website": "https://www.humamiskitchen.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532024,
+      "lat": 23.5685415,
+      "lon": 119.5695368,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "小阿姨平價快炒",
+        "name:zh": "小阿姨平價快炒",
+        "name:zh-Hans": "小阿姨平价快炒",
+        "name:zh-Hant": "小阿姨平價快炒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532025,
+      "lat": 23.5686614,
+      "lon": 119.5693528,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "銘饗美式牛排",
+        "name:zh": "銘饗美式牛排",
+        "name:zh-Hans": "铭飨美式牛排",
+        "name:zh-Hant": "銘饗美式牛排"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532026,
+      "lat": 23.5688126,
+      "lon": 119.5692817,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "義慈熱炒",
+        "name:zh": "義慈熱炒",
+        "name:zh-Hans": "义慈热炒",
+        "name:zh-Hant": "義慈熱炒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532027,
+      "lat": 23.5696219,
+      "lon": 119.570066,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "好好丸手工肉丸",
+        "name:zh": "好好丸手工肉丸",
+        "name:zh-Hans": "好好丸手工肉丸",
+        "name:zh-Hant": "好好丸手工肉丸"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532028,
+      "lat": 23.5696859,
+      "lon": 119.5701689,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "烘丼50",
+        "name:zh": "烘丼50",
+        "name:zh-Hans": "烘丼50",
+        "name:zh-Hant": "烘丼50"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8625167217,
+      "lat": 23.5661552,
+      "lon": 119.5677981,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "老家餡餅",
+        "name:zh": "老家餡餅",
+        "name:zh-Hans": "老家馅饼",
+        "name:zh-Hant": "老家餡餅"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8625650217,
+      "lat": 23.565951,
+      "lon": 119.5651673,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "馬路益燒肉飯",
+        "name:zh": "馬路益燒肉飯",
+        "name:zh-Hans": "马路益烧肉饭",
+        "name:zh-Hant": "馬路益燒肉飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8661870559,
+      "lat": 23.5671072,
+      "lon": 119.5648524,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市中興路67號",
+        "addr:housenumber": "67",
+        "addr:place": "長安里",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "中興路",
+        "amenity": "cafe",
+        "cuisine": "tea_shop",
+        "name": "萬波島嶼紅茶澎湖店",
+        "name:zh": "萬波島嶼紅茶澎湖店",
+        "name:zh-Hans": "万波岛屿红茶澎湖店",
+        "name:zh-Hant": "萬波島嶼紅茶澎湖店",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "phone": "+886 6 926 7168",
+        "website": "https://www.facebook.com/%E8%90%AC%E6%B3%A2%E5%B3%B6%E5%B6%BC%E7%B4%85%E8%8C%B6%E6%BE%8E%E6%B9%96%E5%BA%97Wanpo-Tea-Shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8661870560,
+      "lat": 23.5672903,
+      "lon": 119.5647843,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "郵局蔥油餅",
+        "name:zh": "郵局蔥油餅",
+        "name:zh-Hans": "邮局葱油饼",
+        "name:zh-Hant": "郵局蔥油餅"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11252135441,
+      "lat": 23.5656124,
+      "lon": 119.5649296,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Louisa Café",
+        "name:en": "Louisa Café"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12425158902,
+      "lat": 23.5677203,
+      "lon": 119.5680995,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市中華路7號",
+        "addr:housenumber": "7",
+        "addr:province": "台灣省",
+        "addr:street": "中華路",
+        "amenity": "ice_cream",
+        "name": "紫玉仙草",
+        "phone": "+886 6 921 8423"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13110241401,
+      "lat": 23.5665173,
+      "lon": 119.5656946,
+      "tags": {
+        "amenity": "bar",
+        "name": "重慶街",
+        "name:en": "Island Made",
+        "name:zh": "重慶街",
+        "name:zh-Hans": "重庆街",
+        "name:zh-Hant": "重慶街"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13110280501,
+      "lat": 23.564894,
+      "lon": 119.5652616,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "fish;seafood",
+        "name": "All Fresh",
+        "name:en": "All Fresh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13110385601,
+      "lat": 23.5663806,
+      "lon": 119.5639458,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "cake",
+        "name": "Kheh-Thiann",
+        "name:en": "Kheh-Thiann",
+        "opening_hours": "Mo-Su 14:00-00:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13111265470,
+      "lat": 23.5663501,
+      "lon": 119.5655238,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "麥當勞",
+        "brand:en": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "brand:zh": "麥當勞",
+        "brand:zh-Hant": "麥當勞",
+        "cuisine": "burger",
+        "drive_through": "no",
+        "name": "麥當勞",
+        "name:en": "McDonald's",
+        "name:zh": "麥當勞",
+        "name:zh-Hant": "麥當勞",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13112287801,
+      "lat": 23.5664053,
+      "lon": 119.5691921,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "fish;seafood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13112287901,
+      "lat": 23.5670668,
+      "lon": 119.5682148,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "可不可熟成紅茶",
+        "brand:en": "Kebuke",
+        "brand:wikidata": "Q45572389",
+        "brand:zh": "可不可熟成紅茶",
+        "cuisine": "bubble_tea",
+        "name": "可不可熟成紅茶",
+        "name:en": "Kebuke",
+        "name:zh": "可不可熟成紅茶",
+        "short_name": "可不可",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13114343501,
+      "lat": 23.5675755,
+      "lon": 119.5680897,
+      "tags": {
+        "amenity": "bar",
+        "name": "弗洛伊得",
+        "name:en": "Freud"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13114587401,
+      "lat": 23.5673568,
+      "lon": 119.567814,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "tea",
+        "name": "The Wave House",
+        "name:en": "The Wave House"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13114587403,
+      "lat": 23.5673094,
+      "lon": 119.5653637,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13115663502,
+      "lat": 23.5684761,
+      "lon": 119.5693714,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "fish"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13115675902,
+      "lat": 23.5696491,
+      "lon": 119.5701226,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "cake;coffee_shop",
+        "name": "Nikoni",
+        "name:en": "Nikoni",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780515253,
+      "lat": 23.5692704,
+      "lon": 119.5727988,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿東海鮮餐廳",
+        "name:zh": "阿東海鮮餐廳",
+        "name:zh-Hans": "阿东海鲜餐厅",
+        "name:zh-Hant": "阿東海鮮餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780515258,
+      "lat": 23.5687727,
+      "lon": 119.5759246,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "皇家海洋商務旅館",
+        "name:zh": "皇家海洋商務旅館",
+        "name:zh-Hans": "皇家海洋商务旅馆",
+        "name:zh-Hant": "皇家海洋商務旅館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780515259,
+      "lat": 23.568319,
+      "lon": 119.5755883,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "星光港灣BBQ4",
+        "name:zh": "星光港灣BBQ4",
+        "name:zh-Hans": "星光港湾BBQ4",
+        "name:zh-Hant": "星光港灣BBQ4"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780515260,
+      "lat": 23.5682625,
+      "lon": 119.5758364,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "宜客樂海港百匯自助餐廳",
+        "name:zh": "宜客樂海港百匯自助餐廳",
+        "name:zh-Hans": "宜客乐海港百汇自助餐厅",
+        "name:zh-Hant": "宜客樂海港百匯自助餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780515261,
+      "lat": 23.5681924,
+      "lon": 119.5760281,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "聚味軒海鮮中餐廳",
+        "name:zh": "聚味軒海鮮中餐廳",
+        "name:zh-Hans": "聚味轩海鲜中餐厅",
+        "name:zh-Hant": "聚味軒海鮮中餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780515262,
+      "lat": 23.5679921,
+      "lon": 119.5758089,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "藍洞Apatite",
+        "name:zh": "藍洞Apatite",
+        "name:zh-Hans": "蓝洞Apatite",
+        "name:zh-Hant": "藍洞Apatite"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780516734,
+      "lat": 23.569343,
+      "lon": 119.5715971,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "上揚早餐",
+        "name:zh": "上揚早餐",
+        "name:zh-Hans": "上扬早餐",
+        "name:zh-Hant": "上揚早餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532023,
+      "lat": 23.5690525,
+      "lon": 119.5706691,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "幀記碳烤",
+        "name:zh": "幀記碳烤",
+        "name:zh-Hans": "帧记碳烤",
+        "name:zh-Hant": "幀記碳烤"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7780532029,
+      "lat": 23.5699539,
+      "lon": 119.5708012,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "利樂拉精緻早餐城",
+        "name:zh": "利樂拉精緻早餐城",
+        "name:zh-Hans": "利乐拉精致早餐城",
+        "name:zh-Hant": "利樂拉精緻早餐城"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4809205624,
+      "lat": 23.5613093,
+      "lon": 119.5800889,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市文安路65號",
+        "addr:housenumber": "65",
+        "addr:province": "台灣省",
+        "addr:street": "文安路",
+        "name": "媽宮黑糖糕",
+        "name:en": "Magung",
+        "name:zh": "媽宮黑糖糕",
+        "shop": "confectionery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6451386487,
+      "lat": 23.5643075,
+      "lon": 119.586734,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市新店路4之2號",
+        "addr:housenumber": "4之2",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "新店路",
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "花干菜人文懷舊餐廳",
+        "name:zh": "花干菜人文懷舊餐廳",
+        "name:zh-Hans": "花干菜人文怀旧餐厅",
+        "name:zh-Hant": "花干菜人文懷舊餐廳",
+        "opening_hours": "Mo-Su 11:00-14:00, 17:00-21:00",
+        "phone": "+886 6 921 3695"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313692,
+      "lat": 23.564648,
+      "lon": 119.585176,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市西文澳11之8號",
+        "addr:housenumber": "11之8",
+        "addr:place": "西文澳",
+        "addr:province": "台灣省",
+        "amenity": "fast_food",
+        "branch": "馬公文澳店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 6 921 6659",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5760222725,
+      "lat": 23.5748715,
+      "lon": 119.5676057,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "鳳姐碳烤店",
+        "name:zh": "鳳姐碳烤店",
+        "name:zh-Hans": "凤姐碳烤店",
+        "name:zh-Hant": "鳳姐碳烤店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6451385391,
+      "lat": 23.5725302,
+      "lon": 119.5667008,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市民族路88號",
+        "addr:housenumber": "88",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "民族路",
+        "amenity": "restaurant",
+        "cuisine": "seafood;barbecue;local",
+        "name": "澎湖大姐自助碳烤廣場",
+        "name:zh": "澎湖大姐自助碳烤廣場",
+        "name:zh-Hans": "澎湖大姐自助碳烤广场",
+        "name:zh-Hant": "澎湖大姐自助碳烤廣場",
+        "opening_hours": "Mo-Su 17:00-00:00",
+        "phone": "+886 985 831 333"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4184653297,
+      "lat": 23.5719426,
+      "lon": 119.5719702,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "鍾記燒餅",
+        "name:zh": "鍾記燒餅",
+        "name:zh-Hans": "钟记烧饼",
+        "name:zh-Hant": "鍾記燒餅"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843984991,
+      "lat": 23.57523,
+      "lon": 119.5743174,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市光復路277號",
+        "addr:housenumber": "277",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "光復路",
+        "amenity": "restaurant",
+        "name": "文康滷菜",
+        "name:zh": "文康滷菜",
+        "name:zh-Hans": "文康卤菜",
+        "name:zh-Hant": "文康滷菜",
+        "opening_hours": "Mo-Su 17:00-23:00",
+        "phone": "+886 6 926 2222"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7095938259,
+      "lat": 23.5722513,
+      "lon": 119.572615,
+      "tags": {
+        "name": "阿亮香雞排馬公店",
+        "name:zh": "阿亮香雞排馬公店",
+        "name:zh-Hans": "阿亮香鸡排马公店",
+        "name:zh-Hant": "阿亮香雞排馬公店",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313452,
+      "lat": 23.572586,
+      "lon": 119.575312,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市陽明路21號",
+        "addr:housenumber": "21",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "陽明路",
+        "amenity": "fast_food",
+        "branch": "澎湖馬公店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 6 927 1900",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6436548785,
+      "lat": 23.5743902,
+      "lon": 119.5779598,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "880澎湖縣馬公市三多路75-2號",
+        "addr:housenumber": "75-2",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "三多路",
+        "amenity": "fast_food",
+        "name": "三哥雞排",
+        "name:zh": "三哥雞排",
+        "name:zh-Hans": "三哥鸡排",
+        "name:zh-Hant": "三哥雞排",
+        "opening_hours": "Mo-Su 15:30-21:00",
+        "phone": "+886 6 927 5669"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4191727341,
+      "lat": 23.5644775,
+      "lon": 119.6351898,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3679155052,
+      "lat": 23.5846406,
+      "lon": 119.6593382,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "beef_noodle",
+        "name": "老菜牛肉麵",
+        "name:zh": "老菜牛肉麵",
+        "name:zh-Hans": "老菜牛肉面",
+        "name:zh-Hant": "老菜牛肉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12896536301,
+      "lat": 23.5849835,
+      "lon": 119.6597892,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "湖西鄉",
+        "addr:full": "885澎湖縣湖西鄉湖西村141-1號",
+        "addr:housenumber": "141-1",
+        "addr:postcode": "885",
+        "addr:province": "台灣省",
+        "addr:street": "湖西村",
+        "amenity": "restaurant",
+        "name": "湖西小館 （台南擔仔麵）",
+        "name:zh": "湖西小館 （台南擔仔麵）",
+        "name:zh-Hans": "湖西小馆 （台南担仔面）",
+        "name:zh-Hant": "湖西小館 （台南擔仔麵）",
+        "opening_hours": "We-Mo 10:00-14:00, 17:00-20:00",
+        "phone": "+886 6 992 3729"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4191890998,
+      "lat": 23.6391196,
+      "lon": 119.5414532,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4191937552,
+      "lat": 23.6584405,
+      "lon": 119.5549086,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470788993,
+      "lat": 23.6572608,
+      "lon": 119.555345,
+      "tags": {
+        "amenity": "ice_cream",
+        "level": "0",
+        "name": "易家",
+        "name:zh": "易家",
+        "name:zh-Hans": "易家",
+        "name:zh-Hant": "易家",
+        "outdoor_seating": "no",
+        "takeaway": "yes",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843502385,
+      "lat": 23.6567401,
+      "lon": 119.5574949,
+      "tags": {
+        "amenity": "ice_cream",
+        "name": "阿姨仙人掌冰",
+        "name:zh": "阿姨仙人掌冰",
+        "name:zh-Hans": "阿姨仙人掌冰",
+        "name:zh-Hant": "阿姨仙人掌冰"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5843502386,
+      "lat": 23.6566204,
+      "lon": 119.557381,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "彩韻榕園",
+        "name:zh": "彩韻榕園",
+        "name:zh-Hans": "彩韵榕园",
+        "name:zh-Hant": "彩韻榕園"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6436548586,
+      "lat": 23.6323504,
+      "lon": 119.5985331,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "白沙鄉",
+        "addr:full": "88402澎湖縣白沙鄉講美村122號之1號",
+        "addr:housenumber": "122號之1",
+        "addr:place": "講美村",
+        "addr:postcode": "88402",
+        "addr:province": "台灣省",
+        "amenity": "fast_food",
+        "cuisine": "asian",
+        "name": "海鮮炸粿",
+        "name:zh": "海鮮炸粿",
+        "name:zh-Hans": "海鲜炸粿",
+        "name:zh-Hant": "海鮮炸粿",
+        "opening_hours": "Mo-Su 13:00-17:45",
+        "phone": "+886 918 133 630"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6690306787,
+      "lat": 23.6483772,
+      "lon": 119.5994688,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodles;local",
+        "internet_access": "wlan",
+        "name": "將軍餅休息站",
+        "name:zh": "將軍餅休息站",
+        "name:zh-Hans": "将军饼休息站",
+        "name:zh-Hant": "將軍餅休息站",
+        "opening_hours": "Mo-Su 09:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11261727260,
+      "lat": 23.6470541,
+      "lon": 119.6325825,
+      "tags": {
+        "amenity": "restaurant",
+        "description": "https://drive.google.com/file/d/13yNNKbpUEgcPrziAr8dDqF-6WkKkRVlG/view?usp=share_link",
+        "name": "村莊-打章魚"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13111684601,
+      "lat": 23.6619824,
+      "lon": 119.5704643,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "cake;tea",
+        "name": "逸茶嶼",
+        "name:en": "Yicha.Yu",
+        "name:zh": "逸茶嶼",
+        "name:zh-Hans": "逸茶屿",
+        "name:zh-Hant": "逸茶嶼",
+        "opening_hours": "Mo-Su 10:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12894609201,
+      "lat": 23.6608891,
+      "lon": 119.6590556,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "白沙鄉",
+        "addr:full": "884澎湖縣白沙鄉鳥嶼17號",
+        "addr:housenumber": "17",
+        "addr:postcode": "884",
+        "addr:province": "台灣省",
+        "addr:street": "鳥嶼",
+        "amenity": "ice_cream",
+        "name": "傳統豆花冰",
+        "name:en": "Traditional Beancurd Shaved Ice",
+        "name:zh": "傳統豆花冰",
+        "name:zh-Hans": "传统豆花冰",
+        "name:zh-Hant": "傳統豆花冰",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "phone": "+886 6 9916229"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4741586514,
+      "lat": 23.7393032,
+      "lon": 119.6088506,
+      "tags": {
+        "amenity": "ice_cream",
+        "name": "香香冰店",
+        "name:zh": "香香冰店",
+        "name:zh-Hans": "香香冰店",
+        "name:zh-Hant": "香香冰店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4741586518,
+      "lat": 23.7395999,
+      "lon": 119.609372,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "白沙鄉",
+        "addr:full": "澎湖縣白沙鄉吉貝村20鄰吉貝182號之5",
+        "addr:hamlet": "吉貝村",
+        "addr:housenumber": "182",
+        "addr:neighbourhood": "20",
+        "addr:place": "吉貝",
+        "addr:province": "台灣省",
+        "addr:unit": "5",
+        "amenity": "ice_cream",
+        "name": "戀戀海豚灣",
+        "name:zh": "戀戀海豚灣",
+        "name:zh-Hans": "恋恋海豚湾",
+        "name:zh-Hant": "戀戀海豚灣"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4741586520,
+      "lat": 23.7395032,
+      "lon": 119.6092338,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "白沙鄉",
+        "addr:full": "澎湖縣白沙鄉吉貝村20鄰吉貝182號之7",
+        "addr:hamlet": "吉貝村",
+        "addr:housenumber": "182",
+        "addr:neighbourhood": "20",
+        "addr:place": "吉貝",
+        "addr:province": "台灣省",
+        "addr:unit": "7",
+        "amenity": "restaurant",
+        "name": "紅毛港小吃部",
+        "name:zh": "紅毛港小吃部",
+        "name:zh-Hans": "红毛港小吃部",
+        "name:zh-Hant": "紅毛港小吃部"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4741588437,
+      "lat": 23.7389896,
+      "lon": 119.6079084,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "盛發小吃店",
+        "name:zh": "盛發小吃店",
+        "name:zh-Hans": "盛发小吃店",
+        "name:zh-Hant": "盛發小吃店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4739915466,
+      "lat": 23.7418483,
+      "lon": 119.6129624,
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "白沙鄉",
+        "addr:full": "澎湖縣白沙鄉吉貝村9鄰吉貝2號之4",
+        "addr:hamlet": "吉貝村",
+        "addr:housenumber": "2",
+        "addr:neighbourhood": "9",
+        "addr:place": "吉貝",
+        "addr:province": "台灣省",
+        "addr:unit": "4",
+        "amenity": "restaurant",
+        "name": "鳳嬌姊小吃部",
+        "name:zh": "鳳嬌姊小吃部",
+        "name:zh-Hans": "凤娇姊小吃部",
+        "name:zh-Hant": "鳳嬌姊小吃部"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1167657392,
+      "center": {
+        "lat": 23.1995419,
+        "lon": 119.4232113
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "越南大骨湯麵",
+        "name:zh": "越南大骨湯麵",
+        "name:zh-Hans": "越南大骨汤面",
+        "name:zh-Hant": "越南大骨湯麵"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056648904,
+      "center": {
+        "lat": 23.3603733,
+        "lon": 119.5079351
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "潭門港小吃部 自助餐",
+        "name:zh": "潭門港小吃部 自助餐",
+        "name:zh-Hans": "潭门港小吃部 自助餐",
+        "name:zh-Hant": "潭門港小吃部 自助餐"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056642840,
+      "center": {
+        "lat": 23.3562649,
+        "lon": 119.5033933
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "沙灘體驗屋",
+        "name:zh": "沙灘體驗屋",
+        "name:zh-Hans": "沙滩体验屋",
+        "name:zh-Hant": "沙灘體驗屋"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056642975,
+      "center": {
+        "lat": 23.3562205,
+        "lon": 119.4999088
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "望安民宿小吃部",
+        "name:zh": "望安民宿小吃部",
+        "name:zh-Hans": "望安民宿小吃部",
+        "name:zh-Hant": "望安民宿小吃部"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056651174,
+      "center": {
+        "lat": 23.3722047,
+        "lon": 119.4966077
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "站長咖啡",
+        "name:zh": "站長咖啡",
+        "name:zh-Hans": "站长咖啡",
+        "name:zh-Hant": "站長咖啡"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056648903,
+      "center": {
+        "lat": 23.3614392,
+        "lon": 119.5074645
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "仙人掌冷飲店、租車",
+        "name:zh": "仙人掌冷飲店、租車",
+        "name:zh-Hans": "仙人掌冷饮店、租车",
+        "name:zh-Hant": "仙人掌冷飲店、租車"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1056612048,
+      "center": {
+        "lat": 23.2548504,
+        "lon": 119.6688229
+      },
+      "tags": {
+        "amenity": "ice_cream",
+        "building": "yes",
+        "name": "東吉冰厝",
+        "name:zh": "東吉冰厝",
+        "name:zh-Hans": "东吉冰厝",
+        "name:zh-Hant": "東吉冰厝"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1100625541,
+      "center": {
+        "lat": 23.2546712,
+        "lon": 119.6690775
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "福春豆花伯",
+        "name:zh": "福春豆花伯",
+        "name:zh-Hans": "福春豆花伯",
+        "name:zh-Hant": "福春豆花伯"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1077575370,
+      "center": {
+        "lat": 23.5646487,
+        "lon": 119.4827896
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "海村川味活海鮮",
+        "name:zh": "海村川味活海鮮",
+        "name:zh-Hans": "海村川味活海鲜",
+        "name:zh-Hant": "海村川味活海鮮"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1077575371,
+      "center": {
+        "lat": 23.5644033,
+        "lon": 119.4831995
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "漁村川菜活海鮮",
+        "name:zh": "漁村川菜活海鮮",
+        "name:zh-Hans": "渔村川菜活海鲜",
+        "name:zh-Hant": "漁村川菜活海鮮"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1077601415,
+      "center": {
+        "lat": 23.5648644,
+        "lon": 119.4795464
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "阿美便利小吃部",
+        "name:zh": "阿美便利小吃部",
+        "name:zh-Hans": "阿美便利小吃部",
+        "name:zh-Hant": "阿美便利小吃部"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1077601416,
+      "center": {
+        "lat": 23.5646309,
+        "lon": 119.479497
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "福氣早餐 - 外垵刈包",
+        "name:zh": "福氣早餐 - 外垵刈包",
+        "name:zh-Hans": "福气早餐 - 外垵刈包",
+        "name:zh-Hant": "福氣早餐 - 外垵刈包"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1078771171,
+      "center": {
+        "lat": 23.5647249,
+        "lon": 119.4794741
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "三山商號功夫刈包",
+        "name:zh": "三山商號功夫刈包",
+        "name:zh-Hans": "三山商号功夫刈包",
+        "name:zh-Hant": "三山商號功夫刈包"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1078855375,
+      "center": {
+        "lat": 23.6003199,
+        "lon": 119.5096071
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "清心飲食店",
+        "name:zh": "清心飲食店",
+        "name:zh-Hans": "清心饮食店",
+        "name:zh-Hant": "清心飲食店"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1078855385,
+      "center": {
+        "lat": 23.5986253,
+        "lon": 119.5054095
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "西嶼餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1431647894,
+      "center": {
+        "lat": 23.6119665,
+        "lon": 119.5146496
+      },
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "西嶼鄉",
+        "addr:full": "澎湖縣西嶼鄉大池村1鄰大池角130號",
+        "addr:hamlet": "大池村",
+        "addr:housenumber": "130",
+        "addr:neighbourhood": "1",
+        "addr:place": "大池角",
+        "addr:postcode": "881",
+        "addr:province": "台灣省",
+        "addr:street": "大池村",
+        "amenity": "ice_cream",
+        "building": "yes",
+        "contact:facebook": "luck069981145",
+        "name": "可口冰城",
+        "name:en": "Exquisite Ice Cream",
+        "name:zh": "可口冰城",
+        "opening_hours": "Mo-Su 00:00-17:00",
+        "phone": "+886 6 9981145"
+      }
+    },
+    {
+      "type": "way",
+      "id": 689566910,
+      "center": {
+        "lat": 23.5283303,
+        "lon": 119.5905164
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "廚房",
+        "name:zh": "廚房",
+        "name:zh-Hans": "厨房",
+        "name:zh-Hant": "廚房"
+      }
+    },
+    {
+      "type": "way",
+      "id": 689566917,
+      "center": {
+        "lat": 23.5271508,
+        "lon": 119.5902421
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "廚房",
+        "name:zh": "廚房",
+        "name:zh-Hans": "厨房",
+        "name:zh-Hant": "廚房"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687012207,
+      "center": {
+        "lat": 23.5629361,
+        "lon": 119.5653643
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "摩斯漢堡",
+        "brand:en": "MOS Burger",
+        "brand:wikidata": "Q1204169",
+        "brand:wikipedia": "zh:摩斯漢堡",
+        "brand:zh": "摩斯漢堡",
+        "building": "yes",
+        "cuisine": "burger",
+        "name": "摩斯漢堡",
+        "name:en": "MOS Burger",
+        "name:zh": "摩斯漢堡",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 833470351,
+      "center": {
+        "lat": 23.5686329,
+        "lon": 119.573252
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "富國海鮮餐廳",
+        "name:zh": "富國海鮮餐廳",
+        "name:zh-Hans": "富国海鲜餐厅",
+        "name:zh-Hant": "富國海鮮餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1472674688,
+      "center": {
+        "lat": 23.5718951,
+        "lon": 119.579181
+      },
+      "tags": {
+        "addr:city": "澎湖縣",
+        "addr:country": "TW",
+        "addr:district": "馬公市",
+        "addr:full": "澎湖縣馬公市朝陽路2巷1號",
+        "addr:housenumber": "1",
+        "addr:postcode": "880",
+        "addr:province": "台灣省",
+        "addr:street": "朝陽路2巷",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "4",
+        "cuisine": "regional",
+        "diet:meat": "yes",
+        "name": "台灣陽春麵",
+        "opening_hours": "Mo-Fr 09:00-17:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1213002395,
+      "center": {
+        "lat": 23.5797255,
+        "lon": 119.5792125
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "老上海臭臭鍋"
+      }
+    },
+    {
+      "type": "way",
+      "id": 418982216,
+      "center": {
+        "lat": 23.5593426,
+        "lon": 119.64281
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "cuisine": "cake;coffee_shop",
+        "name": "及林村咖啡",
+        "name:en": "Gilly Primavera",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "outdoor_seating": "yes"
+      }
+    }
+  ]
+}

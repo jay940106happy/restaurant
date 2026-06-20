@@ -1,0 +1,88 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>要吃什麼？</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <main class="container">
+      <h1>要吃什麼？</h1>
+      <p class="subtitle">不知道早餐/午餐/晚餐/宵夜要吃什麼時，用本站隨機抽取一間吧!</p>
+
+      <section class="panel">
+        <div class="mode-row">
+          <label><input type="radio" value="area" v-model="mode" /> 地區</label>
+          <label><input type="radio" value="map" v-model="mode" /> 目前定位</label>
+        </div>
+
+        <div class="control-row" v-show="mode === 'area'">
+          <label for="county-select">縣市</label>
+          <select id="county-select" v-model="selectedCounty" :disabled="!meta || loading">
+            <option v-for="item in counties" :key="item.name" :value="item.name">
+              {{ item.name }} ({{ item.count }})
+            </option>
+          </select>
+
+          <label for="area-select">地區</label>
+          <select id="area-select" v-model="selectedArea" :disabled="!meta || loading || !districtOptions.length">
+            <option v-for="item in districtOptions" :key="item.name" :value="item.name">
+              {{ item.district }} ({{ item.count }})
+            </option>
+          </select>
+        </div>
+
+        <div class="control-row" v-show="mode === 'map'">
+          <label for="radius-km">半徑（公里）</label>
+          <input
+            id="radius-km"
+            type="number"
+            step="0.1"
+            :min="meta?.min_radius_km ?? 0.3"
+            :max="meta?.max_radius_km ?? 20"
+            v-model.number="radiusKm"
+            :disabled="loading"
+          />
+          <button type="button" @click="locateMe(true, true)" :disabled="locating || loading">
+            {{ locating ? '定位中...' : '使用我的定位' }}
+          </button>
+          <span class="muted">{{ centerText }}</span>
+        </div>
+
+        <button type="button" class="draw-btn" @click="drawRestaurant" :disabled="loading || !meta">
+          {{ loading ? '抽取中...' : '幫我決定吃什麼' }}
+        </button>
+
+        <p class="muted" v-if="candidateInfo">{{ candidateInfo }}</p>
+        <p class="error" v-if="errorMessage">{{ errorMessage }}</p>
+      </section>
+
+      <section class="panel result" v-if="winner">
+        <h2>抽取結果</h2>
+        <p class="name">{{ winner.name }}</p>
+        <p>區域：{{ winner.area || '未標註' }}</p>
+        <p>類型：{{ winner.category || '未標註' }}</p>
+        <p>地址：{{ winner.address || '未提供' }}</p>
+        <p>電話：{{ winner.phone || '未提供' }}</p>
+        <p>營業時間：{{ winner.opening_hours || '未提供' }}</p>
+        <p class="muted">資料檢查日：{{ winner.check_date || '未提供' }}</p>
+        <p class="muted" v-if="winner.distance_km != null">距離中心約 {{ winner.distance_km.toFixed(2) }} 公里</p>
+
+        <p class="links">
+          <a :href="googleMapsUrl" target="_blank" rel="noopener noreferrer">Google 地圖即時查看</a>
+          <a v-if="websiteUrl" :href="websiteUrl" target="_blank" rel="noopener noreferrer">店家網站</a>
+          <a v-if="osmUrl" :href="osmUrl" target="_blank" rel="noopener noreferrer">OSM 資料來源</a>
+        </p>
+      </section>
+
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script type="module" src="/static/main.js"></script>
+</body>
+</html>

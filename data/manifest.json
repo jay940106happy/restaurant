@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-03-22T16:57:23.391715+00:00",
+  "data_dir": "C:\\Users\\User\\Desktop\\餐廳\\data",
+  "raw_dir": "C:\\Users\\User\\Desktop\\餐廳\\data\\raw",
+  "counties_dir": "C:\\Users\\User\\Desktop\\餐廳\\data\\counties",
+  "merged_file": "C:\\Users\\User\\Desktop\\餐廳\\data\\taiwan_all.geojson",
+  "total_counties_requested": 22,
+  "total_counties_ok": 12,
+  "total_counties_skipped": 10,
+  "total_counties_error": 0,
+  "merged_feature_input_count": 52345,
+  "merged_feature_unique_count": 52342,
+  "merged_source_files_count": 22,
+  "results": [
+    {
+      "county_code": "TW-KEE",
+      "county_name": "基隆市",
+      "status": "ok",
+      "features": 506,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-KEE.overpass.json",
+      "geojson_file": "data\\counties\\TW-KEE.geojson"
+    },
+    {
+      "county_code": "TW-TPE",
+      "county_name": "臺北市",
+      "status": "skipped",
+      "features": 15044,
+      "raw_file": "data\\raw\\TW-TPE.overpass.json",
+      "geojson_file": "data\\counties\\TW-TPE.geojson"
+    },
+    {
+      "county_code": "TW-NWT",
+      "county_name": "新北市",
+      "status": "skipped",
+      "features": 7387,
+      "raw_file": "data\\raw\\TW-NWT.overpass.json",
+      "geojson_file": "data\\counties\\TW-NWT.geojson"
+    },
+    {
+      "county_code": "TW-TAO",
+      "county_name": "桃園市",
+      "status": "skipped",
+      "features": 3535,
+      "raw_file": "data\\raw\\TW-TAO.overpass.json",
+      "geojson_file": "data\\counties\\TW-TAO.geojson"
+    },
+    {
+      "county_code": "TW-HSZ",
+      "county_name": "新竹市",
+      "status": "ok",
+      "features": 1086,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-HSZ.overpass.json",
+      "geojson_file": "data\\counties\\TW-HSZ.geojson"
+    },
+    {
+      "county_code": "TW-HSQ",
+      "county_name": "新竹縣",
+      "status": "skipped",
+      "features": 1003,
+      "raw_file": "data\\raw\\TW-HSQ.overpass.json",
+      "geojson_file": "data\\counties\\TW-HSQ.geojson"
+    },
+    {
+      "county_code": "TW-MIA",
+      "county_name": "苗栗縣",
+      "status": "skipped",
+      "features": 514,
+      "raw_file": "data\\raw\\TW-MIA.overpass.json",
+      "geojson_file": "data\\counties\\TW-MIA.geojson"
+    },
+    {
+      "county_code": "TW-TXG",
+      "county_name": "臺中市",
+      "status": "ok",
+      "features": 7451,
+      "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-TXG.overpass.json",
+      "geojson_file": "data\\counties\\TW-TXG.geojson"
+    },
+    {
+      "county_code": "TW-CHA",
+      "county_name": "彰化縣",
+      "status": "ok",
+      "features": 1725,
+      "endpoint": "https://overpass.kumi.systems/api/interpreter",
+      "raw_file": "data\\raw\\TW-CHA.overpass.json",
+      "geojson_file": "data\\counties\\TW-CHA.geojson"
+    },
+    {
+      "county_code": "TW-NAN",
+      "county_name": "南投縣",
+      "status": "skipped",
+      "features": 1290,
+      "raw_file": "data\\raw\\TW-NAN.overpass.json",
+      "geojson_file": "data\\counties\\TW-NAN.geojson"
+    },
+    {
+      "county_code": "TW-YUN",
+      "county_name": "雲林縣",
+      "status": "ok",
+      "features": 491,
+      "endpoint": "https://overpass.kumi.systems/api/interpreter",
+      "raw_file": "data\\raw\\TW-YUN.overpass.json",
+      "geojson_file": "data\\counties\\TW-YUN.geojson"
+    },
+    {
+      "county_code": "TW-CYI",
+      "county_name": "嘉義市",
+      "status": "ok",
+      "features": 712,
+      "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-CYI.overpass.json",
+      "geojson_file": "data\\counties\\TW-CYI.geojson"
+    },
+    {
+      "county_code": "TW-CYQ",
+      "county_name": "嘉義縣",
+      "status": "ok",
+      "features": 536,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-CYQ.overpass.json",
+      "geojson_file": "data\\counties\\TW-CYQ.geojson"
+    },
+    {
+      "county_code": "TW-TNN",
+      "county_name": "臺南市",
+      "status": "ok",
+      "features": 3658,
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "raw_file": "data\\raw\\TW-TNN.overpass.json",
+      "geojson_file": "data\\counties\\TW-TNN.geojson"
+    },
+    {
+      "county_code": "TW-KHH",
+      "county_name": "高雄市",
+      "status": "skipped",
+      "features": 3290,
+      "raw_file": "data\\raw\\TW-KHH.overpass.json",
+      "geojson_file": "data\\counties\\TW-KHH.geojson"
+    },
+    {
+      "county_code": "TW-PIF",
+      "county_name": "屏東縣",
+      "status": "skipped",
+      "features": 1021,
+      "raw_file": "data\\raw\\TW-PIF.overpass.json",
+      "geojson_file": "data\\counties\\TW-PIF.geojson"
+    },
+    {
+      "county_code": "TW-ILA",
+      "county_name": "宜蘭縣",
+      "status": "ok",
+      "features": 739,
+      "endpoint": "https://z.overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-ILA.overpass.json",
+      "geojson_file": "data\\counties\\TW-ILA.geojson"
+    },
+    {
+      "county_code": "TW-HUA",
+      "county_name": "花蓮縣",
+      "status": "ok",
+      "features": 1208,
+      "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-HUA.overpass.json",
+      "geojson_file": "data\\counties\\TW-HUA.geojson"
+    },
+    {
+      "county_code": "TW-TTT",
+      "county_name": "臺東縣",
+      "status": "skipped",
+      "features": 783,
+      "raw_file": "data\\raw\\TW-TTT.overpass.json",
+      "geojson_file": "data\\counties\\TW-TTT.geojson"
+    },
+    {
+      "county_code": "TW-PEN",
+      "county_name": "澎湖縣",
+      "status": "ok",
+      "features": 129,
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "raw_file": "data\\raw\\TW-PEN.overpass.json",
+      "geojson_file": "data\\counties\\TW-PEN.geojson"
+    },
+    {
+      "county_code": "TW-KIN",
+      "county_name": "金門縣",
+      "status": "ok",
+      "features": 147,
+      "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+      "raw_file": "data\\raw\\TW-KIN.overpass.json",
+      "geojson_file": "data\\counties\\TW-KIN.geojson"
+    },
+    {
+      "county_code": "TW-LIE",
+      "county_name": "連江縣",
+      "status": "skipped",
+      "features": 90,
+      "raw_file": "data\\raw\\TW-LIE.overpass.json",
+      "geojson_file": "data\\counties\\TW-LIE.geojson"
+    }
+  ]
+}

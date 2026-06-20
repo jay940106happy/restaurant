@@ -1,0 +1,7812 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-03-22T16:42:44Z",
+    "timestamp_areas_base": "2026-03-22T09:13:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 4004280241,
+      "lat": 23.3798721,
+      "lon": 120.1507282,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "海中鱻餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004280235,
+      "lat": 23.3790471,
+      "lon": 120.1593796,
+      "tags": {
+        "name": "口味檳榔",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004280237,
+      "lat": 23.3798344,
+      "lon": 120.1548213,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "尚品海鮮餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004280243,
+      "lat": 23.3789281,
+      "lon": 120.1597254,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "name": "涔苑冷飲",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004283906,
+      "lat": 23.3794462,
+      "lon": 120.158543,
+      "tags": {
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004284093,
+      "lat": 23.3790057,
+      "lon": 120.1594718,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿惠自助餐便當",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004284094,
+      "lat": 23.3798418,
+      "lon": 120.1540951,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "霸味薑母鴨"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004284097,
+      "lat": 23.3795985,
+      "lon": 120.154487,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "布袋鎮",
+        "addr:housenumber": "43",
+        "addr:postcode": "62549",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "黑皮海鮮餐廳",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "phone": "+886 5 347 9860"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004284098,
+      "lat": 23.3795985,
+      "lon": 120.1542929,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "龍彬海鮮餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004284092,
+      "lat": 23.3788733,
+      "lon": 120.1607136,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "茶的魔手",
+        "brand:en": "Tea & Magic Hand",
+        "brand:wikidata": "Q67933727",
+        "brand:zh": "茶的魔手",
+        "cuisine": "bubble_tea",
+        "name": "茶的魔手",
+        "name:en": "Tea & Magic Hand",
+        "name:zh": "茶的魔手",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004284096,
+      "lat": 23.3788624,
+      "lon": 120.160333,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "shop": "beverages",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2822062402,
+      "lat": 23.4526268,
+      "lon": 120.1380311,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "良江海產小吃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4340727091,
+      "lat": 23.4583505,
+      "lon": 120.1492954,
+      "tags": {
+        "amenity": "restaurant",
+        "phone": "+88653708153"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4524193089,
+      "lat": 23.4582499,
+      "lon": 120.1526107,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "吳氏蚵捲",
+        "name:zh": "吳氏蚵捲"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9892479218,
+      "lat": 23.4579643,
+      "lon": 120.1505725,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "東石鄉",
+        "addr:housenumber": "154之23",
+        "addr:province": "台灣省",
+        "addr:street": "猿樹村東石",
+        "amenity": "restaurant",
+        "name": "林記蚵餃",
+        "opening_hours": "We-Mo 10:00-19:30",
+        "phone": "053734399"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5692239925,
+      "lat": 23.3697141,
+      "lon": 120.1953021,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "英濱海產餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7965784894,
+      "lat": 23.3791035,
+      "lon": 120.1675195,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "布袋鎮",
+        "addr:housenumber": "26",
+        "addr:province": "台灣省",
+        "addr:street": "博愛二路",
+        "amenity": "restaurant",
+        "name": "阿秋海產",
+        "opening_hours": "Tu-Su 11:00-14:00, 16:00-20:00",
+        "phone": "+886 5 347 3092",
+        "website": "https://m.facebook.com/阿秋海產-121908247895036/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12756793701,
+      "lat": 23.377706,
+      "lon": 120.1897158,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿嬤ㄟ肉碟"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12727159701,
+      "lat": 23.3822463,
+      "lon": 120.1939485,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "古早味肉碟"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12509224065,
+      "lat": 23.4175857,
+      "lon": 120.1783859,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "布袋鎮",
+        "addr:hamlet": "中安里",
+        "addr:housenumber": "97號之2",
+        "addr:postcode": "625",
+        "addr:province": "台灣省",
+        "addr:street": "過溝中厝",
+        "amenity": "fast_food",
+        "cuisine": "taiwanese",
+        "fast_food": "cafeteria",
+        "mobile": "+886 9 21 669 593",
+        "name": "故鄉自助餐",
+        "phone": "+886 5 345 1768"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12127008629,
+      "lat": 23.4184286,
+      "lon": 120.1838371,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "豆花",
+        "name": "過溝豆花"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12509224054,
+      "lat": 23.4162911,
+      "lon": 120.181105,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "布袋鎮",
+        "addr:hamlet": "東安里",
+        "addr:housenumber": "20",
+        "addr:postcode": "625",
+        "addr:province": "台灣省",
+        "addr:street": "過溝東勢",
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "mobile": "+886 912 185 515",
+        "name": "陳皮小吃館",
+        "opening_hours": "16:00-23:00",
+        "phone": "+886 5 345 0295"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4664930372,
+      "lat": 23.4708363,
+      "lon": 120.1728267,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "玉花小吃部"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4346246801,
+      "lat": 23.462596,
+      "lon": 120.21614,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "東石鄉",
+        "addr:housenumber": "60",
+        "addr:place": "港墘村",
+        "addr:postcode": "614",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "港墘蚵嗲",
+        "phone": "+886 5 370 8135"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6987705959,
+      "lat": 23.4635804,
+      "lon": 120.2313118,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "一品便當",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4439819293,
+      "lat": 23.4586149,
+      "lon": 120.2430677,
+      "tags": {
+        "addr:street": "四維路一段",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "朴仔腳海鮮炭烤",
+        "phone": "+88653660288"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7083962370,
+      "lat": 23.4639877,
+      "lon": 120.2375021,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4019358907,
+      "lat": 23.4611914,
+      "lon": 120.2425238,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117174354,
+      "lat": 23.4640517,
+      "lon": 120.2449963,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "虎兒油飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4117174355,
+      "lat": 23.4640257,
+      "lon": 120.2449361,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "顧家雙胞胎"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4432491989,
+      "lat": 23.4622468,
+      "lon": 120.2414248,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "麥當勞",
+        "brand:en": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "brand:wikipedia": "zh:麥當勞",
+        "brand:zh": "麥當勞",
+        "brand:zh-Hant": "麥當勞",
+        "cuisine": "burger",
+        "name": "麥當勞",
+        "name:en": "McDonald's",
+        "name:zh": "麥當勞",
+        "name:zh-Hant": "麥當勞",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157438,
+      "lat": 23.464763,
+      "lon": 120.2445134,
+      "tags": {
+        "amenity": "restaurant",
+        "delivery": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "阿義師素食自助餐",
+        "opening_hours": "Mo-Su 07:00-17:00",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157448,
+      "lat": 23.4623798,
+      "lon": 120.242663,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "30",
+        "cuisine": "lamb",
+        "delivery": "no",
+        "name": "嘉義羊肉",
+        "opening_hours": "Mo-Su 16:00-22:00",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157449,
+      "lat": 23.4626401,
+      "lon": 120.242736,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "30",
+        "cuisine": "lamb",
+        "delivery": "no",
+        "name": "阿順羊肉",
+        "opening_hours": "Mo-Su 16:00-21:00",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157450,
+      "lat": 23.4628538,
+      "lon": 120.2427851,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "10",
+        "cuisine": "snack",
+        "delivery": "no",
+        "name": "朴子米糕",
+        "opening_hours": "Mo-Su 06:00-09:00",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157451,
+      "lat": 23.4623224,
+      "lon": 120.2426428,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "15",
+        "delivery": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "品順素食自助餐",
+        "opening_hours": "Mo-Sa 10:00-18:00",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992538264,
+      "lat": 23.4650443,
+      "lon": 120.2423662,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "肉粽"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992538273,
+      "lat": 23.4650019,
+      "lon": 120.2411492,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "快炒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992548001,
+      "lat": 23.4648836,
+      "lon": 120.2431887,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "瑞麟美而美",
+        "brand:en": "Rueilin Mei & Mei",
+        "brand:wikidata": "Q56197246",
+        "brand:zh": "瑞麟美而美",
+        "cuisine": "breakfast",
+        "name": "瑞麟美而美",
+        "name:en": "Rueilin Mei & Mei",
+        "name:zh": "瑞麟美而美",
+        "operator": "美而美餐飲連鎖企業集團",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727938,
+      "lat": 23.4631189,
+      "lon": 120.2453474,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodle",
+        "name": "開心麵館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727940,
+      "lat": 23.4625727,
+      "lon": 120.2453259,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727942,
+      "lat": 23.4620412,
+      "lon": 120.245047,
+      "tags": {
+        "amenity": "cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727944,
+      "lat": 23.4611358,
+      "lon": 120.243089,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "包子專賣"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7004119247,
+      "lat": 23.4610143,
+      "lon": 120.2452975,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "津溱自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7004119248,
+      "lat": 23.4617602,
+      "lon": 120.2452914,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "三才自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7451152959,
+      "lat": 23.463835,
+      "lon": 120.24422,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "50嵐",
+        "brand:en": "50 Lan",
+        "brand:wikidata": "Q106926258",
+        "brand:zh": "50嵐",
+        "cuisine": "bubble_tea",
+        "name": "50嵐",
+        "name:en": "50 Lan",
+        "name:zh": "50嵐",
+        "shop": "beverages",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313823,
+      "lat": 23.463702,
+      "lon": 120.240126,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:full": "613嘉義縣朴子市海通路43-13號",
+        "addr:housenumber": "43-13",
+        "addr:province": "台灣省",
+        "addr:street": "海通路",
+        "amenity": "fast_food",
+        "branch": "朴子海通店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 366 0322",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12466397426,
+      "lat": 23.4640931,
+      "lon": 120.2416782,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "210",
+        "addr:province": "台灣省",
+        "addr:street": "山通路",
+        "amenity": "fast_food",
+        "branch": "嘉義朴子餐廳",
+        "brand": "肯德基",
+        "brand:en": "KFC",
+        "brand:wikidata": "Q524757",
+        "brand:zh": "肯德基",
+        "cuisine": "chicken",
+        "name": "肯德基",
+        "name:en": "KFC",
+        "name:zh": "肯德基",
+        "opening_hours": "Mo-Su 10:00-23:00",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12630072501,
+      "lat": 23.4626965,
+      "lon": 120.2453207,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "154",
+        "addr:province": "台灣省",
+        "addr:street": "新榮路",
+        "amenity": "restaurant",
+        "cuisine": "steak_house",
+        "name": "牛脾氣排餐館",
+        "phone": "+886 5 370 2048;+886 933 628 522"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7083962353,
+      "lat": 23.4652882,
+      "lon": 120.2324742,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "晴‧預約約餐坊"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2613510800,
+      "lat": 23.466629,
+      "lon": 120.2451173,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "真好味鴨肉飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4663253792,
+      "lat": 23.4665191,
+      "lon": 120.2443245,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "永豐春捲",
+        "name:zh": "永豐春捲",
+        "opening_hours": "Mo-Su 08:30-23:30",
+        "operator": "許永豐",
+        "phone": "+886 5 379 4025"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4663254392,
+      "lat": 23.4664607,
+      "lon": 120.2443817,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "麻糬凍",
+        "name:zh": "麻糬凍",
+        "opening_hours": "Mo-Su 08:30-17:30",
+        "phone": "+886 5 379 3851"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157437,
+      "lat": 23.4666829,
+      "lon": 120.245207,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodle",
+        "delivery": "no",
+        "name": "樸仔腳意麵",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6985063478,
+      "lat": 23.4665893,
+      "lon": 120.2441336,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "好友冷飲"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6990034937,
+      "lat": 23.4703969,
+      "lon": 120.2448813,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6990034938,
+      "lat": 23.4707401,
+      "lon": 120.2448188,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992108605,
+      "lat": 23.4675705,
+      "lon": 120.2418881,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "上味薑母鴨"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992108625,
+      "lat": 23.4688904,
+      "lon": 120.2425722,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "外省麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992108626,
+      "lat": 23.4688133,
+      "lon": 120.2424601,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "朴子車站黑白切﹝分店﹞"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992547987,
+      "lat": 23.4663642,
+      "lon": 120.2429794,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992547989,
+      "lat": 23.4653692,
+      "lon": 120.2422575,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992547997,
+      "lat": 23.4660699,
+      "lon": 120.2434498,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "便當店",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992547998,
+      "lat": 23.4654651,
+      "lon": 120.2440884,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "32",
+        "addr:postcode": "613",
+        "addr:province": "台灣省",
+        "addr:street": "市西路",
+        "amenity": "restaurant",
+        "name": "朴子車站黑白切﹝本店﹞",
+        "phone": "+886 937 308 369"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992548007,
+      "lat": 23.4652816,
+      "lon": 120.2440064,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "蚵嗲"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992548009,
+      "lat": 23.4660197,
+      "lon": 120.2443516,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992548015,
+      "lat": 23.4659389,
+      "lon": 120.2433499,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727950,
+      "lat": 23.467162,
+      "lon": 120.2444581,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "肉圓攤"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727953,
+      "lat": 23.4666896,
+      "lon": 120.2454264,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "肉粽專賣"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12608949359,
+      "lat": 23.4653501,
+      "lon": 120.2419899,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "猴子想吃鬆餅"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4663253098,
+      "lat": 23.4638239,
+      "lon": 120.2459483,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "32",
+        "addr:province": "台灣省",
+        "addr:street": "海通路",
+        "amenity": "restaurant",
+        "cuisine": "chinese;noodles",
+        "name": "福州麵館",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "operator": "鄭師誠",
+        "phone": "+886 5 370 0332"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5662465108,
+      "lat": 23.4640133,
+      "lon": 120.2460853,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "28-1",
+        "addr:postcode": "613",
+        "addr:province": "台灣省",
+        "addr:street": "海通路",
+        "amenity": "restaurant",
+        "capacity": "20",
+        "cuisine": "noodle",
+        "delivery": "no",
+        "description": "乾、湯麵，排骨酥麵、苦瓜排骨湯、餛飩湯貢丸湯、滷肉飯",
+        "name": "朴子自製外省麵",
+        "opening_hours": "Mo-Sa 08:00-15:00",
+        "outdoor_seating": "no",
+        "phone": "+886 5 370 3732",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5662465109,
+      "lat": 23.4638041,
+      "lon": 120.2455184,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:floor": "1",
+        "addr:housenumber": "17-5",
+        "addr:postcode": "613",
+        "addr:province": "台灣省",
+        "addr:street": "海通路",
+        "amenity": "restaurant",
+        "branch": "朴子分店",
+        "brand": "必勝客",
+        "brand:en": "Pizza Hut",
+        "brand:wikidata": "Q191615",
+        "brand:zh": "必勝客",
+        "cuisine": "pizza",
+        "delivery": "yes",
+        "name": "必勝客",
+        "name:en": "Pizza Hut",
+        "name:zh": "必勝客",
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "operator": "富利餐飲股份有限公司",
+        "operator:en": "JARDINE FOOD SERVICES (TAIWAN) CO., LTD.",
+        "operator:zh": "富利餐飲股份有限公司",
+        "outdoor_seating": "no",
+        "phone": "+886 5 379 6000",
+        "smoking": "no",
+        "takeaway": "only",
+        "website": "https://pizzahut.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157441,
+      "lat": 23.4630895,
+      "lon": 120.2468469,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "20",
+        "cuisine": "chinese",
+        "delivery": "no",
+        "name": "鬍鬚王古早味滷肉飯",
+        "opening_hours": "Su-Fr 16:00-23:00",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157443,
+      "lat": 23.4608015,
+      "lon": 120.2462233,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "30",
+        "cuisine": "chinese",
+        "delivery": "no",
+        "name": "朴子傳統滷肉飯",
+        "opening_hours": "Mo-Sa 08:00-13:00",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6996477348,
+      "lat": 23.4647298,
+      "lon": 120.2493208,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "burger",
+        "name": "早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2613441684,
+      "lat": 23.4696383,
+      "lon": 120.2476304,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "自然豬小排飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4754568613,
+      "lat": 23.4654951,
+      "lon": 120.2454874,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "40",
+        "addr:province": "台灣省",
+        "addr:street": "市東路",
+        "amenity": "cafe",
+        "disused:amenity": "clinic",
+        "email": "hkjerryy@gmail.com",
+        "name": "清木屋",
+        "old_name": "清木外科診所",
+        "phone": "+886 5 379 7768",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5662465110,
+      "lat": 23.4665873,
+      "lon": 120.2463236,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:floor": "1",
+        "addr:housenumber": "100-1",
+        "addr:postcode": "613",
+        "addr:province": "台灣省",
+        "addr:street": "山通路",
+        "amenity": "restaurant",
+        "capacity": "20",
+        "cuisine": "pizza",
+        "delivery": "yes",
+        "name": "拿坡里",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "outdoor_seating": "no",
+        "phone": "+886 5 379 1219",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.0800076666.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5690157442,
+      "lat": 23.4678083,
+      "lon": 120.2460971,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "41",
+        "addr:postcode": "613",
+        "addr:province": "台灣省",
+        "addr:street": "北通路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "delivery": "yes",
+        "name": "朴子大眾餐廳",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "outdoor_seating": "no",
+        "smoking": "isolated",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6410577532,
+      "lat": 23.4678523,
+      "lon": 120.2485707,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast;chinese",
+        "name": "三筒滷肉飯",
+        "opening_hours": "Mo-Sa 06:00-11:00",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6410577533,
+      "lat": 23.4682945,
+      "lon": 120.2479493,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese;breakfast",
+        "name": "猴母滷肉飯",
+        "opening_hours": "06:00-12:30",
+        "outdoor_seating": "yes",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727963,
+      "lat": 23.4701732,
+      "lon": 120.2464519,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "陳記食堂"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727964,
+      "lat": 23.4700892,
+      "lon": 120.2460784,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "steak_house",
+        "name": "新紅吉牛排館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992727980,
+      "lat": 23.4671003,
+      "lon": 120.2467924,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "臭豆幅、麵線"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992728186,
+      "lat": 23.4693065,
+      "lon": 120.2481228,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "新風味日式料理"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6992728187,
+      "lat": 23.4688098,
+      "lon": 120.2480167,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "水餃之家"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6996477305,
+      "lat": 23.4654514,
+      "lon": 120.2534506,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chicken",
+        "name": "鄉野"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7053626725,
+      "lat": 23.4662909,
+      "lon": 120.2520173,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodle",
+        "name": "豚將拉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7053626729,
+      "lat": 23.4663819,
+      "lon": 120.2524303,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodle",
+        "name": "餃踏實地"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7053626730,
+      "lat": 23.4662909,
+      "lon": 120.2531921,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "先悅居"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7053626731,
+      "lat": 23.4663352,
+      "lon": 120.252838,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "hotpot",
+        "name": "原味坊火鍋"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13011563201,
+      "lat": 23.466289,
+      "lon": 120.2530426,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "1之90",
+        "addr:postcode": "613",
+        "addr:province": "台灣省",
+        "addr:street": "山通路",
+        "amenity": "restaurant",
+        "contact:instagram": "sehwa_k_bbq",
+        "contact:line": "399bhykg",
+        "cuisine": "korean",
+        "name": "細花韓式烤肉",
+        "opening_hours": "Sa-We 17:00-21:30",
+        "website": "https://www.instagram.com/sehwa_k_bbq?igsh=MXdvbjJsYWcwejJmbA%3D%3D&utm_source=qr",
+        "website:menu": "https://lin.ee/1mJlJBb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4854838907,
+      "lat": 23.4067179,
+      "lon": 120.3260268,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "迷鹿"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3759884460,
+      "lat": 23.4518191,
+      "lon": 120.3432789,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "太保市",
+        "addr:full": "嘉義縣太保市後潭里13鄰後潭316之2號",
+        "addr:hamlet": "後潭里",
+        "addr:housenumber": "316之2",
+        "addr:neighbourhood": "13",
+        "addr:place": "後潭",
+        "addr:postcode": "612",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "晨間廚房後潭店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4242866291,
+      "lat": 23.4558153,
+      "lon": 120.2866224,
+      "tags": {
+        "addr:street": "祥和三路西段",
+        "name": "樹蒞香麵包房",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4333671591,
+      "lat": 23.4555983,
+      "lon": 120.286764,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "鑫鱻自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10591154361,
+      "lat": 23.4550415,
+      "lon": 120.2892254,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "73",
+        "addr:province": "台灣省",
+        "addr:street": "祥和三路西段",
+        "amenity": "restaurant",
+        "name": "御牛殿台灣牛料理餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4213686190,
+      "lat": 23.4549948,
+      "lon": 120.2950259,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "太保市",
+        "addr:housenumber": "139",
+        "addr:province": "台灣省",
+        "addr:street": "太保二路",
+        "amenity": "cafe",
+        "branch": "presotea",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "phone": "+886 5 362 3453",
+        "shop": "beverages",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4242833810,
+      "lat": 23.4544586,
+      "lon": 120.2955412,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "卡爾手作披薩"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5537365321,
+      "lat": 23.4538975,
+      "lon": 120.2976689,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "228巧味店221當歸鴨排骨"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5750820195,
+      "lat": 23.4580963,
+      "lon": 120.2976137,
+      "tags": {
+        "amenity": "restaurant",
+        "capacity": "60",
+        "cuisine": "noodle;dumpling",
+        "name": "有至麵食館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7142098426,
+      "lat": 23.4551073,
+      "lon": 120.2930331,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿榮師客家小炒",
+        "toilets": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5283058713,
+      "lat": 23.4595982,
+      "lon": 120.2960547,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "brand:wikipedia": "en:McDonald's",
+        "cuisine": "burger",
+        "indoor_seating": "yes",
+        "name": "McDonald's",
+        "name:ja": "マクドナルド",
+        "name:zh": "麥當勞",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10137483000,
+      "lat": 23.4592839,
+      "lon": 120.295951,
+      "tags": {
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "嚕嚕咪湯包麵館",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13647869798,
+      "lat": 23.4589073,
+      "lon": 120.2959223,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "太保市",
+        "addr:floor": "1",
+        "addr:full": "嘉義縣太保市安仁里15鄰祥和一路東段15號一樓",
+        "addr:hamlet": "安仁里",
+        "addr:housenumber": "15",
+        "addr:neighbourhood": "15",
+        "addr:province": "台灣省",
+        "addr:street": "祥和一路東段",
+        "amenity": "restaurant",
+        "cuisine": "korean",
+        "name": "韓姜盒飯한강도시락"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6531517178,
+      "lat": 23.470531,
+      "lon": 120.2943385,
+      "tags": {
+        "amenity": "cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4004308918,
+      "lat": 23.4733629,
+      "lon": 120.2922772,
+      "tags": {
+        "amenity": "cafe",
+        "name": "敞房"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4524898428,
+      "lat": 23.4591473,
+      "lon": 120.3232055,
+      "tags": {
+        "name": "舊振南",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4524904415,
+      "lat": 23.4595188,
+      "lon": 120.3229868,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "太保市",
+        "addr:housenumber": "168",
+        "addr:province": "台灣省",
+        "addr:street": "高鐵西路",
+        "amenity": "cafe",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:wikipedia": "zh:星巴克",
+        "brand:zh": "星巴克",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:ja": "スターバックス",
+        "name:zh": "星巴克",
+        "opening_hours": "Mo-Su 06:30-22:00",
+        "operator": "悠旅生活事業股份有限公司",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4524904416,
+      "lat": 23.4592207,
+      "lon": 120.3232312,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "爭鮮",
+        "brand:en": "Sushi Express",
+        "brand:wikidata": "Q15920674",
+        "brand:zh": "爭鮮",
+        "cuisine": "sushi",
+        "name": "爭鮮",
+        "name:en": "Sushi Express",
+        "name:zh": "爭鮮",
+        "operator": "爭鮮股份有限公司",
+        "operator:en": "Sushi Express Co., Ltd.",
+        "operator:wikidata": "Q130214144",
+        "operator:zh": "爭鮮股份有限公司"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4524904418,
+      "lat": 23.4588173,
+      "lon": 120.323006,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "摩斯漢堡",
+        "brand:en": "MOS Burger",
+        "brand:wikidata": "Q1204169",
+        "brand:wikipedia": "zh:摩斯漢堡",
+        "brand:zh": "摩斯漢堡",
+        "cuisine": "burger",
+        "name": "摩斯漢堡",
+        "name:en": "MOS Burger",
+        "name:ja": "モスバーガー",
+        "name:zh": "摩斯漢堡",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7077916406,
+      "lat": 23.4861431,
+      "lon": 120.2903253,
+      "tags": {
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4432840758,
+      "lat": 23.493289,
+      "lon": 120.2918517,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "良哥大腸包小腸"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6083132007,
+      "lat": 23.4798041,
+      "lon": 120.3002172,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "蔗埕微風"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6001933739,
+      "lat": 23.4531774,
+      "lon": 120.3376785,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "fried_food",
+        "name": "太保炸物攤",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313455,
+      "lat": 23.49922,
+      "lon": 120.373281,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "太保市",
+        "addr:full": "612嘉義縣太保市中山路二段62.62-1號",
+        "addr:housenumber": "62;62-1",
+        "addr:province": "台灣省",
+        "addr:street": "中山路二段",
+        "amenity": "fast_food",
+        "branch": "太保中山店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 238 0052",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9787116968,
+      "lat": 23.2418094,
+      "lon": 120.5440606,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8971261117,
+      "lat": 23.344553,
+      "lon": 120.5143628,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "新溪邊用餐休閒館",
+        "phone": "06 682 2469"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7222210581,
+      "lat": 23.4272842,
+      "lon": 120.3920334,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "水上鄉",
+        "addr:housenumber": "13之1",
+        "addr:postcode": "608",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "cuisine": "chinese;burger;sandwich",
+        "name": "圓環早餐總匯",
+        "opening_hours": "Mo-Sa 05:30-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12608845304,
+      "lat": 23.4320172,
+      "lon": 120.3989705,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "水上鄉",
+        "addr:housenumber": "516",
+        "addr:province": "台灣省",
+        "addr:street": "中興路",
+        "amenity": "restaurant",
+        "name": "弘爺漢堡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4672242774,
+      "lat": 23.4339444,
+      "lon": 120.3988067,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8442161017,
+      "lat": 23.4327217,
+      "lon": 120.3991147,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "水上鄉",
+        "addr:housenumber": "182號",
+        "addr:postcode": "60851",
+        "addr:province": "台灣省",
+        "addr:street": "新進街",
+        "amenity": "restaurant",
+        "name": "雨豆樹"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313697,
+      "lat": 23.428663,
+      "lon": 120.404534,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "水上鄉",
+        "addr:full": "600嘉義縣水上鄉中興路108號",
+        "addr:housenumber": "108",
+        "addr:province": "台灣省",
+        "addr:street": "中興路",
+        "amenity": "fast_food",
+        "branch": "嘉義水上店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 268 5232",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12663536968,
+      "lat": 23.4503117,
+      "lon": 120.4296875,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "水上鄉",
+        "addr:full": "嘉義縣水上鄉崎子頭1-123-1號",
+        "addr:housenumber": "1- 123 -1",
+        "addr:place": "崎子頭",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "水上皇家烤鴨",
+        "phone": "+886 5 286 5818"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3486805141,
+      "lat": 23.4516559,
+      "lon": 120.4633025,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8265823652,
+      "lat": 23.4514523,
+      "lon": 120.4690997,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:housenumber": "452",
+        "addr:province": "台灣省",
+        "addr:street": "中山路五段",
+        "amenity": "restaurant",
+        "name": "竹林樓"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4676752366,
+      "lat": 23.4969442,
+      "lon": 120.3813991,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8511258278,
+      "lat": 23.4529318,
+      "lon": 120.4600292,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "name": "Tea's 原味",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8511258279,
+      "lat": 23.4523634,
+      "lon": 120.460449,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "清心福全",
+        "brand:en": "Ching Shin",
+        "brand:wikidata": "Q10391229",
+        "brand:zh": "清心福全",
+        "cuisine": "bubble_tea",
+        "name": "清心福全",
+        "name:en": "Ching Shin",
+        "name:zh": "清心福全",
+        "shop": "beverages",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10075251412,
+      "lat": 23.4532123,
+      "lon": 120.4598871,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "迷客夏",
+        "brand:en": "Milkshop",
+        "brand:wikidata": "Q67934215",
+        "brand:zh": "迷客夏",
+        "cuisine": "bubble_tea",
+        "name": "迷客夏",
+        "name:en": "Milkshop",
+        "name:zh": "迷客夏",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12663618366,
+      "lat": 23.4534513,
+      "lon": 120.4598576,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:full": "嘉義縣中埔鄉中山路五段943-5號",
+        "addr:housenumber": "943-5",
+        "addr:province": "台灣省",
+        "addr:street": "中山路五段",
+        "amenity": "restaurant",
+        "name": "阿宏師火雞肉飯",
+        "phone": "+886 5 239 6656"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767381530,
+      "lat": 23.4535628,
+      "lon": 120.4599893,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767444279,
+      "lat": 23.4535543,
+      "lon": 120.459834,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "noodle",
+        "name": "北方麵食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5377032344,
+      "lat": 23.460526,
+      "lon": 120.4709889,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "春町"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5448530075,
+      "lat": 23.424762,
+      "lon": 120.5233964,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10590335253,
+      "lat": 23.4244136,
+      "lon": 120.5221,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:district": "中埔鄉",
+        "addr:place": "中埔村",
+        "addr:postcode": "606",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "新峰火雞肉飯",
+        "opening_hours": "05:00-13:00",
+        "phone": "+886 5 2537028"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7093253845,
+      "lat": 23.422515,
+      "lon": 120.5325696,
+      "tags": {
+        "amenity": "cafe",
+        "name": "福友咖啡農場"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8263769327,
+      "lat": 23.4503226,
+      "lon": 120.4875565,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:housenumber": "118",
+        "addr:province": "台灣省",
+        "addr:street": "頂中下街",
+        "amenity": "restaurant",
+        "name": "甕窯雞嘉義店/嘉義美食餐廳",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa, Su 09:00-22:00",
+        "phone": "+886 929 699 521",
+        "website": "https://www.0918717288.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8265775911,
+      "lat": 23.4500809,
+      "lon": 120.4871878,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "竹香園"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2515804118,
+      "lat": 23.4467408,
+      "lon": 120.4932854,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "旺師平價海鮮食府"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2515804288,
+      "lat": 23.4466803,
+      "lon": 120.4933567,
+      "tags": {
+        "name": "雜貨店",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9663501178,
+      "lat": 23.4471852,
+      "lon": 120.4931304,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:housenumber": "36",
+        "addr:place": "頂山門",
+        "addr:province": "台灣省",
+        "amenity": "cafe",
+        "branch": "中埔穀倉門市",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:wikipedia": "zh:星巴克",
+        "brand:zh": "星巴克",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:zh": "星巴克",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "operator": "悠旅生活事業股份有限公司",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8711948040,
+      "lat": 23.4453391,
+      "lon": 120.4953822,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:housenumber": "12-3",
+        "addr:place": "金蘭村",
+        "addr:postcode": "606",
+        "addr:province": "台灣省",
+        "addr:street": "頂山門",
+        "amenity": "restaurant",
+        "name": "大嘉義得火雞肉飯",
+        "opening_hours": "Mo-Su 09:00-20:30",
+        "phone": "+886 5 239 8799"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13282471164,
+      "lat": 23.4448685,
+      "lon": 120.4955222,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-11-05",
+        "name": "進興麵食店",
+        "opening_hours": "11:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8681726017,
+      "lat": 23.4430342,
+      "lon": 120.5126942,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "寶島"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7756417586,
+      "lat": 23.4420057,
+      "lon": 120.5233252,
+      "tags": {
+        "amenity": "cafe",
+        "name:vi": "Tea Shop - ALISON"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11630405585,
+      "lat": 23.4416479,
+      "lon": 120.5301245,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:district": "中埔鄉",
+        "addr:postcode": "606",
+        "amenity": "restaurant",
+        "cuisine": "chicken",
+        "name": "嘉義張火雞肉飯",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7811813211,
+      "lat": 23.4475695,
+      "lon": 120.5825037,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "番路鄉",
+        "addr:housenumber": "16",
+        "addr:province": "台灣省",
+        "addr:street": "梅花6路2巷",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "Full of Beans",
+        "name": "充滿豆豆咖啡館.逐鹿部落空間",
+        "name:en": "Full of Beans",
+        "name:zh": "充滿豆豆咖啡館.逐鹿部落空間",
+        "opening_hours": "Mo-Fr 09:00-17:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10110802936,
+      "lat": 23.446295,
+      "lon": 120.5858679,
+      "tags": {
+        "amenity": "cafe",
+        "check_date": "2026-02-22",
+        "indoor_seating": "yes",
+        "name": "入里灶咖",
+        "name:en": "Ruly Kitchen",
+        "name:zh": "入里灶咖",
+        "outdoor_seating": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13588877852,
+      "lat": 23.4463479,
+      "lon": 120.5859237,
+      "tags": {
+        "amenity": "cafe",
+        "check_date": "2026-02-22",
+        "cuisine": "coffee_shop;burger;tea;bagel;breakfast",
+        "highchair": "yes",
+        "name": "路易莎咖啡",
+        "name:en": "Louisa Coffee",
+        "name:zh": "路易莎咖啡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571710385,
+      "lat": 23.4579348,
+      "lon": 120.5070103,
+      "tags": {
+        "name": "仁義潭冰館",
+        "phone": "+88652590185",
+        "shop": "confectionery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4621777392,
+      "lat": 23.4610169,
+      "lon": 120.5234587,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "番路鄉",
+        "addr:housenumber": "5-3",
+        "addr:place": "凸湖",
+        "addr:postcode": "602",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "清豐濤月",
+        "name:zh": "清豐濤月",
+        "opening_hours": "We-Mo 11:00-21:00",
+        "phone": "+886 5 259 3133",
+        "website": "http://052593133.boncity.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4121573758,
+      "lat": 23.5044394,
+      "lon": 120.5012167,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "山門石頭咖啡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11436552669,
+      "lat": 23.463841,
+      "lon": 120.559326,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "番路鄉",
+        "addr:housenumber": "1之3",
+        "addr:postcode": "602",
+        "addr:province": "台灣省",
+        "addr:street": "下坑村菜公店",
+        "amenity": "restaurant",
+        "name": "半天岩鵝肉鴨肉小吃",
+        "opening_hours": "Th-Tu 10:00-19:00",
+        "phone": "05 259 4335"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4406642490,
+      "lat": 23.4583504,
+      "lon": 120.5836541,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "番路鄉",
+        "addr:housenumber": "31",
+        "addr:province": "台灣省",
+        "addr:street": "大華公路",
+        "amenity": "restaurant",
+        "name": "德蘭庭園餐廳",
+        "name:zh": "德蘭庭園餐廳",
+        "opening_hours": "Tu-Su 10:00-20:00",
+        "phone": "+886 5 259 0183"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7846629136,
+      "lat": 23.2986694,
+      "lon": 120.592395,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "菊姊鷄肉飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7846629141,
+      "lat": 23.2986949,
+      "lon": 120.5914919,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "佳香餐飲部"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10817688739,
+      "lat": 23.2986969,
+      "lon": 120.591827,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "轉角遇到羹",
+        "opening_hours": "We-Mo 09:00-14:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7846629135,
+      "lat": 23.2990608,
+      "lon": 120.5932438,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "永順自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10110811059,
+      "lat": 23.379101,
+      "lon": 120.6787173,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11068102181,
+      "lat": 23.3096074,
+      "lon": 120.6986615,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop;chinese",
+        "name": "卓武山咖啡農場"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11630327328,
+      "lat": 23.4385378,
+      "lon": 120.6068509,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "番路鄉",
+        "addr:housenumber": "1-9",
+        "addr:place": "觸口村",
+        "addr:postcode": "602",
+        "addr:province": "台灣省",
+        "amenity": "cafe",
+        "branch": "番路觸口店",
+        "contact:facebook": "https://www.facebook.com/people/Teas原味-番路觸口店/100054492549443/",
+        "cuisine": "bubble_tea",
+        "internet_access": "no",
+        "name": "TEA'S原味",
+        "opening_hours": "Mo 08:30-18:30; Tu off; We-Fr 08:30-18:30; Sa-Su 08:30-19:30",
+        "outdoor_seating": "no",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:notes": "yes",
+        "phone": "+886 5 2592112"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11511305131,
+      "lat": 23.443916,
+      "lon": 120.6003602,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "福山酒莊"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767759742,
+      "lat": 23.435126,
+      "lon": 120.6381846,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2858016394,
+      "lat": 23.4064,
+      "lon": 120.6503833,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "龍美手工饅頭"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4819737898,
+      "lat": 23.3997439,
+      "lon": 120.6577278,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "游芭絲鄒族風味餐館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6567389073,
+      "lat": 23.4047755,
+      "lon": 120.6550313,
+      "tags": {
+        "amenity": "cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767625248,
+      "lat": 23.4087,
+      "lon": 120.6551371,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767781274,
+      "lat": 23.4175647,
+      "lon": 120.6514816,
+      "tags": {
+        "amenity": "cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767788628,
+      "lat": 23.4168784,
+      "lon": 120.6506513,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6567398421,
+      "lat": 23.4202541,
+      "lon": 120.6562651,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13584298601,
+      "lat": 23.4250613,
+      "lon": 120.657967,
+      "tags": {
+        "name": "旭隆製茶",
+        "name:en": "Xu Long Zhi Tea",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8041577685,
+      "lat": 23.4237488,
+      "lon": 120.6585015,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿榮的店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767769773,
+      "lat": 23.429352,
+      "lon": 120.6599701,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13658550701,
+      "lat": 23.4302031,
+      "lon": 120.6626276,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Jinglong Café"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13658554401,
+      "lat": 23.4292174,
+      "lon": 120.6598414,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Chunjing"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11186257633,
+      "lat": 23.4323824,
+      "lon": 120.745034,
+      "tags": {
+        "amenity": "cafe",
+        "name": "七彩琉璃咖啡莊園"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709612892,
+      "lat": 23.4609727,
+      "lon": 120.6979812,
+      "tags": {
+        "amenity": "cafe",
+        "name": "阿將的家23咖啡館",
+        "phone": "+88652561930"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767801507,
+      "lat": 23.4680147,
+      "lon": 120.6965234,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3823718157,
+      "lat": 23.4726826,
+      "lon": 120.6964886,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "石桌羊肉店",
+        "phone": "+886 5 256 2506"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571996670,
+      "lat": 23.4747923,
+      "lon": 120.6974991,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767537597,
+      "lat": 23.4730154,
+      "lon": 120.6969968,
+      "tags": {
+        "name": "仙翁裝茶",
+        "name:en": "Xian Weng Tea",
+        "opening_hours": "Mo-Su 09:00-18:00",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11932486269,
+      "lat": 23.4735094,
+      "lon": 120.6976678,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:full": "嘉義縣竹崎鄉中和村20鄰石棹21之18號",
+        "addr:hamlet": "中和村",
+        "addr:housenumber": "21之18",
+        "addr:neighbourhood": "20",
+        "addr:place": "石棹",
+        "addr:province": "台灣省",
+        "addr:street": "阿里山公路",
+        "amenity": "restaurant",
+        "description": "有停車場",
+        "name": "湘Q炒飯炒麵",
+        "phone": "+886 5-2776007"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13208753901,
+      "lat": 23.4727543,
+      "lon": 120.6982036,
+      "tags": {
+        "name": "Alishan Oolong Tea & Black Tea 全成製茶",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13284671924,
+      "lat": 23.4714555,
+      "lon": 120.7048584,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-11-06",
+        "description": "Hotpot is served after 17:00. Before that time they offer drinks and deserts.",
+        "name": "Saiji Tea House",
+        "name:zh": "佐一茶屋",
+        "opening_hours": "08:30-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5840063532,
+      "lat": 23.4743204,
+      "lon": 120.7113233,
+      "tags": {
+        "amenity": "cafe",
+        "name": "楓林咖啡館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13284775426,
+      "lat": 23.4799741,
+      "lon": 120.7038798,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-11-06",
+        "name": "豊合豐禾 景觀餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3794323361,
+      "lat": 23.5040928,
+      "lon": 120.6944022,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿嬤の草仔粿"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047867,
+      "lat": 23.5044814,
+      "lon": 120.6944617,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "街仔尾草仔粿 Bento"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9849690175,
+      "lat": 23.5034502,
+      "lon": 120.6953254,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "donut",
+        "name": "百年檜木甜甜圈"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10788278332,
+      "lat": 23.5022736,
+      "lon": 120.6966144,
+      "tags": {
+        "amenity": "cafe",
+        "name": "翠檒軒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11304228314,
+      "lat": 23.4975989,
+      "lon": 120.7308808,
+      "tags": {
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11186260182,
+      "lat": 23.4546168,
+      "lon": 120.7496778,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "山田小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11186260167,
+      "lat": 23.4553578,
+      "lon": 120.7511079,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "街角"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11186260176,
+      "lat": 23.4561181,
+      "lon": 120.7511927,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "愛玉之家"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11304228318,
+      "lat": 23.4913227,
+      "lon": 120.7542802,
+      "tags": {
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11214981845,
+      "lat": 23.492398,
+      "lon": 120.7547932,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "阿火伯便當",
+        "opening_hours": "Mo-Su 05:00-15:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11214981846,
+      "lat": 23.4927852,
+      "lon": 120.7543244,
+      "tags": {
+        "amenity": "cafe",
+        "name": "十字鳴心咖啡",
+        "phone": "0933-274774"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11304228306,
+      "lat": 23.4927731,
+      "lon": 120.7541105,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "便當",
+        "outdoor_seating": "yes",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5002481021,
+      "lat": 23.5196498,
+      "lon": 120.349188,
+      "tags": {
+        "addr:postcode": "616",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "九天宮月眉鴨肉羹",
+        "name:zh": "九天宮月眉鴨肉羹",
+        "opening_hours": "Su-Fr 11:00-13:30, 17:00-19:00",
+        "phone": "0919120609"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3278087931,
+      "lat": 23.5550233,
+      "lon": 120.3474292,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "新港鴨肉羹"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4435263718,
+      "lat": 23.5563432,
+      "lon": 120.347945,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "正老元祖新港飴"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4435267495,
+      "lat": 23.556312,
+      "lon": 120.347931,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "老楊方塊酥"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4435267497,
+      "lat": 23.5556918,
+      "lon": 120.3476088,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "白面東楊桃汁"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4435267498,
+      "lat": 23.555854,
+      "lon": 120.3476301,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "盛香珍喜餅"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4664952176,
+      "lat": 23.5555454,
+      "lon": 120.3477438,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "臭酸麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4664952177,
+      "lat": 23.5541306,
+      "lon": 120.3456098,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "陳氏姊妹蒸餃",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8399440874,
+      "lat": 23.5555811,
+      "lon": 120.3466214,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "成功牛排"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8399440875,
+      "lat": 23.5555983,
+      "lon": 120.3465115,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "五鮮級平價鍋物"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10694084535,
+      "lat": 23.5543145,
+      "lon": 120.3474994,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:housenumber": "85-5",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85C Bakery Cafe",
+        "name:zh": "85度C",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11365830675,
+      "lat": 23.5555942,
+      "lon": 120.3480322,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:housenumber": "61",
+        "addr:postcode": "616",
+        "addr:province": "台灣省",
+        "addr:street": "登雲路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "新港巷仔內鴨肉羹",
+        "opening_hours": "Tu-Su 09:00-15:30",
+        "outdoor_seating": "yes",
+        "phone": "+886 989 221 918"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13592012428,
+      "lat": 23.5651955,
+      "lon": 120.3203341,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "剪黏主題餐廳",
+        "name:en": "Chien-nien Art Restaurant",
+        "name:zh": "剪黏主題餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4676923319,
+      "lat": 23.5618681,
+      "lon": 120.3243155,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313388,
+      "lat": 23.557838,
+      "lon": 120.346835,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:full": "616嘉義縣新港鄉中正路100號",
+        "addr:housenumber": "100",
+        "addr:province": "台灣省",
+        "addr:street": "中正路",
+        "amenity": "fast_food",
+        "branch": "嘉義新港店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 374 9250",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10694084520,
+      "lat": 23.557752,
+      "lon": 120.3474415,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:housenumber": "19",
+        "addr:province": "台灣省",
+        "addr:street": "大興路",
+        "amenity": "cafe",
+        "branch": "嘉義新港門市",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:zh": "星巴克",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:ja": "スターバックス",
+        "name:zh": "星巴克",
+        "not:name": "新港星巴克",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "operator": "悠旅生活事業股份有限公司",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5268961424,
+      "lat": 23.5302637,
+      "lon": 120.4265738,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:hamlet": "文隆村",
+        "addr:housenumber": "嘉義縣民雄鄉文隆村義橋12號",
+        "addr:place": "義橋",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "amenity": "cafe",
+        "name": "民雄鬼屋咖啡",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "phone": "+886 5 220 8508"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8333600716,
+      "lat": 23.5382558,
+      "lon": 120.4248553,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "2-42",
+        "addr:place": "鴨母坔",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "amenity": "fast_food",
+        "cuisine": "burger",
+        "name": "早安山丘",
+        "opening_hours": "24/7",
+        "operator": "文化米蘭",
+        "phone": "+886 953 816 111",
+        "website": "https://www.chehung.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9482704480,
+      "lat": 23.5550254,
+      "lon": 120.4119391,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "小豬餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4725584592,
+      "lat": 23.5499442,
+      "lon": 120.4247235,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "101",
+        "addr:province": "台灣省",
+        "addr:street": "民新路",
+        "amenity": "restaurant",
+        "name": "宜湘園國際餐飲",
+        "name:zh": "宜湘園餐廳",
+        "phone": "+886 52269577"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5612951021,
+      "lat": 23.5539773,
+      "lon": 120.4268395,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "138",
+        "addr:province": "台灣省",
+        "addr:street": "保生街",
+        "amenity": "restaurant",
+        "name": "花亭日式料理"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7940899423,
+      "lat": 23.5552095,
+      "lon": 120.4258099,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "極細日本拉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313326,
+      "lat": 23.556418,
+      "lon": 120.427645,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "621嘉義縣民雄鄉西安路20號",
+        "addr:housenumber": "20",
+        "addr:province": "台灣省",
+        "addr:street": "西安路",
+        "amenity": "fast_food",
+        "branch": "民雄西安店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 206 6222",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12360662501,
+      "lat": 23.5562701,
+      "lon": 120.4269328,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "57",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "進興街",
+        "amenity": "restaurant",
+        "cuisine": "italian;italian_pizza",
+        "name": "布札諾義式披薩屋",
+        "name:en": "Bazzano Pizzeria",
+        "opening_hours": "Su, Th-Fr 17:00-21:00; Sa 11:30-14:30, 17:00-21:00",
+        "phone": "0986213722"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581417701,
+      "lat": 23.5553363,
+      "lon": 120.4257436,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "189",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "保生街",
+        "amenity": "restaurant",
+        "contact:facebook": "pages/%E6%B0%91%E9%9B%84%E7%B1%B3%E6%BE%A4%E7%81%AB%E9%8D%8B%E5%BA%97/188455917885224",
+        "cuisine": "local",
+        "name": "米澤日式涮涮鍋"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581426901,
+      "lat": 23.5530885,
+      "lon": 120.4277357,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "77",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "保生街",
+        "amenity": "restaurant",
+        "name": "松阪家日式料理"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581560807,
+      "lat": 23.5504375,
+      "lon": 120.4278125,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "1",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "文化路",
+        "amenity": "restaurant",
+        "name": "拉亞漢堡",
+        "website": "https://now.laya.com.tw/table?store=64a4deabc06ca680d4ab2404"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8735785186,
+      "lat": 23.5236816,
+      "lon": 120.4396431,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:wikipedia": "en:85°C Bakery Cafe",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8735785189,
+      "lat": 23.523175,
+      "lon": 120.4397759,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "50嵐",
+        "brand:en": "50 Lan",
+        "brand:wikidata": "Q106926258",
+        "brand:wikipedia": "zh:五十嵐 (臺灣)",
+        "brand:zh": "50嵐",
+        "cuisine": "bubble_tea",
+        "name": "50嵐",
+        "name:en": "50 Lan",
+        "name:zh": "50嵐",
+        "shop": "beverages",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8735785190,
+      "lat": 23.5234148,
+      "lon": 120.4397196,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "可不可熟成紅茶",
+        "brand:en": "Kebuke",
+        "brand:wikidata": "Q45572389",
+        "brand:zh": "可不可熟成紅茶",
+        "cuisine": "bubble_tea",
+        "name": "可不可熟成紅茶",
+        "name:en": "Kebuke",
+        "name:zh": "可不可熟成紅茶",
+        "short_name": "可不可",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8737516450,
+      "lat": 23.5240542,
+      "lon": 120.4396042,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "路易莎咖啡",
+        "brand:en": "Louisa Coffee",
+        "brand:wikidata": "Q96390921",
+        "brand:wikipedia": "zh:路易莎咖啡",
+        "brand:zh": "路易莎咖啡",
+        "cuisine": "coffee_shop",
+        "name": "路易莎咖啡",
+        "name:en": "Louisa Coffee",
+        "name:zh": "路易莎咖啡",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313458,
+      "lat": 23.525652,
+      "lon": 120.439227,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "621嘉義縣民雄鄉建國路三段220號",
+        "addr:housenumber": "220",
+        "addr:province": "台灣省",
+        "addr:street": "建國路三段",
+        "amenity": "fast_food",
+        "branch": "民雄頭橋店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 220 2038",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7369334595,
+      "lat": 23.5272881,
+      "lon": 120.445402,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "芭娜娜早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7369334596,
+      "lat": 23.5274661,
+      "lon": 120.4457592,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "A-bao 早餐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12330750901,
+      "lat": 23.5281152,
+      "lon": 120.4515427,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "63",
+        "addr:province": "台灣省",
+        "addr:street": "光明一街",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "福樂小火鍋",
+        "opening_hours": "Tu-Su 11:00-19:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8737610316,
+      "lat": 23.536296,
+      "lon": 120.4365626,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "shop": "beverages",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12662942964,
+      "lat": 23.5331879,
+      "lon": 120.4370651,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "56",
+        "addr:province": "台灣省",
+        "addr:street": "建國路二段",
+        "amenity": "restaurant",
+        "name": "微笑火雞肉飯",
+        "phone": "+886 5 221 3079"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4668682094,
+      "lat": 23.5493818,
+      "lon": 120.4339239,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "大埔鐵板燒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7940862805,
+      "lat": 23.5503535,
+      "lon": 120.4335461,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "15",
+        "addr:province": "台灣省",
+        "addr:street": "建國路二段",
+        "amenity": "restaurant",
+        "disused:name": "民雄鵝肉太郎老店",
+        "disused:phone": "+886 5 206 3438",
+        "name": "民雄鵝肉太郎老店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8399524440,
+      "lat": 23.5495534,
+      "lon": 120.4333654,
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "必勝客",
+        "brand:en": "Pizza Hut",
+        "brand:wikidata": "Q191615",
+        "brand:wikipedia": "en:Pizza Hut",
+        "brand:zh": "必勝客",
+        "cuisine": "pizza",
+        "name": "必勝客",
+        "name:en": "Pizza Hut",
+        "name:zh": "必勝客",
+        "operator": "富利餐飲股份有限公司",
+        "operator:en": "JARDINE FOOD SERVICES (TAIWAN) CO., LTD.",
+        "operator:zh": "富利餐飲股份有限公司"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2757745186,
+      "lat": 23.5563599,
+      "lon": 120.4294049,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "68",
+        "addr:province": "台灣省",
+        "addr:street": "中樂路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "十方如意素食",
+        "phone": "+886 5 226 2689"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4665222336,
+      "lat": 23.5550185,
+      "lon": 120.434241,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "麥當勞",
+        "brand:en": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "brand:wikipedia": "zh:麦当劳",
+        "brand:zh": "麥當勞",
+        "brand:zh-Hant": "麥當勞",
+        "cuisine": "burger",
+        "name": "麥當勞",
+        "name:en": "McDonald's",
+        "name:ja": "マクドナルド",
+        "name:zh": "麥當勞",
+        "name:zh-Hant": "麥當勞",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4667977063,
+      "lat": 23.5561681,
+      "lon": 120.4293973,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:wikipedia": "en:85C Bakery Cafe",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6304972886,
+      "lat": 23.555588,
+      "lon": 120.4323193,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6304973288,
+      "lat": 23.5562953,
+      "lon": 120.431575,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "1-1",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "中樂路",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "民雄鵝肉町",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "phone": "052265987"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7660668075,
+      "lat": 23.5561023,
+      "lon": 120.4298699,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "照記芋圓"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7875427484,
+      "lat": 23.5559597,
+      "lon": 120.4303499,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "越南美食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7875461386,
+      "lat": 23.55624,
+      "lon": 120.4310407,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "民雄色味香"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7875461387,
+      "lat": 23.556353,
+      "lon": 120.4314589,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "民雄大慶鵝肉"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7875461388,
+      "lat": 23.5562235,
+      "lon": 120.4315386,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "33",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "和平路",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "正宗民雄鵝肉亭",
+        "opening_hours": "Mo-Su 10:30-19:30",
+        "phone": "052061602"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7875461389,
+      "lat": 23.5556757,
+      "lon": 120.4313417,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "民雄小南排骨便當"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7875461390,
+      "lat": 23.5556241,
+      "lon": 120.4313309,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "民雄鵝肉慶"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7940897442,
+      "lat": 23.5553142,
+      "lon": 120.4310834,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "621嘉義縣民雄鄉和平路1號",
+        "addr:housenumber": "1",
+        "addr:province": "台灣省",
+        "addr:street": "和平路",
+        "name": "歐香蛋糕",
+        "phone": "+886 5 226 0499",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10269328309,
+      "lat": 23.5516012,
+      "lon": 120.4290389,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "26",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "文化路",
+        "amenity": "restaurant",
+        "cuisine": "asian;pizza",
+        "diet:vegetarian": "yes",
+        "name": "蔬房",
+        "name:en": "PC's",
+        "name:zh": "蔬房",
+        "opening_hours": "We-Mo 11:30-14:00, 16:30-20:30",
+        "phone": "05 226 1867"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12114211284,
+      "lat": 23.5521229,
+      "lon": 120.4306175,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "民雄鵝肉太郎老店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581400401,
+      "lat": 23.5569233,
+      "lon": 120.4300336,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "20",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "昇平路",
+        "amenity": "restaurant",
+        "contact:facebook": "100086467160625",
+        "name": "阿吉麵攤"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581413501,
+      "lat": 23.5562454,
+      "lon": 120.4290194,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "99",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "中樂路",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "王家豆花",
+        "phone": "+886 5 2266676"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581416801,
+      "lat": 23.5562145,
+      "lon": 120.4291904,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "91",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "中樂路",
+        "amenity": "restaurant",
+        "contact:facebook": "pages/%E9%98%BF%E5%AF%AC%E7%9A%84%E5%BA%97-%E6%B0%B4%E9%A4%83%E5%A5%BD%E5%A5%BD%E5%90%83/211008072353835",
+        "name": "阿寬的店手工水餃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581558301,
+      "lat": 23.5520663,
+      "lon": 120.4295401,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "28",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "文化路",
+        "amenity": "restaurant",
+        "contact:facebook": "61566974458938",
+        "name": "松禾—便當 &咖喱飯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581560806,
+      "lat": 23.5518006,
+      "lon": 120.4292013,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "26-40",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "文化路",
+        "amenity": "restaurant",
+        "name": "福日小売所｜金工&早午餐",
+        "website": "https://portaly.cc/fuday"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2776753081,
+      "lat": 23.5458584,
+      "lon": 120.4601846,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "51",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "新忠路",
+        "amenity": "restaurant",
+        "diet:vegan": "only",
+        "name": "素食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5694420269,
+      "lat": 23.5446951,
+      "lon": 120.4765085,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "松山土窯羊肉",
+        "website": "https://www.unclesheep.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313329,
+      "lat": 23.5554413,
+      "lon": 120.4715203,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "621嘉義縣民雄鄉神農路89號",
+        "addr:housenumber": "89",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "fast_food",
+        "branch": "嘉義中大店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 272 3386",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480831013,
+      "lat": 23.5568679,
+      "lon": 120.4714689,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "131",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "restaurant",
+        "name": "品味香快炒",
+        "opening_hours": "Sa-Th 12:00-13:50, 17:00-20:20",
+        "phone": "+886 0985766337",
+        "website": "https://www.facebook.com/%E5%93%81%E5%91%B3%E9%A6%99%E5%BF%AB%E7%82%92-308555465874985/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480831014,
+      "lat": 23.5568367,
+      "lon": 120.4714673,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "花漾廚房"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931148,
+      "lat": 23.555343,
+      "lon": 120.4715212,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "神農美食坊"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931149,
+      "lat": 23.5551901,
+      "lon": 120.4715322,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "中正快炒"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931150,
+      "lat": 23.555148,
+      "lon": 120.4715342,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "米六里"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931152,
+      "lat": 23.5550632,
+      "lon": 120.4715452,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "ㄎㄎ韓食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931153,
+      "lat": 23.5555039,
+      "lon": 120.4715209,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "薩克廚房"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931155,
+      "lat": 23.5551024,
+      "lon": 120.4715346,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "牛筋伯爵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480944942,
+      "lat": 23.55655,
+      "lon": 120.4714563,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480944943,
+      "lat": 23.5563728,
+      "lon": 120.4714563,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "地中海美食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480944944,
+      "lat": 23.5566162,
+      "lon": 120.4714601,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "129-1",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "cafe",
+        "contact:facebook": "Teas%E5%8E%9F%E5%91%B3-%E4%B8%AD%E6%AD%A3%E5%A4%A7%E5%AD%B8%E5%BA%97-101986055358639",
+        "cuisine": "bubble_tea",
+        "name": "Tea's原味"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480944945,
+      "lat": 23.5564523,
+      "lon": 120.4714562,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "129-3",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "restaurant",
+        "name": "晨間廚房"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613220,
+      "lat": 23.5565948,
+      "lon": 120.4719007,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "東方美早午餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613221,
+      "lat": 23.5564129,
+      "lon": 120.4718805,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "紅樓極麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613222,
+      "lat": 23.5566422,
+      "lon": 120.4719057,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "黃媽媽的店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613223,
+      "lat": 23.5565594,
+      "lon": 120.4719031,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "丼飽處"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613224,
+      "lat": 23.5564863,
+      "lon": 120.4719072,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "泰麻吉"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613225,
+      "lat": 23.5567835,
+      "lon": 120.4719424,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "古城麻辣燙"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613226,
+      "lat": 23.556793,
+      "lon": 120.4723042,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "豐正食堂"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613227,
+      "lat": 23.5566893,
+      "lon": 120.4724475,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "小羚火鍋"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613228,
+      "lat": 23.5568038,
+      "lon": 120.4724215,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "傻師傅神農店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613229,
+      "lat": 23.5568087,
+      "lon": 120.4725013,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "榕樹下"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613230,
+      "lat": 23.5568145,
+      "lon": 120.4725776,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "嘉農小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613231,
+      "lat": 23.5568137,
+      "lon": 120.4726281,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "鹿初Brunch"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613232,
+      "lat": 23.5566962,
+      "lon": 120.4727853,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "俗頭"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613233,
+      "lat": 23.5566897,
+      "lon": 120.4720241,
+      "tags": {
+        "addr:postcode": "621",
+        "amenity": "restaurant",
+        "name": "阿梅簡餐便當",
+        "phone": "05 272 3084"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613234,
+      "lat": 23.5566853,
+      "lon": 120.4722085,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "二口食堂"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789613235,
+      "lat": 23.5566982,
+      "lon": 120.4721138,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "a咖牛排"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11289991160,
+      "lat": 23.5543885,
+      "lon": 120.4684357,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "186",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "三興路",
+        "amenity": "restaurant",
+        "cuisine": "italian;japanese",
+        "diet:lacto_vegetarian": "yes",
+        "diet:ovo_vegetarian": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "蔬香是家",
+        "name:en": "Veggie House",
+        "name:zh": "蔬香是家",
+        "opening_hours": "Mo-Fr 10:00-14:30",
+        "phone": "+886 0965742065",
+        "takeaway": "yes",
+        "website": "https://www.facebook.com/VeggieHouse2022"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12348544530,
+      "lat": 23.5554821,
+      "lon": 120.4718875,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "艾絲"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581120603,
+      "lat": 23.5566356,
+      "lon": 120.4709967,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "7",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農二街",
+        "amenity": "restaurant",
+        "contact:facebook": "%E8%B1%AA%E7%B7%AF%E9%BA%B5%E9%A3%9F%E9%A4%A8-1551008055216437",
+        "cuisine": "local",
+        "name": "豪緯麵食館",
+        "phone": "+886 5 2723636"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581121901,
+      "lat": 23.5568955,
+      "lon": 120.4714621,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "133",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "蜂炸雞 超級大雞排",
+        "phone": "+886 0958091035"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581142901,
+      "lat": 23.5566365,
+      "lon": 120.4708794,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "11",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農二街",
+        "amenity": "restaurant",
+        "contact:instagram": "cindy._.handmade",
+        "cuisine": "coffee_shop;tea",
+        "name": "月亮與貓｜貓貓甜點店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13580890401,
+      "lat": 23.5567227,
+      "lon": 120.4778939,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "大樹下簡餐便當",
+        "phone": "052720905"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13580901302,
+      "lat": 23.5561513,
+      "lon": 120.4792031,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "26",
+        "addr:place": "三興村",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "轉角早餐店",
+        "phone": "+886 52722814"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11003412020,
+      "lat": 23.5578399,
+      "lon": 120.42847,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "93號",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "復興路",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "慢靈魂",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "phone": "+886 52266832",
+        "website": "https://slowsoul.shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13580941601,
+      "lat": 23.5575232,
+      "lon": 120.4242059,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "46-103",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "西安路",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "十四滷",
+        "phone": "+886 0901005061"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11250482838,
+      "lat": 23.6047831,
+      "lon": 120.4008642,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "溪口鄉",
+        "addr:housenumber": "33-1",
+        "addr:province": "台灣省",
+        "addr:street": "中正東路",
+        "amenity": "cafe",
+        "internet_access": "wlan",
+        "name": "玉津",
+        "name:en": "YJ Coffee",
+        "name:zh": "玉津",
+        "website": "https://www.yujincafe.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4564848493,
+      "lat": 23.5936655,
+      "lon": 120.424082,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2757745187,
+      "lat": 23.5572398,
+      "lon": 120.4297233,
+      "tags": {
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "民雄素食自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2757745189,
+      "lat": 23.5574442,
+      "lon": 120.4295587,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "70",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "復興路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "民雄正宗素食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2757745190,
+      "lat": 23.5573127,
+      "lon": 120.4295896,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "49",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "復興路",
+        "amenity": "restaurant",
+        "diet:vegan": "only",
+        "name": "臭仙臭豆腐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5643568439,
+      "lat": 23.5569662,
+      "lon": 120.4324355,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "21",
+        "addr:province": "台灣省",
+        "addr:street": "東榮路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "渡對"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7686326694,
+      "lat": 23.5596182,
+      "lon": 120.4336693,
+      "tags": {
+        "air_conditioning": "yes",
+        "amenity": "fast_food",
+        "brand": "肯德基",
+        "brand:en": "KFC",
+        "brand:wikidata": "Q524757",
+        "brand:wikipedia": "zh:肯德基",
+        "brand:zh": "肯德基",
+        "cuisine": "chicken",
+        "delivery": "yes",
+        "level": "1",
+        "name": "肯德基",
+        "name:en": "KFC",
+        "name:ja": "ケンタッキーフライドチキン",
+        "name:zh": "肯德基",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "payment:ep_easycard": "yes",
+        "smoking": "no",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7686326695,
+      "lat": 23.5597695,
+      "lon": 120.4336951,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "爭鮮迴轉壽司 民雄店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8737658244,
+      "lat": 23.5569702,
+      "lon": 120.4333466,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "拿坡里披薩"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8737658245,
+      "lat": 23.5571743,
+      "lon": 120.4333413,
+      "tags": {
+        "name": "聖保羅Q餅",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581391601,
+      "lat": 23.5584298,
+      "lon": 120.429727,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "宅豆花"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2757745191,
+      "lat": 23.5572797,
+      "lon": 120.4370706,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "6-20",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "東榮路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "素味珍素食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7147795863,
+      "lat": 23.5572983,
+      "lon": 120.436486,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "嘉義縣民雄鄉東榮村1鄰中庄6號之3",
+        "addr:hamlet": "東榮村",
+        "addr:housenumber": "6",
+        "addr:neighbourhood": "1",
+        "addr:place": "中庄",
+        "addr:province": "台灣省",
+        "addr:unit": "3",
+        "amenity": "restaurant",
+        "name": "阿寶早午餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7147795864,
+      "lat": 23.5573352,
+      "lon": 120.4373604,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "喬登麵包店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168397748,
+      "lat": 23.55722,
+      "lon": 120.4385758,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "beef_noodle",
+        "name": "周董牛肉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2734317296,
+      "lat": 23.5613088,
+      "lon": 120.4713802,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "元氣早餐",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4393601017,
+      "lat": 23.557961,
+      "lon": 120.469756,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "189",
+        "addr:postcode": "62145",
+        "addr:province": "台灣省",
+        "addr:street": "裕農路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "A-bao",
+        "opening_hours": "Mo-Su 06:00-20:00",
+        "phone": "+886-5-272-0677"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4393601018,
+      "lat": 23.5582703,
+      "lon": 120.4697647,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "195",
+        "addr:postcode": "62145",
+        "addr:province": "台灣省",
+        "addr:street": "裕農路",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "三米藍",
+        "name:en": "samira",
+        "name:zh": "三米藍",
+        "opening_hours": "Mo-Tu 11:30-21:00; Th-Su 11:30-21:00",
+        "phone": "+886-5-272-1112"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4393601019,
+      "lat": 23.5578545,
+      "lon": 120.4697517,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "187",
+        "addr:postcode": "62145",
+        "addr:province": "台灣省",
+        "addr:street": "裕農路",
+        "amenity": "restaurant",
+        "cuisine": "chicken",
+        "name": "即食樂",
+        "name:en": "Cheese Fun",
+        "name:zh": "即食樂",
+        "opening_hours": "Mo 17:00-21:00; Tu-Fr 11:30-14:30,17:00-21:00; Sa-Su 11:30-15:00,17:00-21:00",
+        "phone": "+886-5-272-3456"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4393601020,
+      "lat": 23.5581697,
+      "lon": 120.4697542,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "193",
+        "addr:postcode": "62145",
+        "addr:province": "台灣省",
+        "addr:street": "裕農路",
+        "amenity": "ice_cream",
+        "name": "花圓巧芋",
+        "opening_hours": "Mo-Su 17:00-23:59",
+        "phone": "+886-5-272-1778"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4393601021,
+      "lat": 23.557546,
+      "lon": 120.4697367,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "181",
+        "addr:postcode": "62145",
+        "addr:province": "台灣省",
+        "addr:street": "裕農路",
+        "amenity": "cafe",
+        "name": "隱客廳",
+        "name:en": "Ink Hall",
+        "name:zh": "隱客廳",
+        "opening_hours": "Mo-Su 11:00-23:45",
+        "phone": "+886-5-272-1085"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4393601023,
+      "lat": 23.5576496,
+      "lon": 120.4697518,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "183",
+        "addr:postcode": "62145",
+        "addr:province": "台灣省",
+        "addr:street": "裕農路",
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "8鍋時尚新穎小火鍋",
+        "phone": "+886-5-272-0508"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5209859933,
+      "lat": 23.5572464,
+      "lon": 120.4712138,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "5",
+        "addr:postcode": "62102",
+        "addr:province": "台灣省",
+        "addr:street": "裕農一街",
+        "amenity": "restaurant",
+        "capacity": "50",
+        "cuisine": "早午餐;飲料",
+        "name": "i嘎嗶複合式餐廳",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "outdoor_seating": "no",
+        "phone": "+886 5 2723659",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9481587609,
+      "lat": 23.557293,
+      "lon": 120.4698997,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "健康牛肉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9481587821,
+      "lat": 23.5588177,
+      "lon": 120.4693133,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "431",
+        "addr:province": "台灣省",
+        "addr:street": "大學路一段",
+        "amenity": "restaurant",
+        "contact:facebook": "Gr.052720000",
+        "cuisine": "local",
+        "name": "誠石火鍋"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789575414,
+      "lat": 23.558936,
+      "lon": 120.4690652,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "437",
+        "addr:province": "台灣省",
+        "addr:street": "大學路一段",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "123活力早餐屋"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789575416,
+      "lat": 23.5577494,
+      "lon": 120.4697488,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "瘋beef"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789596717,
+      "lat": 23.558656,
+      "lon": 120.4696385,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "嘉義縣民雄鄉三興村7鄰大學路一段423號",
+        "addr:hamlet": "三興村",
+        "addr:housenumber": "423",
+        "addr:neighbourhood": "7",
+        "addr:province": "台灣省",
+        "addr:street": "大學路一段",
+        "amenity": "restaurant",
+        "name": "麥香堡早午餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789596720,
+      "lat": 23.5572366,
+      "lon": 120.470923,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Yes 厚切雞排"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789596721,
+      "lat": 23.5572359,
+      "lon": 120.4708273,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "曉品屋歐式餐飲"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789596722,
+      "lat": 23.5572494,
+      "lon": 120.4713536,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "3",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農一街",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "伊卓島",
+        "opening_hours": "Mo-Fr 11:00-14:00, 17:00-21:00",
+        "phone": "052722889"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789596723,
+      "lat": 23.5570499,
+      "lon": 120.4714653,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "六妹食堂"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789600838,
+      "lat": 23.558965,
+      "lon": 120.468794,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "灶鍋®健康水煮，鍋燒，炒泡麵，鍋物"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789600839,
+      "lat": 23.5589207,
+      "lon": 120.4687471,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "侯記中式早餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789600840,
+      "lat": 23.5588765,
+      "lon": 120.4687201,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "豪記滷味"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9789600841,
+      "lat": 23.5588252,
+      "lon": 120.4686885,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "財哥鹹酥雞"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12037641521,
+      "lat": 23.5572372,
+      "lon": 120.471007,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "9",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "裕農一街",
+        "amenity": "restaurant",
+        "branch": "嘉義中正店",
+        "brand": "韓金湯匙無人拉麵",
+        "cuisine": "chinese",
+        "disused:name": "Simple fit",
+        "name": "Simple Fit 簡單瘦 健康餐",
+        "name:en": "Simple Fit",
+        "opening_hours": "Mo-Fr 11:00-13:30, 17:00-19:30",
+        "phone": "0936664113"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12311446001,
+      "lat": 23.5611522,
+      "lon": 120.4715021,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "62102嘉義縣民雄鄉三興村7鄰大學路一段168號",
+        "addr:housenumber": "168",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "大學路一段",
+        "addr:village": "三興村",
+        "amenity": "restaurant",
+        "branch": "中正店",
+        "internet_access": "wlan",
+        "name": "湖畔咖啡",
+        "opening_hours": "Mo-Fr 11:00-14:00, 17:00-20:00",
+        "phone": "+886 5 272 1617"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13580883401,
+      "lat": 23.560744,
+      "lon": 120.4721559,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "168",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "大學路一段",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "路易莎"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581101201,
+      "lat": 23.5572357,
+      "lon": 120.4714591,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "147",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "楊家豆漿",
+        "phone": "+886 5 2722258"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581120201,
+      "lat": 23.5569464,
+      "lon": 120.4714614,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "135",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "早安山丘",
+        "phone": "+886 5 2722392"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13581267202,
+      "lat": 23.558739,
+      "lon": 120.4694655,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "421",
+        "addr:province": "台灣省",
+        "addr:street": "大學路一段",
+        "amenity": "restaurant",
+        "name": "百田中西式早午餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9480931151,
+      "lat": 23.5569283,
+      "lon": 120.4752541,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:full": "嘉義縣民雄鄉正義一街66號",
+        "addr:housenumber": "66",
+        "addr:province": "台灣省",
+        "addr:street": "正義一街",
+        "amenity": "restaurant",
+        "name": "大四喜牛肉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10153734674,
+      "lat": 23.5581403,
+      "lon": 120.4765502,
+      "tags": {
+        "amenity": "cafe",
+        "indoor_seating": "yes",
+        "name": "果然製物所",
+        "outdoor_seating": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12347754901,
+      "lat": 23.6006604,
+      "lon": 120.4529661,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:housenumber": "33",
+        "addr:province": "台灣省",
+        "addr:street": "中正路400巷",
+        "amenity": "restaurant",
+        "cuisine": "vietnamese",
+        "name": "金發越南美食",
+        "opening_hours": "Tu-Su 10:00-14:00, 16:30-19:30",
+        "phone": "0981505107"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13031373802,
+      "lat": 23.6021312,
+      "lon": 120.4489279,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:housenumber": "67",
+        "addr:postcode": "622",
+        "addr:province": "台灣省",
+        "addr:street": "民生北路",
+        "amenity": "restaurant",
+        "contact:facebook": "100075512813106",
+        "cuisine": "chinese;local",
+        "name": "伙伴朝午食坊",
+        "opening_hours": "Mo-Su 09:00-15:30, 17:00-20:00",
+        "phone": "+886 5 264 1116",
+        "website": "https://www.facebook.com/profile.php?id=100075512813106&mibextid=ZbWKwL"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7706646538,
+      "lat": 23.6039111,
+      "lon": 120.4540604,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "三媽臭臭鍋大林店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7716310118,
+      "lat": 23.6040911,
+      "lon": 120.4546392,
+      "tags": {
+        "amenity": "cafe",
+        "branch": "大林店",
+        "brand": "50嵐",
+        "brand:en": "50 Lan",
+        "brand:wikidata": "Q106926258",
+        "brand:zh": "50嵐",
+        "cuisine": "bubble_tea",
+        "name": "50嵐",
+        "name:en": "50 Lan",
+        "name:zh": "50嵐",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:ep_easycard": "yes",
+        "shop": "beverages",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4272365531,
+      "lat": 23.5970735,
+      "lon": 120.4579769,
+      "tags": {
+        "air_conditioning": "no",
+        "amenity": "restaurant",
+        "capacity": "0",
+        "name": "第一香無骨鹹酥雞",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4717658471,
+      "lat": 23.6025222,
+      "lon": 120.4555347,
+      "tags": {
+        "amenity": "cafe",
+        "name": "大十咖啡店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4717658473,
+      "lat": 23.6023627,
+      "lon": 120.4553587,
+      "tags": {
+        "name": "濟陽衍派",
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054544,
+      "lat": 23.6019199,
+      "lon": 120.4608179,
+      "tags": {
+        "air_conditioning": "no",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "internet_access": "wlan",
+        "min_age": "0",
+        "name": "A-bao house 大林店",
+        "opening_hours": "Mo-Su 05:30-11:30",
+        "outdoor_seating": "yes",
+        "reservation": "no",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054548,
+      "lat": 23.597425,
+      "lon": 120.458508,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:full": "622嘉義縣大林鎮新興街下潭底23-7號",
+        "addr:housenumber": "23-7",
+        "addr:place": "下潭底",
+        "addr:province": "台灣省",
+        "addr:street": "新興街",
+        "amenity": "fast_food",
+        "branch": "嘉義大林店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 265 1007",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054549,
+      "lat": 23.5973336,
+      "lon": 120.4585046,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese;taiwanese",
+        "name": "幸福麵攤",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054550,
+      "lat": 23.5972158,
+      "lon": 120.458473,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "currency:NTD": "yes",
+        "name": "Tea's 原味"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054551,
+      "lat": 23.5974763,
+      "lon": 120.4582362,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese;taiwanese",
+        "name": "台北小炒",
+        "outdoor_seating": "yes",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054552,
+      "lat": 23.5970505,
+      "lon": 120.4581708,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "菩提天然素食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054554,
+      "lat": 23.5970815,
+      "lon": 120.4579159,
+      "tags": {
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "chinese;american;taiwanese",
+        "delivery": "yes",
+        "level": "2",
+        "name": "艾快斯牛排簡餐",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054555,
+      "lat": 23.5970939,
+      "lon": 120.457837,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "池上自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054556,
+      "lat": 23.5971166,
+      "lon": 120.4577445,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "夏綠地自助餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582945,
+      "lat": 23.600068,
+      "lon": 120.4604698,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "萬佳鄉早餐",
+        "outdoor_seating": "yes",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582954,
+      "lat": 23.6023942,
+      "lon": 120.4564601,
+      "tags": {
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "taiwanese;chinese",
+        "delivery": "no",
+        "name": "廣東老鄉",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582969,
+      "lat": 23.6013559,
+      "lon": 120.455625,
+      "tags": {
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "深海深美食",
+        "outdoor_seating": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13532712024,
+      "lat": 23.5981221,
+      "lon": 120.4585969,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "name": "得正"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13532712025,
+      "lat": 23.5974818,
+      "lon": 120.4585084,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "name": "水巷茶弄"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13532746815,
+      "lat": 23.5981621,
+      "lon": 120.4585963,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "禾家早午餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582939,
+      "lat": 23.6017064,
+      "lon": 120.4620923,
+      "tags": {
+        "air_conditioning": "no",
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "level": "1",
+        "name": "大林椪皮丸子羹麵",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4668709331,
+      "lat": 23.6062297,
+      "lon": 120.4559352,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:wikipedia": "en:85C Bakery Cafe",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7672729704,
+      "lat": 23.6029237,
+      "lon": 120.4600396,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:housenumber": "214",
+        "addr:postcode": "62212",
+        "addr:province": "台灣省",
+        "addr:street": "中興路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "三郎豆花店",
+        "opening_hours": "Mo-Su 11:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7692054547,
+      "lat": 23.6031255,
+      "lon": 120.459825,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "chinese;taiwanese",
+        "delivery": "no",
+        "level": "1",
+        "name": "虱目魚湯/草魚湯",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582946,
+      "lat": 23.6036608,
+      "lon": 120.4568897,
+      "tags": {
+        "air_conditioning": "no",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "level": "1",
+        "name": "東方美早餐",
+        "outdoor_seating": "yes",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582947,
+      "lat": 23.6037072,
+      "lon": 120.4559191,
+      "tags": {
+        "air_conditioning": "yes",
+        "name": "世唯烘培坊-大林店",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7695582948,
+      "lat": 23.6038055,
+      "lon": 120.4562222,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "name": "遠香滷肉飯",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313392,
+      "lat": 23.603559,
+      "lon": 120.45519,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:full": "622嘉義縣大林鎮中山路109號",
+        "addr:housenumber": "109",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "fast_food",
+        "branch": "大林中山店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 265 8561",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10132693217,
+      "lat": 23.6043324,
+      "lon": 120.455441,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:housenumber": "140",
+        "addr:postcode": "622",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "restaurant",
+        "name": "阿鳳越南口味小吃",
+        "opening_hours": "Mo-Su 10:30-19:00",
+        "phone": "052649520"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8764833869,
+      "lat": 23.5119496,
+      "lon": 120.4911549,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "芳榮牛肉麵"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10683141005,
+      "lat": 23.517185,
+      "lon": 120.548742,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:housenumber": "151之2",
+        "addr:postcode": "604",
+        "addr:province": "台灣省",
+        "addr:street": "坑仔坪",
+        "amenity": "restaurant",
+        "name": "嘉義竹崎火雞肉飯",
+        "opening_hours": "Mo-Su 07:00-20:00",
+        "phone": "052617625"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313626,
+      "lat": 23.518794,
+      "lon": 120.548912,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:full": "604嘉義縣竹崎鄉中華路7號",
+        "addr:housenumber": "7",
+        "addr:province": "台灣省",
+        "addr:street": "中華路",
+        "amenity": "fast_food",
+        "branch": "嘉義竹崎店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 261 8393",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12632523473,
+      "lat": 23.5211157,
+      "lon": 120.5503291,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:full": "604嘉義縣竹崎鄉中正路1號",
+        "addr:housenumber": "1",
+        "addr:postcode": "604",
+        "addr:province": "台灣省",
+        "addr:street": "中正路",
+        "amenity": "restaurant",
+        "branch": "竹崎總店",
+        "cuisine": "肉圓",
+        "name": "竹崎老店肉圓羊肉湯",
+        "phone": "052613378"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8490731217,
+      "lat": 23.586225,
+      "lon": 120.4994607,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:housenumber": "1號",
+        "addr:province": "台灣省",
+        "addr:street": "大埔美園區十六路",
+        "amenity": "restaurant",
+        "name": "楓丹白露"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594720605,
+      "lat": 23.5999471,
+      "lon": 120.5125925,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13594720642,
+      "lat": 23.6004921,
+      "lon": 120.5105483,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "50嵐",
+        "brand:en": "50 Lan",
+        "brand:wikidata": "Q106926258",
+        "brand:zh": "50嵐",
+        "cuisine": "bubble_tea",
+        "name": "50嵐",
+        "name:en": "50 Lan",
+        "name:zh": "50嵐",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3953507988,
+      "lat": 23.578778,
+      "lon": 120.5559095,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3953507992,
+      "lat": 23.5780023,
+      "lon": 120.5565864,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12548016873,
+      "lat": 23.5823817,
+      "lon": 120.5588006,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "96",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "cafe",
+        "branch": "梅山中山店",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "cuisine": "bubble_tea",
+        "delivery": "yes",
+        "internet_access": "no",
+        "name": "鮮茶道",
+        "opening_hours": "09:00-18:30",
+        "outdoor_seating": "no",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:notes": "yes",
+        "phone": "+886 5 2622588",
+        "takeaway": "only",
+        "website": "http://www.presotea.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7158038561,
+      "lat": 23.582041,
+      "lon": 120.5607783,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "tea;waffle",
+        "name": "徐徐品創",
+        "name:en": "Xu-Xu Creative House",
+        "name:zh": "徐徐品創",
+        "outdoor_seating": "garden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6261920505,
+      "lat": 23.587348,
+      "lon": 120.5498127,
+      "tags": {
+        "name": "寶勝茶葉",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4748078221,
+      "lat": 23.5878899,
+      "lon": 120.555325,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "76",
+        "addr:province": "台灣省",
+        "addr:street": "華山路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "梅山肉圓",
+        "name:en": "Meishan Taiwanese Meatballs",
+        "name:ja_rm": "Meishan Taiwanese Meatballs",
+        "name:ko-Latn": "Meishan Taiwanese Meatballs",
+        "name:zh": "梅山肉圓",
+        "opening_hours": "Tu-Sa 01:30-17:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313758,
+      "lat": 23.584085,
+      "lon": 120.556997,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:full": "603嘉義縣梅山鄉中山路277號",
+        "addr:housenumber": "277",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "fast_food",
+        "branch": "嘉義梅山店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 5 262 3900",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12548016870,
+      "lat": 23.5848082,
+      "lon": 120.5556663,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "349",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "古味香",
+        "opening_hours": "05:30-13:00",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12548016871,
+      "lat": 23.5849343,
+      "lon": 120.5557505,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "276",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "cafe",
+        "branch": "中山店",
+        "brand": "清心福全",
+        "brand:en": "Ching Shin",
+        "brand:wikidata": "Q10391229",
+        "brand:zh": "清心福全",
+        "cuisine": "bubble_tea",
+        "delivery": "yes",
+        "internet_access": "no",
+        "name": "清心福全",
+        "name:en": "Ching Shin",
+        "name:zh": "清心福全",
+        "opening_hours": "8:30-20:30",
+        "outdoor_seating": "no",
+        "phone": "+886 5 2626269",
+        "takeaway": "only",
+        "website": "https://www.chingshin.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12548016872,
+      "lat": 23.5848943,
+      "lon": 120.5554599,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "357",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "中山路",
+        "amenity": "cafe",
+        "branch": "梅山店",
+        "cuisine": "bubble_tea",
+        "internet_access": "no",
+        "name": "紅茶幫",
+        "opening_hours": "06:00-21:00",
+        "outdoor_seating": "no",
+        "phone": "+886 5 2622522",
+        "takeaway": "only"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9526244121,
+      "lat": 23.5168773,
+      "lon": 120.593731,
+      "tags": {
+        "amenity": "cafe",
+        "name": "若蘭市集&山坡咖啡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6747365086,
+      "lat": 23.5499161,
+      "lon": 120.6322808,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "9",
+        "addr:province": "台灣省",
+        "addr:street": "太興村溪頭",
+        "amenity": "restaurant",
+        "name": "華姐野菜舖子",
+        "phone": "+886 5 257 1608"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6747364085,
+      "lat": 23.5522597,
+      "lon": 120.6321178,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "19-1",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "太興村溪頭",
+        "amenity": "restaurant",
+        "name": "草本傳奇",
+        "opening_hours": "Tu-Su 11:30-18:00",
+        "phone": "+886 933 359 359"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6573017985,
+      "lat": 23.5396364,
+      "lon": 120.6645346,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "117",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "瑞里村",
+        "name": "嘻香糖記",
+        "opening_hours": "Mo-Su 08:00-16:00",
+        "phone": "+886912129686",
+        "shop": "confectionery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4537395323,
+      "lat": 23.546545,
+      "lon": 120.6805146,
+      "tags": {
+        "amenity": "cafe",
+        "name": "綠色隧道休息站"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4092136062,
+      "lat": 23.5606649,
+      "lon": 120.6035974,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:full": "嘉義縣梅山鄉太平村大坪75-1號",
+        "addr:housenumber": "75-1",
+        "addr:place": "大坪",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "后咖啡",
+        "outdoor_seating": "no",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:credit_cards": "no",
+        "payment:notes": "yes",
+        "phone": "+886 984 190 368",
+        "takeaway": "yes",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7246764958,
+      "lat": 23.560578,
+      "lon": 120.6018797,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "和平"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7246994029,
+      "lat": 23.5604201,
+      "lon": 120.6018104,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "空氣圖書館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7284338585,
+      "lat": 23.56079,
+      "lon": 120.60336,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "梅山鄉",
+        "addr:housenumber": "31",
+        "addr:postcode": "603",
+        "addr:province": "台灣省",
+        "addr:street": "太平村大坪",
+        "amenity": "restaurant",
+        "cuisine": "beef_noodle",
+        "name": "大坪牛肉麵",
+        "phone": "+886 5 257 1466"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5748872821,
+      "lat": 23.5695358,
+      "lon": 120.6219964,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10105436427,
+      "lat": 23.5861764,
+      "lon": 120.6219416,
+      "tags": {
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "頂尖觀光餐廳",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3270557180,
+      "lat": 23.5047744,
+      "lon": 120.694666,
+      "tags": {
+        "name": "茴春堂",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3270557188,
+      "lat": 23.5055572,
+      "lon": 120.6957564,
+      "tags": {
+        "name": "鴻茗園",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047859,
+      "lat": 23.5051892,
+      "lon": 120.6948934,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "蘭香食堂",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047860,
+      "lat": 23.5052517,
+      "lon": 120.6948848,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "登山食堂"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047862,
+      "lat": 23.5049272,
+      "lon": 120.6947545,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "火車餅"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047864,
+      "lat": 23.5050876,
+      "lon": 120.6948916,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "奮起湖豆腐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047865,
+      "lat": 23.5050388,
+      "lon": 120.6948561,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "德銘餅舖"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047866,
+      "lat": 23.5045683,
+      "lon": 120.6945171,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "吉祥草仔粿"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4397047868,
+      "lat": 23.5047085,
+      "lon": 120.6956663,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "愛玉伯"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4854910621,
+      "lat": 23.5045739,
+      "lon": 120.696499,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "local;bento",
+        "name": "鐵道山城懷舊鐵路便當",
+        "name:en": "Railway Mountain City Nostalgic Railway Bento"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11906725457,
+      "lat": 23.505097,
+      "lon": 120.6950174,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:housenumber": "604",
+        "addr:place": "奮起湖",
+        "addr:province": "台灣省",
+        "amenity": "cafe",
+        "name": "驛_珈琲",
+        "name:en": "StationCoffee",
+        "opening_hours": "Mo 11:00-17:00; Tu-Fr 10:00-17:00; Sa, Su 09:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11906754862,
+      "lat": 23.5050912,
+      "lon": 120.6951098,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:housenumber": "149-1",
+        "addr:place": "奮起湖",
+        "addr:province": "台灣省",
+        "name:en": "Alishan Mountain Tea Speciality Store",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12652271180,
+      "lat": 23.5052739,
+      "lon": 120.695457,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:housenumber": "159",
+        "addr:place": "奮起湖",
+        "addr:postcode": "604",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "cuisine": "taiwanese",
+        "delivery": "no",
+        "name": "一品香餐館",
+        "opening_hours": "09:00-19:00",
+        "phone": "+886 5 2561095",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12996772801,
+      "lat": 23.5050804,
+      "lon": 120.6974924,
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "中山山莊"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13230041202,
+      "lat": 23.5061924,
+      "lon": 120.6954356,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea;coffee_shop;local;noodles",
+        "name": "清田弄",
+        "name:en": "Kiyota Alley"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7011478294,
+      "lat": 23.5342082,
+      "lon": 120.7088216,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "太和餐館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3708119718,
+      "lat": 23.5269835,
+      "lon": 120.7440998,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:district": "阿里山鄉",
+        "addr:place": "來吉村",
+        "amenity": "restaurant",
+        "name": "來吉部落廚房",
+        "phone": "+886 972 382 842"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12652324701,
+      "lat": 23.5748474,
+      "lon": 120.7471815,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:housenumber": "34",
+        "addr:place": "石鼓盤",
+        "addr:postcode": "605",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "豐山鄉土小吃部",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:notes": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 903821641,
+      "lat": 23.5105772,
+      "lon": 120.8038219,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山13號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "13號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "海山園餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 903821646,
+      "lat": 23.5106322,
+      "lon": 120.8039099,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山11號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "11號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "新星光餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4413131353,
+      "lat": 23.51102,
+      "lon": 120.8041502,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿里山美食館餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4413131599,
+      "lat": 23.5107126,
+      "lon": 120.8043571,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "玉山園",
+        "name:en": "Yushan Yuan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11096656405,
+      "lat": 23.5108936,
+      "lon": 120.8040952,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "burger;chinese",
+        "level": "0",
+        "name": "聯寶早安",
+        "name:en": "Life&Food",
+        "name:zh": "聯寶早安",
+        "opening_hours": "Mo-Su 08:00-13:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533782,
+      "lat": 23.5106343,
+      "lon": 120.8035319,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村2鄰東阿里山36號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "36號",
+        "addr:neighbourhood": "2",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "華馨園餐廳",
+        "name:en": "Hua Sin Yuan Restaurant",
+        "name:zh": "華馨園餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533786,
+      "lat": 23.5107613,
+      "lon": 120.8037099,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村2鄰東阿里山32號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "32號",
+        "addr:neighbourhood": "2",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "name": "日出商店",
+        "name:en": "Richu Store",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533788,
+      "lat": 23.5106963,
+      "lon": 120.8036239,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村2鄰東阿里山34號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "34號",
+        "addr:neighbourhood": "2",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "name": "雲山茶葉工作坊",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533802,
+      "lat": 23.5104932,
+      "lon": 120.8036829,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山16號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "16號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "name": "祝山軒",
+        "name:en": "Jhu Shan Syuan Tea Shop",
+        "name:zh": "祝山軒",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533804,
+      "lat": 23.5104372,
+      "lon": 120.8035929,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山18號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "18號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "name": "華馨園",
+        "name:en": "Hua Sin Yuan Tea Shop",
+        "name:zh": "華馨園",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533806,
+      "lat": 23.5106042,
+      "lon": 120.8038638,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山12號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "12號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "check_date": "2025-05-12",
+        "contact:email": "cygo1955@gmail.com",
+        "name": "翠雅堂",
+        "name:en": "Cui Ya Tang",
+        "name:zh": "翠雅堂",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "tea",
+        "strapline": "Honest Charlie. Honest Tea.",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533808,
+      "lat": 23.5105482,
+      "lon": 120.8037759,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山14號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "14號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "name": "聯興茶業",
+        "name:en": "Lian Shing Tea Firm",
+        "name:zh": "聯興茶業",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12649533812,
+      "lat": 23.5106594,
+      "lon": 120.8039548,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村1鄰東阿里山10號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "10號",
+        "addr:neighbourhood": "1",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "九九九餐廳",
+        "name:en": "Jiou Jiou Jiou Restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12767826591,
+      "lat": 23.5108175,
+      "lon": 120.8045402,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769428939,
+      "lat": 23.5107156,
+      "lon": 120.8038621,
+      "tags": {
+        "name": "大統一特產店",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12793806119,
+      "lat": 23.5105941,
+      "lon": 120.8034962,
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:full": "嘉義縣阿里山鄉中正村2鄰東阿里山37號",
+        "addr:hamlet": "中正村",
+        "addr:housenumber": "37",
+        "addr:neighbourhood": "2",
+        "addr:place": "東阿里山",
+        "addr:province": "台灣省",
+        "amenity": "restaurant",
+        "name": "松閤餐廳",
+        "name:en": "Songhe Restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4413131352,
+      "lat": 23.5111504,
+      "lon": 120.804538,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "山賓餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4413131598,
+      "lat": 23.5111716,
+      "lon": 120.804333,
+      "tags": {
+        "amenity": "restaurant",
+        "diet:vegetarian": "yes",
+        "name": "山芝鄉風味館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4414801213,
+      "lat": 23.5118168,
+      "lon": 120.8055015,
+      "tags": {
+        "amenity": "restaurant",
+        "check_date": "2025-11-06",
+        "cuisine": "regional",
+        "name": "Forest Station",
+        "payment:cards": "no",
+        "payment:cash": "yes",
+        "payment:credit_cards": "no",
+        "payment:debit_cards": "no",
+        "takeaway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4413131551,
+      "lat": 23.5153322,
+      "lon": 120.810436,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11752005469,
+      "lat": 23.5145616,
+      "lon": 120.8105164,
+      "tags": {
+        "amenity": "cafe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769346871,
+      "lat": 23.5180358,
+      "lon": 120.8100477,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "kebab",
+        "name": "無肉不歡"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769351866,
+      "lat": 23.5181164,
+      "lon": 120.8101476,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "慶順特產"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769352941,
+      "lat": 23.5180068,
+      "lon": 120.8100085,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "奇霖"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769354737,
+      "lat": 23.5180647,
+      "lon": 120.8100896,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "bubble_tea",
+        "name": "長青特產行"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769366929,
+      "lat": 23.5181773,
+      "lon": 120.8102228,
+      "tags": {
+        "shop": "deli"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769378144,
+      "lat": 23.5179719,
+      "lon": 120.809966,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769378145,
+      "lat": 23.5179909,
+      "lon": 120.8099893,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769380718,
+      "lat": 23.5181914,
+      "lon": 120.8102388,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769381808,
+      "lat": 23.5180199,
+      "lon": 120.810025,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "kebab"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769387059,
+      "lat": 23.5178494,
+      "lon": 120.8100494,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "恰六"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769387952,
+      "lat": 23.51805,
+      "lon": 120.8100702,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769389823,
+      "lat": 23.5178395,
+      "lon": 120.8100641,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "陸來陸讚"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769391282,
+      "lat": 23.5181659,
+      "lon": 120.8102047,
+      "tags": {
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769394431,
+      "lat": 23.5182216,
+      "lon": 120.8102788,
+      "tags": {
+        "name": "阿美名產店",
+        "shop": "confectionery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12769408686,
+      "lat": 23.5178277,
+      "lon": 120.8100712,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "kebab",
+        "name": "山豬妹烤腸"
+      }
+    },
+    {
+      "type": "way",
+      "id": 731701466,
+      "center": {
+        "lat": 23.379346,
+        "lon": 120.1495293
+      },
+      "tags": {
+        "amenity": "food_court"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277746582,
+      "center": {
+        "lat": 23.451314,
+        "lon": 120.1352531
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "東石漁人碼頭美食街"
+      }
+    },
+    {
+      "type": "way",
+      "id": 747246057,
+      "center": {
+        "lat": 23.4658258,
+        "lon": 120.2421183
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 733156921,
+      "center": {
+        "lat": 23.4477422,
+        "lon": 120.3573198
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "貝艾鄉村工坊"
+      }
+    },
+    {
+      "type": "way",
+      "id": 787342518,
+      "center": {
+        "lat": 23.4575817,
+        "lon": 120.2873231
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "廚房"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1413079403,
+      "center": {
+        "lat": 23.4605899,
+        "lon": 120.2887189
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "朴子市",
+        "addr:housenumber": "7",
+        "addr:province": "台灣省",
+        "addr:street": "嘉朴路西段",
+        "amenity": "cafe",
+        "branch": "嘉朴門市",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:zh": "星巴克",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:ja": "スターバックス",
+        "name:zh": "星巴克",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "operator": "悠旅生活事業股份有限公司",
+        "shop": "coffee",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 564171777,
+      "center": {
+        "lat": 23.4791587,
+        "lon": 120.300136
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "美食區"
+      }
+    },
+    {
+      "type": "way",
+      "id": 564171778,
+      "center": {
+        "lat": 23.4787625,
+        "lon": 120.2997426
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "台糖特色火鍋"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1097944685,
+      "center": {
+        "lat": 23.4307405,
+        "lon": 120.4023798
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "水上鄉",
+        "addr:housenumber": "135",
+        "addr:province": "台灣省",
+        "addr:street": "吳竹街",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "五鮮級鍋物專賣水上旗艦店"
+      }
+    },
+    {
+      "type": "way",
+      "id": 784517612,
+      "center": {
+        "lat": 23.4195666,
+        "lon": 120.4379699
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "新興園餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1296785658,
+      "center": {
+        "lat": 23.4484947,
+        "lon": 120.4591227
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:housenumber": "792 794",
+        "addr:province": "台灣省",
+        "addr:street": "中華路",
+        "amenity": "cafe",
+        "branch": "嘉義中埔店",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "building": "yes",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 844151677,
+      "center": {
+        "lat": 23.495353,
+        "lon": 120.3874907
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "太保市",
+        "addr:housenumber": "59",
+        "addr:province": "台灣省",
+        "addr:street": "中山路一段",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "asian",
+        "name": "永華園美食餐廳",
+        "name:zh": "永華園餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 916379247,
+      "center": {
+        "lat": 23.4506046,
+        "lon": 120.4830228
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "中埔鄉",
+        "addr:housenumber": "4之1",
+        "addr:place": "和睦村",
+        "addr:postcode": "606",
+        "addr:province": "台灣省",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "1",
+        "cuisine": "regional",
+        "fax": "+886 5 2306767",
+        "name": "翁聚德觀光工廠",
+        "opening_hours": "08:00-20:00",
+        "outdoor_seating": "no",
+        "phone": "+886 5 2306868",
+        "toilets": "yes",
+        "website": "http://www.wengjude.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 244242161,
+      "center": {
+        "lat": 23.4443447,
+        "lon": 120.5057946
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "阿農羊肉海產店"
+      }
+    },
+    {
+      "type": "way",
+      "id": 248796036,
+      "center": {
+        "lat": 23.4444626,
+        "lon": 120.5074398
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "梁記甕缸雞"
+      }
+    },
+    {
+      "type": "way",
+      "id": 343159314,
+      "center": {
+        "lat": 23.4586048,
+        "lon": 120.5184972
+      },
+      "tags": {
+        "amenity": "cafe",
+        "name": "真德窯烤麵包"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1364196269,
+      "center": {
+        "lat": 23.4976766,
+        "lon": 120.5031861
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "竹崎鄉",
+        "addr:full": "604嘉義縣竹崎鄉灣橋村灣橋340巷216號",
+        "addr:housenumber": "216",
+        "addr:postcode": "604",
+        "addr:province": "台灣省",
+        "addr:street": "灣橋340巷",
+        "building": "retail",
+        "building:levels": "2",
+        "name": "藍松鼠小農麵包",
+        "shop": "bakery",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1364196616,
+      "center": {
+        "lat": 23.4918034,
+        "lon": 120.5033834
+      },
+      "tags": {
+        "addr:city": "竹崎鄉",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "friture"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1240470354,
+      "center": {
+        "lat": 23.4640894,
+        "lon": 120.5548749
+      },
+      "tags": {
+        "amenity": "cafe",
+        "brand": "鮮茶道",
+        "brand:wikidata": "Q108166223",
+        "building": "yes",
+        "cuisine": "bubble_tea",
+        "name": "鮮茶道",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929428,
+      "center": {
+        "lat": 23.2990347,
+        "lon": 120.5919779
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "曾文水庫大魚頭專賣店"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929429,
+      "center": {
+        "lat": 23.2986091,
+        "lon": 120.5912928
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "name": "大立餐飲部"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929430,
+      "center": {
+        "lat": 23.2986083,
+        "lon": 120.5911012
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿娟麵攤"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929431,
+      "center": {
+        "lat": 23.2985848,
+        "lon": 120.589799
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "name": "大埔風味餐"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929432,
+      "center": {
+        "lat": 23.2985951,
+        "lon": 120.5895417
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "name": "河濱餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929433,
+      "center": {
+        "lat": 23.2983252,
+        "lon": 120.588893
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "大埔麻竹筍"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840929427,
+      "center": {
+        "lat": 23.3009553,
+        "lon": 120.5990743
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "青吉餐飲"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1206803687,
+      "center": {
+        "lat": 23.4389657,
+        "lon": 120.6037035
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "雅亭小吃館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 557529753,
+      "center": {
+        "lat": 23.4423732,
+        "lon": 120.590924
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "牛捕仔咖啡館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1206803688,
+      "center": {
+        "lat": 23.4391397,
+        "lon": 120.6033728
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "悅來小吃館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1239133703,
+      "center": {
+        "lat": 23.445562,
+        "lon": 120.6031134
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "Bless淺山房"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429244293,
+      "center": {
+        "lat": 23.4622501,
+        "lon": 120.5955613
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "食堂"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428452118,
+      "center": {
+        "lat": 23.4745205,
+        "lon": 120.6028631
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "食堂"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1074589110,
+      "center": {
+        "lat": 23.4705692,
+        "lon": 120.7026134
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "鄒族亭"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1096073678,
+      "center": {
+        "lat": 23.467773,
+        "lon": 120.7135359
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "阿里山鄉",
+        "addr:housenumber": "71",
+        "addr:place": "米洋",
+        "addr:postcode": "605",
+        "addr:province": "台灣省",
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "鄒族園",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "phone": "+886 52561118",
+        "website": "https://www.facebook.com/alsccp/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 444603361,
+      "center": {
+        "lat": 23.5043619,
+        "lon": 120.6951031
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "阿良鐵支路便當",
+        "name:en": "A-Lian",
+        "name:zh": "阿良鐵支路便當",
+        "phone": "+886 5 256 1809",
+        "start_date": "1983",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 444603362,
+      "center": {
+        "lat": 23.5044029,
+        "lon": 120.6950556
+      },
+      "tags": {
+        "building": "yes",
+        "name": "阿良現烤甜甜圈",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 444603580,
+      "center": {
+        "lat": 23.5034414,
+        "lon": 120.6950873
+      },
+      "tags": {
+        "building": "yes",
+        "name": "百年檜木甜甜圈",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1076764733,
+      "center": {
+        "lat": 23.4541573,
+        "lon": 120.7499266
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "鄒風館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 931434929,
+      "center": {
+        "lat": 23.4526231,
+        "lon": 120.7704881
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "ele": "1200",
+        "name": "晞野莊園"
+      }
+    },
+    {
+      "type": "way",
+      "id": 547460479,
+      "center": {
+        "lat": 23.554667,
+        "lon": 120.3462181
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:housenumber": "2",
+        "addr:province": "台灣省",
+        "addr:street": "中正路",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "新港客廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 547460480,
+      "center": {
+        "lat": 23.5546243,
+        "lon": 120.3463263
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:housenumber": "10",
+        "addr:province": "台灣省",
+        "addr:street": "中山路70巷",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "50年驛站粉圓冰"
+      }
+    },
+    {
+      "type": "way",
+      "id": 320966678,
+      "center": {
+        "lat": 23.5372888,
+        "lon": 120.3515143
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "新港鄉",
+        "addr:housenumber": "36-6",
+        "addr:province": "台灣省",
+        "addr:street": "蔡公村",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "香藝庭園餐廳",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "+886 5 374 5899"
+      }
+    },
+    {
+      "type": "way",
+      "id": 684611823,
+      "center": {
+        "lat": 23.5427172,
+        "lon": 120.4251297
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "university",
+        "name": "餐廳",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 772055646,
+      "center": {
+        "lat": 23.554678,
+        "lon": 120.4286127
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "廚房"
+      }
+    },
+    {
+      "type": "way",
+      "id": 922414459,
+      "center": {
+        "lat": 23.5182234,
+        "lon": 120.4405016
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "早安山丘"
+      }
+    },
+    {
+      "type": "way",
+      "id": 943684735,
+      "center": {
+        "lat": 23.5244047,
+        "lon": 120.4389432
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "restaurant",
+        "building:levels": "3",
+        "name": "高賓餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 165958490,
+      "center": {
+        "lat": 23.532805,
+        "lon": 120.4348669
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 765402604,
+      "center": {
+        "lat": 23.5338558,
+        "lon": 120.4371142
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "泥巴熊"
+      }
+    },
+    {
+      "type": "way",
+      "id": 844261971,
+      "center": {
+        "lat": 23.5533139,
+        "lon": 120.433712
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "鬼椒麻辣王"
+      }
+    },
+    {
+      "type": "way",
+      "id": 844261972,
+      "center": {
+        "lat": 23.5537449,
+        "lon": 120.4337521
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "ramen",
+        "name": "一魂拉麵"
+      }
+    },
+    {
+      "type": "way",
+      "id": 844261973,
+      "center": {
+        "lat": 23.5539583,
+        "lon": 120.4337697
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "京品北方麵食館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 844261974,
+      "center": {
+        "lat": 23.5544325,
+        "lon": 120.4337434
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "福星藥頭排骨"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277524834,
+      "center": {
+        "lat": 23.5569414,
+        "lon": 120.4697061
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "咖啡王國"
+      }
+    },
+    {
+      "type": "way",
+      "id": 823249471,
+      "center": {
+        "lat": 23.5547142,
+        "lon": 120.4719535
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "58",
+        "addr:province": "台灣省",
+        "addr:street": "神農路",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "japanese",
+        "information": "map",
+        "name": "食凡捲餅",
+        "phone": "+886 5 272 2299",
+        "shop": "gift",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "way",
+      "id": 544067740,
+      "center": {
+        "lat": 23.5593709,
+        "lon": 120.4336374
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "235",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "建國路ㄧ段",
+        "amenity": "cafe",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:zh": "星巴克",
+        "building": "yes",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:zh": "星巴克",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "operator": "悠旅生活事業股份有限公司",
+        "phone": "+88652268724",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333423421,
+      "center": {
+        "lat": 23.5583577,
+        "lon": 120.4299458
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "民雄鄉",
+        "addr:housenumber": "15-3",
+        "addr:postcode": "621",
+        "addr:province": "台灣省",
+        "addr:street": "民樂街",
+        "amenity": "restaurant",
+        "building": "yes",
+        "contact:facebook": "Duckmood.tw",
+        "name": "鴨沐農-烤鴨專賣店",
+        "phone": "+886 5 226 1625"
+      }
+    },
+    {
+      "type": "way",
+      "id": 787842380,
+      "center": {
+        "lat": 23.5603742,
+        "lon": 120.4511582
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "明明德快炒店"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1364196403,
+      "center": {
+        "lat": 23.5165925,
+        "lon": 120.5480989
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "cuisine": "coffee_shop",
+        "name": "85度c",
+        "not:brand:wikidata": "Q4644852"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1364196399,
+      "center": {
+        "lat": 23.5198156,
+        "lon": 120.5496863
+      },
+      "tags": {
+        "amenity": "cafe",
+        "branch": "竹崎中山店",
+        "building": "commercial",
+        "building:levels": "1",
+        "cuisine": "bubble_tea",
+        "name": "Tea's原味"
+      }
+    },
+    {
+      "type": "way",
+      "id": 600080882,
+      "center": {
+        "lat": 23.5727363,
+        "lon": 120.4865764
+      },
+      "tags": {
+        "addr:city": "嘉義縣",
+        "addr:country": "TW",
+        "addr:district": "大林鎮",
+        "addr:full": "嘉義縣大林鎮中坑里10鄰南華路一段60號附5",
+        "addr:hamlet": "中坑里",
+        "addr:housenumber": "60",
+        "addr:neighbourhood": "10",
+        "addr:postcode": "62249",
+        "addr:province": "台灣省",
+        "addr:street": "南華路一段",
+        "amenity": "restaurant",
+        "building": "yes",
+        "capacity": "0",
+        "cuisine": "chinese",
+        "delivery": "no",
+        "name": "鄒師父上海湯包",
+        "opening_hours": "08:00-21:00",
+        "smoking": "no",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1484851330,
+      "center": {
+        "lat": 23.5940887,
+        "lon": 120.5254696
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "克洛絲的花園"
+      }
+    },
+    {
+      "type": "way",
+      "id": 833335614,
+      "center": {
+        "lat": 23.5908313,
+        "lon": 120.5384801
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "梅山餐館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428732245,
+      "center": {
+        "lat": 23.5427594,
+        "lon": 120.6058012
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "良心自助休息區",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 370726236,
+      "center": {
+        "lat": 23.5284451,
+        "lon": 120.6592229
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "information": "office",
+        "name": "遊客中心"
+      }
+    },
+    {
+      "type": "way",
+      "id": 411219620,
+      "center": {
+        "lat": 23.5318045,
+        "lon": 120.6554558
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "雲潭舖子"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1034076218,
+      "center": {
+        "lat": 23.5421447,
+        "lon": 120.680773
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "阿喜紫藤"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428756620,
+      "center": {
+        "lat": 23.5608353,
+        "lon": 120.606032
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "竹林茶坊"
+      }
+    },
+    {
+      "type": "way",
+      "id": 427545541,
+      "center": {
+        "lat": 23.569535,
+        "lon": 120.6218487
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "碧湖山觀光茶園"
+      }
+    },
+    {
+      "type": "way",
+      "id": 432779564,
+      "center": {
+        "lat": 23.5770142,
+        "lon": 120.6167258
+      },
+      "tags": {
+        "building": "yes",
+        "name": "休息涼亭",
+        "shop": "tea"
+      }
+    },
+    {
+      "type": "way",
+      "id": 433261852,
+      "center": {
+        "lat": 23.5841931,
+        "lon": 120.6191173
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "layer": "1",
+        "name": "二尖山休閒茶園"
+      }
+    },
+    {
+      "type": "way",
+      "id": 427045045,
+      "center": {
+        "lat": 23.558905,
+        "lon": 120.6527725
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 669863639,
+      "center": {
+        "lat": 23.5589928,
+        "lon": 120.652783
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 444410526,
+      "center": {
+        "lat": 23.5061144,
+        "lon": 120.6958154
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "好望角咖啡"
+      }
+    },
+    {
+      "type": "way",
+      "id": 444600125,
+      "center": {
+        "lat": 23.5050153,
+        "lon": 120.696933
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "群峰山莊"
+      }
+    },
+    {
+      "type": "way",
+      "id": 753509465,
+      "center": {
+        "lat": 23.5270074,
+        "lon": 120.7443038
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Hana廚房"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1302635788,
+      "center": {
+        "lat": 23.5539638,
+        "lon": 120.7443595
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "寒溪呢咖啡館"
+      }
+    },
+    {
+      "type": "way",
+      "id": 372320787,
+      "center": {
+        "lat": 23.5108391,
+        "lon": 120.8032209
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2025-05-12",
+        "name": "娜若瑪菲 小商圈",
+        "name:en": "Naromafei Food Court"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17485692,
+      "center": {
+        "lat": 23.4663117,
+        "lon": 120.5449545
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chicken",
+        "name": "菜公店老店甕窯鷄",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19040352,
+      "center": {
+        "lat": 23.5179265,
+        "lon": 120.8101178
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "商業區",
+        "type": "multipolygon"
+      }
+    }
+  ]
+}

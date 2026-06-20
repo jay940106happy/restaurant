@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+/export.geojson
+/export (1).geojson
+/note

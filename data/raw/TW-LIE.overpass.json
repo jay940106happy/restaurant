@@ -1,0 +1,1469 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.61.8 b1080abd",
+  "osm3s": {
+    "timestamp_osm_base": "2026-03-22T15:40:22Z",
+    "timestamp_areas_base": "2026-03-22T09:38:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 10580727641,
+      "lat": 25.972317,
+      "lon": 119.9315804,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "山海一家"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10945556918,
+      "lat": 25.9770775,
+      "lon": 119.940078,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "隆順小吃店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7475452986,
+      "lat": 26.1456865,
+      "lon": 119.9128869,
+      "tags": {
+        "addr": "連江縣南竿鄉津沙村61號",
+        "amenity": "restaurant",
+        "name": "津沙小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10699121305,
+      "lat": 26.1421747,
+      "lon": 119.9243255,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉仁愛村6鄰仁愛91號",
+        "addr:housenumber": "91",
+        "addr:place": "仁愛",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "name": "南萌咖啡廳",
+        "opening_hours": "Th-Sa 13:00-18:00; Su-We 00:00-24:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10699118206,
+      "lat": 26.1466706,
+      "lon": 119.939804,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4047381217,
+      "lat": 26.1602051,
+      "lon": 119.9191404,
+      "tags": {
+        "amenity": "cafe",
+        "name": "藝想咖啡社"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7106031128,
+      "lat": 26.1599388,
+      "lon": 119.9190022,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉馬祖村82號",
+        "addr:housenumber": "82",
+        "addr:place": "馬祖村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "branch": "南竿店",
+        "name": "四號義廚坊",
+        "phone": "+886 836 23121",
+        "website": "https://www.facebook.com/no.4pasta.Nangan/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10270783209,
+      "lat": 26.1598134,
+      "lon": 119.9188892,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "香林小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10583787105,
+      "lat": 26.1599508,
+      "lon": 119.9191006,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "asian;noodles",
+        "name": "大眾飲食店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10583801305,
+      "lat": 26.1589486,
+      "lon": 119.9186525,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "鄉村風味餐廳",
+        "phone": "+886 933 933 150"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13086925266,
+      "lat": 26.160369,
+      "lon": 119.919102,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "209連江縣南竿鄉馬祖村95號",
+        "addr:housenumber": "95",
+        "addr:place": "馬祖村",
+        "addr:postcode": "209",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "津津休閒小站",
+        "phone": "+886 836 22166"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6465921185,
+      "lat": 26.1590129,
+      "lon": 119.9298024,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Lan cam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9199267517,
+      "lat": 26.1675195,
+      "lon": 119.9193784,
+      "tags": {
+        "amenity": "cafe",
+        "name": "西尾半島物產館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1952647580,
+      "lat": 26.1706168,
+      "lon": 119.925829,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉四維村40之1號",
+        "addr:housenumber": "40-1",
+        "addr:place": "四維村",
+        "addr:postcode": "209005",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "name": "夫人咖啡館",
+        "name:en": "Furen Cafe",
+        "phone": "+886 932 260 514",
+        "website": "http://www.furen.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4234673289,
+      "lat": 26.1574504,
+      "lon": 119.9438718,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉福沃村80號",
+        "addr:housenumber": "80",
+        "addr:place": "福沃村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "素食園早餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6059234785,
+      "lat": 26.157857,
+      "lon": 119.9431019,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉福沃村8鄰福沃138號",
+        "addr:housenumber": "138",
+        "addr:place": "福沃",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:wikipedia": "zh:星巴克",
+        "brand:zh": "星巴克",
+        "contact:facebook": "https://www.facebook.com/564697337210235",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:zh": "星巴克",
+        "operator": "悠旅生活事業股份有限公司",
+        "phone": "+886 83 622 847",
+        "takeaway": "yes",
+        "website": "https://www.starbucks.com.tw/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12785980041,
+      "lat": 26.1605589,
+      "lon": 119.943724,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091524769,
+      "lat": 26.158067,
+      "lon": 119.9449888,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉福沃村41號",
+        "addr:housenumber": "41",
+        "addr:place": "福沃村",
+        "addr:postcode": "209002",
+        "addr:province": "福建省",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "fax": "+886 836 22659",
+        "name": "九榕閣",
+        "opening_hours": "Mo-Su 10:30-14:00,17:00-21:00",
+        "phone": "+886 836 22888",
+        "ref:vatin": "TW78750350"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4722087227,
+      "lat": 26.158202,
+      "lon": 119.9522988,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽路64號",
+        "addr:housenumber": "64",
+        "addr:province": "福建省",
+        "addr:street": "介壽路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "三六九小館",
+        "phone": "+886 836 26639",
+        "smoking": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576813,
+      "lat": 26.156478,
+      "lon": 119.951013,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村250號",
+        "addr:housenumber": "250",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "第一餐廳",
+        "opening_hours": "Mo-Su 12:00-19:00",
+        "phone": "+886 836 22023"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576815,
+      "lat": 26.1565835,
+      "lon": 119.952462,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村107-4號",
+        "addr:housenumber": "107-4",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "坊廂玉餐廳",
+        "opening_hours": "Mo-Su 11:00-14:00,16:30-20:00",
+        "phone": "+886 836 22642"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576816,
+      "lat": 26.1567242,
+      "lon": 119.9524037,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "佳佳小吃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576817,
+      "lat": 26.1586026,
+      "lon": 119.9524316,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村55號",
+        "addr:housenumber": "55",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "name": "天美軒餅店",
+        "phone": "+886 836 22257",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576818,
+      "lat": 26.1557847,
+      "lon": 119.9517265,
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "弘爺漢堡",
+        "brand:en": "Hong Ya Hambuger",
+        "brand:wikidata": "Q105377817",
+        "brand:zh": "弘爺漢堡",
+        "cuisine": "american;breakfast",
+        "name": "弘爺漢堡",
+        "name:en": "Hong Ya Hambuger",
+        "name:ja": "弘爺ハンバーガー",
+        "name:zh": "弘爺漢堡",
+        "operator": "弘爺國際企業股份有限公司",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7106031127,
+      "lat": 26.1560736,
+      "lon": 119.9515361,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村286號",
+        "addr:housenumber": "286",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "味芳小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8385313324,
+      "lat": 26.156269,
+      "lon": 119.9520083,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "209連江縣南竿鄉介壽村205號",
+        "addr:housenumber": "205",
+        "addr:place": "介壽村",
+        "addr:postcode": "209",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "branch": "馬祖店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 836 22282",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9198759017,
+      "lat": 26.1578593,
+      "lon": 119.9524199,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "四川麻辣店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9207260017,
+      "lat": 26.1564522,
+      "lon": 119.9520982,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "馬祖小吃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10578016041,
+      "lat": 26.1555245,
+      "lon": 119.9514073,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "asian;noodles",
+        "name": "阿妹的店",
+        "opening_hours": "Mo-Su 06:00-21:00",
+        "phone": "+886 921 930 108"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10699130205,
+      "lat": 26.1564211,
+      "lon": 119.9516922,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "阿里巴巴"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10712242705,
+      "lat": 26.1578079,
+      "lon": 119.9524278,
+      "tags": {
+        "amenity": "bar",
+        "name": "暖堂Warm Hall",
+        "name:en": "Warm Hall"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10724674905,
+      "lat": 26.1567705,
+      "lon": 119.9524242,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "亞米早餐"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12320220598,
+      "lat": 26.1553892,
+      "lon": 119.95141,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村245之1號",
+        "addr:housenumber": "245之1",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "醉仙樓",
+        "opening_hours": "Mo-Su 11:30-14:00,17:00-21:00",
+        "phone": "+886 836 26999"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576809,
+      "lat": 26.1632093,
+      "lon": 119.9524507,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉復興村136-1號",
+        "addr:housenumber": "136-1",
+        "addr:place": "復興村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "email": "popo8486@yahoo.com.tw",
+        "name": "蝦寮食堂",
+        "opening_hours": "Mo,We-Su 11:30–13:00,17:00–20:00",
+        "phone": "+886 836 23452"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4943319321,
+      "lat": 25.9602225,
+      "lon": 119.9730363,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "楓樹林小吃",
+        "name:zh": "楓樹林小吃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4943319322,
+      "lat": 25.9602501,
+      "lon": 119.9730558,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "莒光鄉",
+        "addr:full": "連江縣莒光鄉東莒大坪村28號",
+        "addr:housenumber": "28",
+        "addr:place": "東莒大坪村",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "disused:amenity": "restaurant",
+        "disused:name": "華美美食",
+        "name": "卡蹓嘎逼 (歇業中)",
+        "name:en": "PlayCafe",
+        "name:zh": "卡蹓嘎逼",
+        "phone": "+886 910 010 861",
+        "website": "https://www.facebook.com/MatsuPlayCafe/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4943333621,
+      "lat": 25.96026,
+      "lon": 119.9730654,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "華美美食",
+        "name:zh": "華美美食"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4943359221,
+      "lat": 25.960374,
+      "lon": 119.9735339,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "御膳坊餐廳",
+        "name:zh": "御膳坊餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9206594317,
+      "lat": 25.9600992,
+      "lon": 119.9723835,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "國利豆腐店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9206620817,
+      "lat": 25.9604995,
+      "lon": 119.9730982,
+      "tags": {
+        "amenity": "cafe",
+        "name": "找茶"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13408424297,
+      "lat": 26.1667801,
+      "lon": 119.960903,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "barbecue",
+        "name": "三加一燒烤"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7543088986,
+      "lat": 26.2167021,
+      "lon": 119.9742184,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "黃金地瓜餃",
+        "name:zh": "坂里古厝黃金地瓜餃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4195522294,
+      "lat": 26.22421,
+      "lon": 119.981994,
+      "tags": {
+        "amenity": "cafe",
+        "name": "家適咖啡",
+        "name:en": "Just Cafe",
+        "name:zh": "家適咖啡",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091382496,
+      "lat": 26.2242004,
+      "lon": 119.9818793,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉芹壁村75號",
+        "addr:housenumber": "75",
+        "addr:place": "芹壁村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "email": "storechips@yahoo.com.tw",
+        "name": "鏡沃小吃",
+        "opening_hours": "Mo-Su 10:00-13:30,16:00-18:30",
+        "phone": "+886 836 55558",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7543116185,
+      "lat": 26.2241476,
+      "lon": 119.9823843,
+      "tags": {
+        "amenity": "cafe",
+        "name": "芹沃",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9204138917,
+      "lat": 26.2241465,
+      "lon": 119.9820509,
+      "tags": {
+        "amenity": "cafe",
+        "name": "雲記冰店",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6687931037,
+      "lat": 26.2243528,
+      "lon": 119.9819262,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "210連江縣北竿鄉芹壁村82號",
+        "addr:housenumber": "82",
+        "addr:place": "芹壁村",
+        "addr:postcode": "210",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "contact:facebook": "https://www.facebook.com/chinbefood/",
+        "name": "芹壁食屋",
+        "name:zh": "芹壁食屋",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "+886 836 55308;+886 912 279 362",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4195511458,
+      "lat": 26.2229583,
+      "lon": 119.9973425,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿塘岐村149號",
+        "addr:housenumber": "149",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "魚之鄉魚麵行",
+        "phone": "+886 836 55545"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6052525690,
+      "lat": 26.223076,
+      "lon": 119.9979325,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村182號",
+        "addr:housenumber": "182",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "假日小館",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "+886 836 56227"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6052576985,
+      "lat": 26.2232638,
+      "lon": 119.9982097,
+      "tags": {
+        "amenity": "cafe",
+        "brand": "Sharetea",
+        "brand:wikidata": "Q64827032",
+        "cuisine": "bubble_tea",
+        "name": "Sharetea 歇腳亭",
+        "name:en": "Sharetea",
+        "name:zh": "歇腳亭",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576819,
+      "lat": 26.2231036,
+      "lon": 119.9975509,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村170號",
+        "addr:housenumber": "170",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "alt_name": "好口味小吃",
+        "amenity": "restaurant",
+        "name": "好口味風味小吃",
+        "opening_hours": "Mo-Su 11:00-19:30",
+        "phone": "+886 836 55329"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576820,
+      "lat": 26.22312,
+      "lon": 119.9970853,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘歧村107號",
+        "addr:housenumber": "107",
+        "addr:place": "塘歧村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "金魚水手作坊",
+        "opening_hours": "Mo-Su 11:00-14:00,16:30-19:30",
+        "phone": "+886 937 142 214"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576821,
+      "lat": 26.2237167,
+      "lon": 119.9977291,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村90號",
+        "addr:housenumber": "90",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "饌食小吃館",
+        "phone": "+886 836 55049"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576822,
+      "lat": 26.2238045,
+      "lon": 119.9978551,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村88號",
+        "addr:housenumber": "88",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "龍和閩東風味館",
+        "opening_hours": "Mo-Su 10:30-13:30,16:30-19:00",
+        "phone": "+886 836 55576"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576824,
+      "lat": 26.2238683,
+      "lon": 119.9981622,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村75號",
+        "addr:housenumber": "75",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "韓上樓"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576825,
+      "lat": 26.2240884,
+      "lon": 119.9981622,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村230號",
+        "addr:housenumber": "230",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "依嬤小吃店",
+        "opening_hours": "Mo-Su 11:00-13:30,16:00-18:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091576826,
+      "lat": 26.2240123,
+      "lon": 119.9983687,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉中正路223號",
+        "addr:housenumber": "223",
+        "addr:province": "福建省",
+        "addr:street": "中正路",
+        "amenity": "restaurant",
+        "name": "馬祖淡菜"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9202046817,
+      "lat": 26.2205158,
+      "lon": 120.0086559,
+      "tags": {
+        "amenity": "cafe",
+        "name": "百分幸福咖啡廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091524765,
+      "lat": 26.22569,
+      "lon": 119.9992077,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村281-1號",
+        "addr:housenumber": "281-1",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "忠漁原味海鮮碳烤",
+        "opening_hours": "Mo-Su 18:00-24:00",
+        "phone": "+886 933 935 994",
+        "reservation": "recommended"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091524766,
+      "lat": 26.2341817,
+      "lon": 119.9935931,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉橋仔村99號",
+        "addr:housenumber": "99",
+        "addr:place": "橋仔村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "大雄海之宴",
+        "phone": "+886 928 812 950"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091524767,
+      "lat": 26.2347069,
+      "lon": 119.9939768,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉橋仔村112號",
+        "addr:housenumber": "112",
+        "addr:place": "橋仔村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "橋仔漁村小吃",
+        "opening_hours": "Mo-Su 11:00-14:00,16:30-20:00",
+        "phone": "+886 836 55356"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091524768,
+      "lat": 26.2353057,
+      "lon": 119.9950674,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉橋仔村20號",
+        "addr:housenumber": "20",
+        "addr:place": "橋仔村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "海龍客棧",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "phone": "+886 968 325 271"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9201824118,
+      "lat": 26.2352746,
+      "lon": 119.9936369,
+      "tags": {
+        "amenity": "cafe",
+        "name": "橋仔阿婆",
+        "name:zh": "橋仔阿婆黃金餃"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10956444108,
+      "lat": 26.2436591,
+      "lon": 119.996053,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "冰涼茶"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418234,
+      "lat": 26.3678334,
+      "lon": 120.487546,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村69號",
+        "addr:housenumber": "69",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "cuisine": "chicken",
+        "name": "莒興雞排"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10718111005,
+      "lat": 26.3670124,
+      "lon": 120.4870383,
+      "tags": {
+        "amenity": "cafe",
+        "name": "鹹味島合作社",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4234978196,
+      "lat": 26.367456,
+      "lon": 120.4886774,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村124號",
+        "addr:housenumber": "124",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "碼頭的麵",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "phone": "+886 8 3677161"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4234978199,
+      "lat": 26.3675129,
+      "lon": 120.4883722,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村82號",
+        "addr:housenumber": "82",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "福哥麵館",
+        "opening_hours": "Mo-Su 11:00-11:45, 17:00-19:30"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4308191638,
+      "lat": 26.3675413,
+      "lon": 120.488251,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村81號",
+        "addr:housenumber": "81",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "承春小館"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4308191639,
+      "lat": 26.3670857,
+      "lon": 120.4879535,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村102號",
+        "addr:housenumber": "102",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "劉家麵店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418232,
+      "lat": 26.3669677,
+      "lon": 120.4888228,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村131號",
+        "addr:housenumber": "131",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "魚多多海鮮快炒",
+        "opening_hours": "Mo-Su 10:30-20:00",
+        "phone": "+886 836 76382"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418233,
+      "lat": 26.3670452,
+      "lon": 120.488692,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引島樂華村128號",
+        "addr:housenumber": "128",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "香記小吃店",
+        "opening_hours": "Mo-Su 07:00-20:00",
+        "phone": "+886 836 77191"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418237,
+      "lat": 26.3674423,
+      "lon": 120.4885458,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村121號",
+        "addr:housenumber": "121",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "頂紅風味小火鍋",
+        "phone": "+886 974 052 323"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418238,
+      "lat": 26.3674916,
+      "lon": 120.4885398,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村87號",
+        "addr:housenumber": "87",
+        "addr:place": "中柳村",
+        "amenity": "restaurant",
+        "name": "朝露麵，邂麵囉",
+        "opening_hours": "Mo-Su 11:00-14:00,17:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418239,
+      "lat": 26.3675955,
+      "lon": 120.4885532,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引島中柳村90號",
+        "addr:housenumber": "90",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "長堤－荇菜",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "phone": "+886 836 77365"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418240,
+      "lat": 26.3676379,
+      "lon": 120.4888304,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村110號",
+        "addr:housenumber": "110",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "青葉餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418241,
+      "lat": 26.3669217,
+      "lon": 120.488544,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村80號",
+        "addr:housenumber": "80",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "brand": "呷尚寶",
+        "brand:en": "JSP",
+        "brand:wikidata": "Q109996570",
+        "brand:zh": "呷尚寶",
+        "cuisine": "burger",
+        "name": "呷尚寶",
+        "name:en": "JSP",
+        "name:zh": "呷尚寶",
+        "opening_hours": "Mo-Su 5:00-11:00",
+        "phone": "+886 836 76123",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418242,
+      "lat": 26.3669563,
+      "lon": 120.4889032,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村93號",
+        "addr:housenumber": "93",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "珍膳美餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418243,
+      "lat": 26.3670344,
+      "lon": 120.4889931,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村135-1號",
+        "addr:housenumber": "135-1",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "泰利食堂"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418244,
+      "lat": 26.3670627,
+      "lon": 120.4896127,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村95號",
+        "addr:housenumber": "95",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "今友緣餐廳",
+        "opening_hours": "Mo-Su 11:00-14:00,17:00-21:00",
+        "phone": "+886 836 77079"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418245,
+      "lat": 26.3670092,
+      "lon": 120.4882965,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村114號",
+        "addr:housenumber": "114",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "山猴的店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091418246,
+      "lat": 26.3674527,
+      "lon": 120.4882557,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村96之1號",
+        "addr:housenumber": "96之1",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "烹小鮮餐廳"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7091524764,
+      "lat": 26.3675852,
+      "lon": 120.4881457,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村42號",
+        "addr:housenumber": "42",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "好列豆漿",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10716216605,
+      "lat": 26.3669034,
+      "lon": 120.4883706,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "國利豆花店"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10718309605,
+      "lat": 26.3669699,
+      "lon": 120.4890667,
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "212連江縣東引鄉樂華村90號",
+        "addr:housenumber": "90",
+        "addr:place": "樂華村",
+        "addr:postcode": "212",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "contact:line": "xme7168z",
+        "cuisine": "bubble_tea",
+        "name": "懂飲",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "phone": "+886 836 77007",
+        "website": "https://www.dongyin.tw/foods/懂飲"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1138045015,
+      "center": {
+        "lat": 26.1528559,
+        "lon": 119.9381679
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "儷儐餐廳"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1355633377,
+      "center": {
+        "lat": 26.152572,
+        "lon": 119.9380965
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "taiwanese",
+        "diet:gluten_free": "yes",
+        "diet:halal": "yes",
+        "diet:kosher": "no",
+        "diet:lactose_free": "yes",
+        "diet:pescetarian": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "internet_access": "no",
+        "name": "呷壹鼎臭臭鍋",
+        "phone": "+886 836 25077"
+      }
+    },
+    {
+      "type": "way",
+      "id": 541811608,
+      "center": {
+        "lat": 26.1575023,
+        "lon": 119.9525637
+      },
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村84號",
+        "addr:housenumber": "84",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "黑丸嫩仙草-馬祖南竿"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1180349208,
+      "center": {
+        "lat": 26.155585,
+        "lon": 119.9522547
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "萬家香2店"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1358564287,
+      "center": {
+        "lat": 26.1635412,
+        "lon": 119.9529225
+      },
+      "tags": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉復興村72-1號",
+        "addr:housenumber": "72-1",
+        "addr:place": "復興村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "依嬤的店",
+        "opening_hours": "Mo-Su 11:00-13:30,17:00-19:30",
+        "phone": "+886 912 261 414"
+      }
+    }
+  ]
+}

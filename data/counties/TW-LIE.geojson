@@ -1,0 +1,2178 @@
+{
+  "type": "FeatureCollection",
+  "generator": "get_data.py",
+  "source": "OpenStreetMap / Overpass API",
+  "timestamp": "2026-03-22T15:40:22Z",
+  "county_code": "TW-LIE",
+  "county_name": "連江縣",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/10580727641",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "山海一家",
+        "@id": "node/10580727641",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9315804,
+          25.972317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10945556918",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "隆順小吃店",
+        "@id": "node/10945556918",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.940078,
+          25.9770775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7475452986",
+      "properties": {
+        "addr": "連江縣南竿鄉津沙村61號",
+        "amenity": "restaurant",
+        "name": "津沙小館",
+        "@id": "node/7475452986",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9128869,
+          26.1456865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10699121305",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉仁愛村6鄰仁愛91號",
+        "addr:housenumber": "91",
+        "addr:place": "仁愛",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "name": "南萌咖啡廳",
+        "opening_hours": "Th-Sa 13:00-18:00; Su-We 00:00-24:00",
+        "@id": "node/10699121305",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9243255,
+          26.1421747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10699118206",
+      "properties": {
+        "amenity": "cafe",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "takeaway": "yes",
+        "@id": "node/10699118206",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.939804,
+          26.1466706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4047381217",
+      "properties": {
+        "amenity": "cafe",
+        "name": "藝想咖啡社",
+        "@id": "node/4047381217",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9191404,
+          26.1602051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7106031128",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉馬祖村82號",
+        "addr:housenumber": "82",
+        "addr:place": "馬祖村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "branch": "南竿店",
+        "name": "四號義廚坊",
+        "phone": "+886 836 23121",
+        "website": "https://www.facebook.com/no.4pasta.Nangan/",
+        "@id": "node/7106031128",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9190022,
+          26.1599388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10270783209",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "香林小館",
+        "@id": "node/10270783209",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9188892,
+          26.1598134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10583787105",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "asian;noodles",
+        "name": "大眾飲食店",
+        "@id": "node/10583787105",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9191006,
+          26.1599508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10583801305",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "鄉村風味餐廳",
+        "phone": "+886 933 933 150",
+        "@id": "node/10583801305",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9186525,
+          26.1589486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13086925266",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "209連江縣南竿鄉馬祖村95號",
+        "addr:housenumber": "95",
+        "addr:place": "馬祖村",
+        "addr:postcode": "209",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "津津休閒小站",
+        "phone": "+886 836 22166",
+        "@id": "node/13086925266",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.919102,
+          26.160369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6465921185",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "Lan cam",
+        "@id": "node/6465921185",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9298024,
+          26.1590129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9199267517",
+      "properties": {
+        "amenity": "cafe",
+        "name": "西尾半島物產館",
+        "@id": "node/9199267517",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9193784,
+          26.1675195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1952647580",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉四維村40之1號",
+        "addr:housenumber": "40-1",
+        "addr:place": "四維村",
+        "addr:postcode": "209005",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "name": "夫人咖啡館",
+        "name:en": "Furen Cafe",
+        "phone": "+886 932 260 514",
+        "website": "http://www.furen.com.tw/",
+        "@id": "node/1952647580",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.925829,
+          26.1706168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4234673289",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉福沃村80號",
+        "addr:housenumber": "80",
+        "addr:place": "福沃村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "素食園早餐",
+        "@id": "node/4234673289",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9438718,
+          26.1574504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6059234785",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉福沃村8鄰福沃138號",
+        "addr:housenumber": "138",
+        "addr:place": "福沃",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "brand": "星巴克",
+        "brand:en": "Starbucks",
+        "brand:wikidata": "Q37158",
+        "brand:wikipedia": "zh:星巴克",
+        "brand:zh": "星巴克",
+        "contact:facebook": "https://www.facebook.com/564697337210235",
+        "cuisine": "coffee_shop",
+        "name": "星巴克",
+        "name:en": "Starbucks",
+        "name:zh": "星巴克",
+        "operator": "悠旅生活事業股份有限公司",
+        "phone": "+886 83 622 847",
+        "takeaway": "yes",
+        "website": "https://www.starbucks.com.tw/",
+        "@id": "node/6059234785",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9431019,
+          26.157857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12785980041",
+      "properties": {
+        "amenity": "restaurant",
+        "@id": "node/12785980041",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.943724,
+          26.1605589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091524769",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉福沃村41號",
+        "addr:housenumber": "41",
+        "addr:place": "福沃村",
+        "addr:postcode": "209002",
+        "addr:province": "福建省",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "fax": "+886 836 22659",
+        "name": "九榕閣",
+        "opening_hours": "Mo-Su 10:30-14:00,17:00-21:00",
+        "phone": "+886 836 22888",
+        "ref:vatin": "TW78750350",
+        "@id": "node/7091524769",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9449888,
+          26.158067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4722087227",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽路64號",
+        "addr:housenumber": "64",
+        "addr:province": "福建省",
+        "addr:street": "介壽路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "三六九小館",
+        "phone": "+886 836 26639",
+        "smoking": "no",
+        "@id": "node/4722087227",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9522988,
+          26.158202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576813",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村250號",
+        "addr:housenumber": "250",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "第一餐廳",
+        "opening_hours": "Mo-Su 12:00-19:00",
+        "phone": "+886 836 22023",
+        "@id": "node/7091576813",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.951013,
+          26.156478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576815",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村107-4號",
+        "addr:housenumber": "107-4",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "坊廂玉餐廳",
+        "opening_hours": "Mo-Su 11:00-14:00,16:30-20:00",
+        "phone": "+886 836 22642",
+        "@id": "node/7091576815",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.952462,
+          26.1565835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576816",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "佳佳小吃",
+        "@id": "node/7091576816",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9524037,
+          26.1567242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576817",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村55號",
+        "addr:housenumber": "55",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "name": "天美軒餅店",
+        "phone": "+886 836 22257",
+        "shop": "bakery",
+        "@id": "node/7091576817",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9524316,
+          26.1586026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576818",
+      "properties": {
+        "amenity": "fast_food",
+        "brand": "弘爺漢堡",
+        "brand:en": "Hong Ya Hambuger",
+        "brand:wikidata": "Q105377817",
+        "brand:zh": "弘爺漢堡",
+        "cuisine": "american;breakfast",
+        "name": "弘爺漢堡",
+        "name:en": "Hong Ya Hambuger",
+        "name:ja": "弘爺ハンバーガー",
+        "name:zh": "弘爺漢堡",
+        "operator": "弘爺國際企業股份有限公司",
+        "takeaway": "yes",
+        "@id": "node/7091576818",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9517265,
+          26.1557847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7106031127",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村286號",
+        "addr:housenumber": "286",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "味芳小館",
+        "@id": "node/7106031127",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9515361,
+          26.1560736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8385313324",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "209連江縣南竿鄉介壽村205號",
+        "addr:housenumber": "205",
+        "addr:place": "介壽村",
+        "addr:postcode": "209",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "branch": "馬祖店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 836 22282",
+        "takeaway": "yes",
+        "@id": "node/8385313324",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9520083,
+          26.156269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9198759017",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "四川麻辣店",
+        "@id": "node/9198759017",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9524199,
+          26.1578593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9207260017",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "馬祖小吃",
+        "@id": "node/9207260017",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9520982,
+          26.1564522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10578016041",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "asian;noodles",
+        "name": "阿妹的店",
+        "opening_hours": "Mo-Su 06:00-21:00",
+        "phone": "+886 921 930 108",
+        "@id": "node/10578016041",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9514073,
+          26.1555245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10699130205",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "阿里巴巴",
+        "@id": "node/10699130205",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9516922,
+          26.1564211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10712242705",
+      "properties": {
+        "amenity": "bar",
+        "name": "暖堂Warm Hall",
+        "name:en": "Warm Hall",
+        "@id": "node/10712242705",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9524278,
+          26.1578079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10724674905",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "亞米早餐",
+        "@id": "node/10724674905",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9524242,
+          26.1567705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12320220598",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村245之1號",
+        "addr:housenumber": "245之1",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "醉仙樓",
+        "opening_hours": "Mo-Su 11:30-14:00,17:00-21:00",
+        "phone": "+886 836 26999",
+        "@id": "node/12320220598",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.95141,
+          26.1553892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576809",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉復興村136-1號",
+        "addr:housenumber": "136-1",
+        "addr:place": "復興村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "email": "popo8486@yahoo.com.tw",
+        "name": "蝦寮食堂",
+        "opening_hours": "Mo,We-Su 11:30–13:00,17:00–20:00",
+        "phone": "+886 836 23452",
+        "@id": "node/7091576809",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9524507,
+          26.1632093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4943319321",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "楓樹林小吃",
+        "name:zh": "楓樹林小吃",
+        "@id": "node/4943319321",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9730363,
+          25.9602225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4943319322",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "莒光鄉",
+        "addr:full": "連江縣莒光鄉東莒大坪村28號",
+        "addr:housenumber": "28",
+        "addr:place": "東莒大坪村",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "disused:amenity": "restaurant",
+        "disused:name": "華美美食",
+        "name": "卡蹓嘎逼 (歇業中)",
+        "name:en": "PlayCafe",
+        "name:zh": "卡蹓嘎逼",
+        "phone": "+886 910 010 861",
+        "website": "https://www.facebook.com/MatsuPlayCafe/",
+        "@id": "node/4943319322",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9730558,
+          25.9602501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4943333621",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "華美美食",
+        "name:zh": "華美美食",
+        "@id": "node/4943333621",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9730654,
+          25.96026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4943359221",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "御膳坊餐廳",
+        "name:zh": "御膳坊餐廳",
+        "@id": "node/4943359221",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9735339,
+          25.960374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9206594317",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "國利豆腐店",
+        "@id": "node/9206594317",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9723835,
+          25.9600992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9206620817",
+      "properties": {
+        "amenity": "cafe",
+        "name": "找茶",
+        "@id": "node/9206620817",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9730982,
+          25.9604995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13408424297",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "barbecue",
+        "name": "三加一燒烤",
+        "@id": "node/13408424297",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.960903,
+          26.1667801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7543088986",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "黃金地瓜餃",
+        "name:zh": "坂里古厝黃金地瓜餃",
+        "@id": "node/7543088986",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9742184,
+          26.2167021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4195522294",
+      "properties": {
+        "amenity": "cafe",
+        "name": "家適咖啡",
+        "name:en": "Just Cafe",
+        "name:zh": "家適咖啡",
+        "wheelchair": "no",
+        "@id": "node/4195522294",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.981994,
+          26.22421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091382496",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉芹壁村75號",
+        "addr:housenumber": "75",
+        "addr:place": "芹壁村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "email": "storechips@yahoo.com.tw",
+        "name": "鏡沃小吃",
+        "opening_hours": "Mo-Su 10:00-13:30,16:00-18:30",
+        "phone": "+886 836 55558",
+        "wheelchair": "no",
+        "@id": "node/7091382496",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9818793,
+          26.2242004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7543116185",
+      "properties": {
+        "amenity": "cafe",
+        "name": "芹沃",
+        "wheelchair": "no",
+        "@id": "node/7543116185",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9823843,
+          26.2241476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9204138917",
+      "properties": {
+        "amenity": "cafe",
+        "name": "雲記冰店",
+        "wheelchair": "no",
+        "@id": "node/9204138917",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9820509,
+          26.2241465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6687931037",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "210連江縣北竿鄉芹壁村82號",
+        "addr:housenumber": "82",
+        "addr:place": "芹壁村",
+        "addr:postcode": "210",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "contact:facebook": "https://www.facebook.com/chinbefood/",
+        "name": "芹壁食屋",
+        "name:zh": "芹壁食屋",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "+886 836 55308;+886 912 279 362",
+        "wheelchair": "no",
+        "@id": "node/6687931037",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9819262,
+          26.2243528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4195511458",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿塘岐村149號",
+        "addr:housenumber": "149",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "魚之鄉魚麵行",
+        "phone": "+886 836 55545",
+        "@id": "node/4195511458",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9973425,
+          26.2229583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6052525690",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村182號",
+        "addr:housenumber": "182",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "假日小館",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "+886 836 56227",
+        "@id": "node/6052525690",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9979325,
+          26.223076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6052576985",
+      "properties": {
+        "amenity": "cafe",
+        "brand": "Sharetea",
+        "brand:wikidata": "Q64827032",
+        "cuisine": "bubble_tea",
+        "name": "Sharetea 歇腳亭",
+        "name:en": "Sharetea",
+        "name:zh": "歇腳亭",
+        "takeaway": "yes",
+        "@id": "node/6052576985",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9982097,
+          26.2232638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576819",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村170號",
+        "addr:housenumber": "170",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "alt_name": "好口味小吃",
+        "amenity": "restaurant",
+        "name": "好口味風味小吃",
+        "opening_hours": "Mo-Su 11:00-19:30",
+        "phone": "+886 836 55329",
+        "@id": "node/7091576819",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9975509,
+          26.2231036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576820",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘歧村107號",
+        "addr:housenumber": "107",
+        "addr:place": "塘歧村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "金魚水手作坊",
+        "opening_hours": "Mo-Su 11:00-14:00,16:30-19:30",
+        "phone": "+886 937 142 214",
+        "@id": "node/7091576820",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9970853,
+          26.22312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576821",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村90號",
+        "addr:housenumber": "90",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "饌食小吃館",
+        "phone": "+886 836 55049",
+        "@id": "node/7091576821",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9977291,
+          26.2237167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576822",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村88號",
+        "addr:housenumber": "88",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "龍和閩東風味館",
+        "opening_hours": "Mo-Su 10:30-13:30,16:30-19:00",
+        "phone": "+886 836 55576",
+        "@id": "node/7091576822",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9978551,
+          26.2238045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576824",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村75號",
+        "addr:housenumber": "75",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "韓上樓",
+        "@id": "node/7091576824",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9981622,
+          26.2238683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576825",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村230號",
+        "addr:housenumber": "230",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "依嬤小吃店",
+        "opening_hours": "Mo-Su 11:00-13:30,16:00-18:30",
+        "@id": "node/7091576825",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9981622,
+          26.2240884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091576826",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉中正路223號",
+        "addr:housenumber": "223",
+        "addr:province": "福建省",
+        "addr:street": "中正路",
+        "amenity": "restaurant",
+        "name": "馬祖淡菜",
+        "@id": "node/7091576826",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9983687,
+          26.2240123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9202046817",
+      "properties": {
+        "amenity": "cafe",
+        "name": "百分幸福咖啡廳",
+        "@id": "node/9202046817",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0086559,
+          26.2205158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091524765",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉塘岐村281-1號",
+        "addr:housenumber": "281-1",
+        "addr:place": "塘岐村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "忠漁原味海鮮碳烤",
+        "opening_hours": "Mo-Su 18:00-24:00",
+        "phone": "+886 933 935 994",
+        "reservation": "recommended",
+        "@id": "node/7091524765",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9992077,
+          26.22569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091524766",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉橋仔村99號",
+        "addr:housenumber": "99",
+        "addr:place": "橋仔村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "大雄海之宴",
+        "phone": "+886 928 812 950",
+        "@id": "node/7091524766",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9935931,
+          26.2341817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091524767",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉橋仔村112號",
+        "addr:housenumber": "112",
+        "addr:place": "橋仔村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "橋仔漁村小吃",
+        "opening_hours": "Mo-Su 11:00-14:00,16:30-20:00",
+        "phone": "+886 836 55356",
+        "@id": "node/7091524767",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9939768,
+          26.2347069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091524768",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "北竿鄉",
+        "addr:full": "連江縣北竿鄉橋仔村20號",
+        "addr:housenumber": "20",
+        "addr:place": "橋仔村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "海龍客棧",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "phone": "+886 968 325 271",
+        "@id": "node/7091524768",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9950674,
+          26.2353057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9201824118",
+      "properties": {
+        "amenity": "cafe",
+        "name": "橋仔阿婆",
+        "name:zh": "橋仔阿婆黃金餃",
+        "@id": "node/9201824118",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9936369,
+          26.2352746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10956444108",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "冰涼茶",
+        "@id": "node/10956444108",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.996053,
+          26.2436591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418234",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村69號",
+        "addr:housenumber": "69",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "cuisine": "chicken",
+        "name": "莒興雞排",
+        "@id": "node/7091418234",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.487546,
+          26.3678334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10718111005",
+      "properties": {
+        "amenity": "cafe",
+        "name": "鹹味島合作社",
+        "wheelchair": "no",
+        "@id": "node/10718111005",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4870383,
+          26.3670124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4234978196",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村124號",
+        "addr:housenumber": "124",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "碼頭的麵",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "phone": "+886 8 3677161",
+        "@id": "node/4234978196",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4886774,
+          26.367456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4234978199",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村82號",
+        "addr:housenumber": "82",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "福哥麵館",
+        "opening_hours": "Mo-Su 11:00-11:45, 17:00-19:30",
+        "@id": "node/4234978199",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4883722,
+          26.3675129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4308191638",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村81號",
+        "addr:housenumber": "81",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "承春小館",
+        "@id": "node/4308191638",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.488251,
+          26.3675413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4308191639",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村102號",
+        "addr:housenumber": "102",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "劉家麵店",
+        "@id": "node/4308191639",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4879535,
+          26.3670857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418232",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村131號",
+        "addr:housenumber": "131",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "魚多多海鮮快炒",
+        "opening_hours": "Mo-Su 10:30-20:00",
+        "phone": "+886 836 76382",
+        "@id": "node/7091418232",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4888228,
+          26.3669677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418233",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引島樂華村128號",
+        "addr:housenumber": "128",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "香記小吃店",
+        "opening_hours": "Mo-Su 07:00-20:00",
+        "phone": "+886 836 77191",
+        "@id": "node/7091418233",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.488692,
+          26.3670452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418237",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村121號",
+        "addr:housenumber": "121",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "頂紅風味小火鍋",
+        "phone": "+886 974 052 323",
+        "@id": "node/7091418237",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4885458,
+          26.3674423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418238",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村87號",
+        "addr:housenumber": "87",
+        "addr:place": "中柳村",
+        "amenity": "restaurant",
+        "name": "朝露麵，邂麵囉",
+        "opening_hours": "Mo-Su 11:00-14:00,17:00-20:00",
+        "@id": "node/7091418238",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4885398,
+          26.3674916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418239",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引島中柳村90號",
+        "addr:housenumber": "90",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "長堤－荇菜",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "phone": "+886 836 77365",
+        "@id": "node/7091418239",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4885532,
+          26.3675955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418240",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村110號",
+        "addr:housenumber": "110",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "青葉餐廳",
+        "@id": "node/7091418240",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4888304,
+          26.3676379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418241",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村80號",
+        "addr:housenumber": "80",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "brand": "呷尚寶",
+        "brand:en": "JSP",
+        "brand:wikidata": "Q109996570",
+        "brand:zh": "呷尚寶",
+        "cuisine": "burger",
+        "name": "呷尚寶",
+        "name:en": "JSP",
+        "name:zh": "呷尚寶",
+        "opening_hours": "Mo-Su 5:00-11:00",
+        "phone": "+886 836 76123",
+        "takeaway": "yes",
+        "@id": "node/7091418241",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.488544,
+          26.3669217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418242",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村93號",
+        "addr:housenumber": "93",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "珍膳美餐廳",
+        "@id": "node/7091418242",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4889032,
+          26.3669563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418243",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村135-1號",
+        "addr:housenumber": "135-1",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "泰利食堂",
+        "@id": "node/7091418243",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4889931,
+          26.3670344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418244",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村95號",
+        "addr:housenumber": "95",
+        "addr:place": "樂華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "今友緣餐廳",
+        "opening_hours": "Mo-Su 11:00-14:00,17:00-21:00",
+        "phone": "+886 836 77079",
+        "@id": "node/7091418244",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4896127,
+          26.3670627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418245",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村114號",
+        "addr:housenumber": "114",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "山猴的店",
+        "@id": "node/7091418245",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4882965,
+          26.3670092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091418246",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉樂華村96之1號",
+        "addr:housenumber": "96之1",
+        "addr:place": "榮華村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "烹小鮮餐廳",
+        "@id": "node/7091418246",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4882557,
+          26.3674527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7091524764",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "連江縣東引鄉中柳村42號",
+        "addr:housenumber": "42",
+        "addr:place": "中柳村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "好列豆漿",
+        "wheelchair": "no",
+        "@id": "node/7091524764",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4881457,
+          26.3675852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10716216605",
+      "properties": {
+        "amenity": "fast_food",
+        "name": "國利豆花店",
+        "@id": "node/10716216605",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4883706,
+          26.3669034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10718309605",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "東引鄉",
+        "addr:full": "212連江縣東引鄉樂華村90號",
+        "addr:housenumber": "90",
+        "addr:place": "樂華村",
+        "addr:postcode": "212",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "contact:line": "xme7168z",
+        "cuisine": "bubble_tea",
+        "name": "懂飲",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "phone": "+886 836 77007",
+        "website": "https://www.dongyin.tw/foods/懂飲",
+        "@id": "node/10718309605",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4890667,
+          26.3669699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1138045015",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "儷儐餐廳",
+        "@id": "way/1138045015",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9381679,
+          26.1528559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1355633377",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "taiwanese",
+        "diet:gluten_free": "yes",
+        "diet:halal": "yes",
+        "diet:kosher": "no",
+        "diet:lactose_free": "yes",
+        "diet:pescetarian": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "internet_access": "no",
+        "name": "呷壹鼎臭臭鍋",
+        "phone": "+886 836 25077",
+        "@id": "way/1355633377",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9380965,
+          26.152572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/541811608",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉介壽村84號",
+        "addr:housenumber": "84",
+        "addr:place": "介壽村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "黑丸嫩仙草-馬祖南竿",
+        "@id": "way/541811608",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9525637,
+          26.1575023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1180349208",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "萬家香2店",
+        "@id": "way/1180349208",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9522547,
+          26.155585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1358564287",
+      "properties": {
+        "addr:city": "連江縣",
+        "addr:country": "TW",
+        "addr:district": "南竿鄉",
+        "addr:full": "連江縣南竿鄉復興村72-1號",
+        "addr:housenumber": "72-1",
+        "addr:place": "復興村",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "依嬤的店",
+        "opening_hours": "Mo-Su 11:00-13:30,17:00-19:30",
+        "phone": "+886 912 261 414",
+        "@id": "way/1358564287",
+        "county_code": "TW-LIE",
+        "county_name": "連江縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9529225,
+          26.1635412
+        ]
+      }
+    }
+  ]
+}

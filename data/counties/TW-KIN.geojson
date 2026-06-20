@@ -1,0 +1,3721 @@
+{
+  "type": "FeatureCollection",
+  "generator": "get_data.py",
+  "source": "OpenStreetMap / Overpass API",
+  "timestamp": "2026-03-22T16:56:00Z",
+  "county_code": "TW-KIN",
+  "county_name": "金門縣",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/4817232034",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "三閤院美食館",
+        "@id": "node/4817232034",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.228395,
+          24.4145168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4826425790",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "佳興石蚵料理",
+        "@id": "node/4826425790",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2287343,
+          24.4283622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8444786217",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "嘉年華冰果室",
+        "@id": "node/8444786217",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2375202,
+          24.4345333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10963280305",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "雞本功夫",
+        "phone": "+886 82 362 577",
+        "@id": "node/10963280305",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2378139,
+          24.4342582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4382158416",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "烈嶼鄉",
+        "addr:full": "89441金門縣烈嶼鄉西路35-1號",
+        "addr:housenumber": "35-1",
+        "addr:place": "西路",
+        "addr:postcode": "89441",
+        "addr:province": "福建省",
+        "fax": "+886 82 363 459",
+        "name": "金瑞成貢糖",
+        "phone": "+886 82 363 389",
+        "shop": "bakery",
+        "website": "https://www.kmjrc.com/home.html",
+        "@id": "node/4382158416",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2457751,
+          24.4302361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6585663885",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "新大同餐飲",
+        "@id": "node/6585663885",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2411029,
+          24.4301036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4689116745",
+      "properties": {
+        "shop": "confectionery",
+        "@id": "node/4689116745",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2470955,
+          24.4288715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5439255129",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "烈嶼鄉",
+        "addr:full": "金門縣烈嶼鄉黃厝23-1號",
+        "addr:housenumber": "23-1",
+        "addr:place": "黃厝",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "三層樓芋頭餐廳",
+        "phone": "+886 8 236 2415",
+        "@id": "node/5439255129",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2522225,
+          24.4464952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5512100342",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "烈嶼鄉",
+        "addr:full": "894金門縣烈嶼鄉林湖村羅厝5-5號",
+        "addr:housenumber": "5-5",
+        "addr:postcode": "894",
+        "addr:province": "福建省",
+        "addr:street": "林湖村羅厝",
+        "amenity": "restaurant",
+        "cuisine": "coffee_shop",
+        "name": "坑道芋咖啡",
+        "website": "https://www.facebook.com/%E5%9D%91%E9%81%93%E8%8A%8B%E5%92%96%E5%95%A1-144116812952429/",
+        "@id": "node/5512100342",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.262599,
+          24.4236914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4685288843",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "Joan Ranch",
+        "@id": "node/4685288843",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2864618,
+          24.4157064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4201912492",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "金水食堂 (已停業)",
+        "phone": "+886 919 180 140",
+        "website": "http://www.5657.com.tw/jinsuee/index.htm",
+        "@id": "node/4201912492",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.298342,
+          24.4096102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13575342499",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "夯阿徠牛肉麵",
+        "@id": "node/13575342499",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.297001,
+          24.411072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13575353896",
+      "properties": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "毛澤東奶茶",
+        "@id": "node/13575353896",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2986404,
+          24.4094795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5419211569",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮前水頭15號",
+        "addr:housenumber": "15",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "前水頭",
+        "amenity": "restaurant",
+        "name": "金道地小吃店-蚵仔麵線",
+        "opening_hours": "Mo, We-Su 09:30-18:30",
+        "phone": "+886 8 232 7969",
+        "@id": "node/5419211569",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3001312,
+          24.4092923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13575509783",
+      "properties": {
+        "amenity": "cafe",
+        "cuisine": "tea",
+        "name": "百花洋樓喫茶咖啡",
+        "@id": "node/13575509783",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3148592,
+          24.3993787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4956468224",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "金新園餐廳",
+        "name:zh": "金新園餐廳",
+        "@id": "node/4956468224",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3180574,
+          24.4151804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2475533039",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "全福樓",
+        "wheelchair": "no",
+        "@id": "node/2475533039",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3160646,
+          24.4337017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2801135594",
+      "properties": {
+        "amenity": "cafe",
+        "name": "加州咖啡",
+        "@id": "node/2801135594",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3146248,
+          24.4320399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835983786",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民權路98號",
+        "addr:housenumber": "98",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民權路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "天蓮蔬食",
+        "name:zh": "天蓮蔬食",
+        "phone": "+886 82 311 943",
+        "@id": "node/2835983786",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3163341,
+          24.435095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2836015227",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮光前路39-1號",
+        "addr:housenumber": "39-1",
+        "addr:province": "福建省",
+        "addr:street": "光前路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "淨心園素膳坊",
+        "phone": "+886 82 321 885",
+        "@id": "node/2836015227",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3159297,
+          24.4324205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3743678965",
+      "properties": {
+        "amenity": "bar",
+        "name": "白獅子",
+        "@id": "node/3743678965",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3170566,
+          24.4331223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4041952192",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮莒光路一段59號",
+        "addr:housenumber": "59",
+        "addr:province": "福建省",
+        "addr:street": "莒光路一段",
+        "amenity": "restaurant",
+        "delivery": "no",
+        "name": "蚵嗲之家",
+        "opening_hours": "Fr-We 15:00-18:30",
+        "takeaway": "only",
+        "@id": "node/4041952192",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3184592,
+          24.4313845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4109104489",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民族路146號",
+        "addr:housenumber": "146",
+        "addr:province": "福建省",
+        "addr:street": "民族路",
+        "amenity": "cafe",
+        "cuisine": "japanese",
+        "name": "本町咖啡輕食",
+        "opening_hours": "Th-Mo 11:30-14:00, 17:30-21:00",
+        "phone": "+886 82 316 367",
+        "@id": "node/4109104489",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3177271,
+          24.4302269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4114085189",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "吉祥餐飲",
+        "opening_hours": "10:00-21:30",
+        "takeaway": "yes",
+        "@id": "node/4114085189",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.318589,
+          24.4337923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4185279437",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮莒光路105號",
+        "addr:housenumber": "105",
+        "addr:province": "福建省",
+        "addr:street": "莒光路",
+        "amenity": "restaurant",
+        "cuisine": "chinese;regional",
+        "name": "冬暖夏涼",
+        "opening_hours": "Fr-We 11:00-14:00,17:00-21:00",
+        "phone": "+886 82 311 707",
+        "@id": "node/4185279437",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3170203,
+          24.4326332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4212151121",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮民族路252號",
+        "addr:housenumber": "252",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "民族路",
+        "amenity": "cafe",
+        "branch": "金門民族店",
+        "brand": "85度C",
+        "brand:en": "85°C Bakery Cafe",
+        "brand:wikidata": "Q4644852",
+        "brand:zh": "85度C",
+        "cuisine": "coffee_shop",
+        "fax": "+886 82 371 543",
+        "name": "85度C",
+        "name:en": "85°C Bakery Cafe",
+        "name:zh": "85度C",
+        "opening_hours": "Mo-Su 07:30-23:00",
+        "phone": "+886 82 373 168",
+        "takeaway": "yes",
+        "website": "https://www.85cafe.com/",
+        "@id": "node/4212151121",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3154573,
+          24.4303976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4309218279",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮光前路84-1號",
+        "addr:housenumber": "84-1",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "光前路",
+        "branch": "光前門市",
+        "name": "名記貢糖",
+        "name:zh": "名記貢糖",
+        "opening_hours": "Mo-Su 08:30-22:00",
+        "operator": "名記食品企業有限公司",
+        "phone": "+886 82 322 930",
+        "shop": "bakery",
+        "website": "https://www.minjih.com/",
+        "@id": "node/4309218279",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3149547,
+          24.4332028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4414870174",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民權路131號",
+        "addr:housenumber": "131",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民權路",
+        "amenity": "restaurant",
+        "name": "元之氣早午餐",
+        "phone": "+886 82 325 951",
+        "takeaway": "yes",
+        "website": "http://www.yuangi.com.tw/",
+        "@id": "node/4414870174",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3161889,
+          24.4344522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4426315166",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮莒光路126號",
+        "addr:housenumber": "126",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "莒光路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "永春廣東粥",
+        "name:zh": "永春廣東粥",
+        "opening_hours": "Mo-Su 05:30-13:30",
+        "outdoor_seating": "yes",
+        "phone": "+886 82 327 292",
+        "takeaway": "yes",
+        "@id": "node/4426315166",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3161921,
+          24.4338159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4459743391",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮莒光路26巷16號",
+        "addr:housenumber": "16",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "莒光路26巷",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "梁記火雞肉飯",
+        "name:zh": "梁記火雞肉飯",
+        "outdoor_seating": "no",
+        "takeaway": "yes",
+        "@id": "node/4459743391",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3184601,
+          24.4320451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4593944140",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民權路129號",
+        "addr:housenumber": "129",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民權路",
+        "amenity": "restaurant",
+        "branch": "金城民權旗艦店",
+        "capacity": "60",
+        "cuisine": "chinese",
+        "name": "火鍋世家",
+        "name:zh": "火鍋世家",
+        "opening_hours": "Mo-Su 11:00-14:30,17:00-22:30",
+        "outdoor_seating": "no",
+        "phone": "+886 82 316 595",
+        "website": "http://www.suabu.com.tw/",
+        "@id": "node/4593944140",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3161105,
+          24.4343471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4597428089",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮民族路191號",
+        "addr:housenumber": "191",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "民族路",
+        "amenity": "restaurant",
+        "name": "金一燒餅",
+        "name:zh": "金一燒餅",
+        "@id": "node/4597428089",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3171957,
+          24.43018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4597666590",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮莒光路一段47號",
+        "addr:housenumber": "47",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "莒光路一段",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "珍香肉羹麵",
+        "name:zh": "珍香肉羹麵",
+        "phone": "+886 82 327 088",
+        "@id": "node/4597666590",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3185905,
+          24.4312722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4597685190",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮莒光路一段45號",
+        "addr:housenumber": "45",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "莒光路一段",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "科記廣東粥花生湯",
+        "name:zh": "科記廣東粥花生湯",
+        "opening_hours": "Mo-Su 06:00-12:00",
+        "phone": "+886 82 327 501",
+        "@id": "node/4597685190",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3185459,
+          24.4313014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4683505306",
+      "properties": {
+        "shop": "bakery",
+        "@id": "node/4683505306",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3159824,
+          24.4343245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4683508747",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "@id": "node/4683508747",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3177376,
+          24.4335521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686942890",
+      "properties": {
+        "amenity": "fast_food",
+        "name": "Two peck",
+        "@id": "node/4686942890",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3163745,
+          24.4327932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686943890",
+      "properties": {
+        "amenity": "cafe",
+        "name": "Corner cafe",
+        "@id": "node/4686943890",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.316272,
+          24.4322651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686957735",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮39號",
+        "addr:housenumber": "39",
+        "addr:province": "福建省",
+        "amenity": "fast_food",
+        "cuisine": "italian",
+        "delivery": "yes",
+        "name": "California",
+        "takeaway": "yes",
+        "@id": "node/4686957735",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3158495,
+          24.4325018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686957755",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮光前路46號",
+        "addr:housenumber": "46",
+        "addr:province": "福建省",
+        "addr:street": "光前路",
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "立鼎鐵板燒",
+        "opening_hours": "Mo-Su 10:00-14:00, 17:00-21:30",
+        "phone": "+88682328681",
+        "@id": "node/4686957755",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3158283,
+          24.4326606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686957841",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "@id": "node/4686957841",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3155838,
+          24.4328725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686958765",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "steak",
+        "@id": "node/4686958765",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3151032,
+          24.4331065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4686965648",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "@id": "node/4686965648",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3146994,
+          24.4325903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4813004821",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民族路251號",
+        "addr:housenumber": "251",
+        "addr:province": "福建省",
+        "addr:street": "民族路",
+        "amenity": "restaurant",
+        "cuisine": "seafood",
+        "name": "記德海鮮餐廳",
+        "name:zh": "記德海鮮餐廳",
+        "phone": "+886 82 324 461",
+        "@id": "node/4813004821",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3158502,
+          24.4301693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4814661461",
+      "properties": {
+        "name": "頂好西點麵包廠",
+        "shop": "bakery",
+        "@id": "node/4814661461",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.318085,
+          24.4335442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4817321924",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民權路65-1號",
+        "addr:housenumber": "65-1",
+        "addr:province": "福建省",
+        "addr:street": "民權路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "老六小館",
+        "name:zh": "老六小館",
+        "operator": "陳瑞松",
+        "phone": "+886 82 324 068",
+        "@id": "node/4817321924",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3141402,
+          24.4325415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6565900286",
+      "properties": {
+        "amenity": "fast_food",
+        "name:en": "Miss Korea",
+        "@id": "node/6565900286",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3141371,
+          24.4339026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8392980417",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民族路180巷14號",
+        "addr:housenumber": "14",
+        "addr:province": "福建省",
+        "addr:street": "民族路180巷",
+        "amenity": "cafe",
+        "cuisine": "pie;coffee;tea",
+        "name": "小島賣派郎",
+        "opening_hours": "We-Th 14:30-19:30; Fr-Sa 15:00-21:00; Su 14:30-19:30",
+        "website": "https://www.facebook.com/mikesquiches",
+        "@id": "node/8392980417",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3174479,
+          24.4312533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8407388917",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "滿煎糕",
+        "@id": "node/8407388917",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3174916,
+          24.4331366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8407415117",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "雨川食堂",
+        "@id": "node/8407415117",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.317659,
+          24.4320534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8407415418",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "炸鹹粿",
+        "@id": "node/8407415418",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3185863,
+          24.4313497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10106542142",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮光前路87-2號",
+        "addr:housenumber": "87-2",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "光前路",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "T.I.T 港式茶餐廳",
+        "opening_hours": "Mo,Tu,Th-Sa 11:00-14:00 ,17:30-19:30",
+        "@id": "node/10106542142",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3144357,
+          24.4335686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11041690433",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮莒光路124巷4號",
+        "addr:housenumber": "4",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "莒光路124巷",
+        "amenity": "cafe",
+        "name": "隱室·微光",
+        "opening_hours": "Th-Su 14:30-17:30; Fr-Su 19:30-23:00",
+        "website": "https://linktr.ee/radianceinshadow",
+        "@id": "node/11041690433",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3170375,
+          24.4335432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12923279643",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮環島西路一段96號",
+        "addr:housenumber": "96",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "環島西路一段",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "龍都餐廳",
+        "opening_hours": "08:00-13:00,16:00-20:00",
+        "@id": "node/12923279643",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3209996,
+          24.428441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835983797",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民生路27巷2號",
+        "addr:housenumber": "2",
+        "addr:province": "福建省",
+        "addr:street": "民生路27巷",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "level": "1",
+        "name": "中南海",
+        "phone": "+886 82 321 561",
+        "@id": "node/2835983797",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3192743,
+          24.4346864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835983798",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民族路33號",
+        "addr:housenumber": "33",
+        "addr:province": "福建省",
+        "addr:street": "民族路",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "天恩素食早點",
+        "phone": "+886 82 323 237",
+        "@id": "node/2835983798",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3205667,
+          24.4307205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2868212709",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89348金門縣金城鎮金山路5號",
+        "addr:housenumber": "5",
+        "addr:postcode": "89348",
+        "addr:province": "福建省",
+        "addr:street": "金山路",
+        "branch": "金門樂城店",
+        "facebook": "https://www.facebook.com/magie.du.levain/",
+        "name": "樂凡",
+        "name:zh": "樂凡",
+        "opening_hours": "Mo-Su 10:30-21:00",
+        "phone": "+886 82 398 004",
+        "shop": "bakery",
+        "@id": "node/2868212709",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3219071,
+          24.4290697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2868229320",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89348金門縣金城鎮金山路2巷1弄7號",
+        "addr:housenumber": "7",
+        "addr:postcode": "89348",
+        "addr:province": "福建省",
+        "addr:street": "金山路2巷1弄",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "facebook": "https://www.facebook.com/%E9%87%91%E5%B1%B1%E6%89%BE%E5%92%96%E5%95%A1-233446130012788/",
+        "internet_access": "wlan",
+        "name": "金山找咖啡",
+        "name:zh": "金山找咖啡",
+        "opening_hours": "Mo-Su 12:00-23:00",
+        "phone": "+886 82 375 737",
+        "@id": "node/2868229320",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3218468,
+          24.4294048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3448535626",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮北門里22鄰中興路191號",
+        "addr:hamlet": "北門里",
+        "addr:housenumber": "191",
+        "addr:neighbourhood": "22",
+        "addr:province": "福建省",
+        "addr:street": "中興路",
+        "name": "天王貢糖",
+        "shop": "confectionery",
+        "@id": "node/3448535626",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.319509,
+          24.4343292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3450047683",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮北門里23鄰中興路162號",
+        "addr:hamlet": "北門里",
+        "addr:housenumber": "162",
+        "addr:neighbourhood": "23",
+        "addr:province": "福建省",
+        "addr:street": "中興路",
+        "name": "紅高粱",
+        "note": "candy_shop",
+        "shop": "confectionery",
+        "@id": "node/3450047683",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.319495,
+          24.4341416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3676439416",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民族路93巷5弄35號",
+        "addr:housenumber": "35",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民族路93巷5弄",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "delivery": "no",
+        "name": "三犬西餐廳",
+        "name:zh": "三犬西餐廳",
+        "opening_hours": "Mo-Su 10:00-22:00; Tu off",
+        "phone": "+886 82 325 926",
+        "takeaway": "yes",
+        "@id": "node/3676439416",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.320616,
+          24.4300824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4115553989",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮中興路161巷7號",
+        "addr:housenumber": "7",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "中興路161巷",
+        "amenity": "restaurant",
+        "branch": "金門店",
+        "brand": "四海遊龍",
+        "brand:en": "YuLoong",
+        "brand:wikidata": "Q28417394",
+        "brand:zh": "四海遊龍",
+        "cuisine": "dumplings",
+        "name": "四海遊龍",
+        "name:en": "YuLoong",
+        "name:zh": "四海遊龍",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "phone": "+886 82 312 966",
+        "takeaway": "yes",
+        "website": "http://www.0800224466.com/",
+        "@id": "node/4115553989",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3187096,
+          24.4342372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4115555789",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮中興路161巷6號",
+        "addr:housenumber": "6",
+        "addr:province": "福建省",
+        "addr:street": "中興路161巷",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "大鍋湯",
+        "opening_hours": "We-Mo 10:30-21:00",
+        "phone": "+886 8 231 2508",
+        "takeaway": "yes",
+        "@id": "node/4115555789",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3187104,
+          24.4343104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4302433386",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮浯江北提路9巷7號",
+        "addr:housenumber": "7",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "浯江北堤路9巷",
+        "amenity": "restaurant",
+        "branch": "金門店",
+        "cuisine": "noodle",
+        "name": "甘泉魚麵",
+        "name:zh": "甘泉魚麵",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "phone": "+886 82 322 373",
+        "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://www.fishnoodle.com.tw/",
+        "@id": "node/4302433386",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3209716,
+          24.430099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4302433387",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮浯江北堤路9巷4號",
+        "addr:housenumber": "4",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "浯江北堤路9巷",
+        "amenity": "cafe",
+        "branch": "北堤總店",
+        "cuisine": "coffee_shop",
+        "facebook": "https://www.facebook.com/Mimo-1555683881325202/",
+        "name": "Mimo自烘咖啡鬆餅屋",
+        "opening_hours": "Mo-Su 13:00-22:00",
+        "phone": "+886 82 316 316",
+        "@id": "node/4302433387",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3208697,
+          24.4299476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4504081589",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "樸食",
+        "name:zh": "樸食",
+        "@id": "node/4504081589",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3203099,
+          24.4347496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4597428090",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮民族路93巷5弄1號",
+        "addr:housenumber": "1",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "民族路93巷5弄",
+        "amenity": "restaurant",
+        "name": "標記小吃店",
+        "name:zh": "標記小吃店",
+        "opening_hours": "Mo-Su 06:00-14:00",
+        "phone": "+886 82 325 118",
+        "@id": "node/4597428090",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3194734,
+          24.4299167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4683487536",
+      "properties": {
+        "shop": "bakery",
+        "@id": "node/4683487536",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3198758,
+          24.4331482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4683490736",
+      "properties": {
+        "amenity": "cafe",
+        "beverages": "tea",
+        "brand": "50嵐",
+        "brand:en": "50 Lan",
+        "brand:wikidata": "Q106926258",
+        "brand:zh": "50嵐",
+        "cuisine": "bubble_tea",
+        "name": "50嵐",
+        "name:en": "50 Lan",
+        "name:zh": "50嵐",
+        "shop": "beverages",
+        "takeaway": "yes",
+        "@id": "node/4683490736",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3192617,
+          24.4337992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4685253252",
+      "properties": {
+        "amenity": "cafe",
+        "name": "Boss",
+        "@id": "node/4685253252",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3193634,
+          24.4324768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4685254966",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "@id": "node/4685254966",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.319124,
+          24.4317746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5125612121",
+      "properties": {
+        "amenity": "fast_food",
+        "name": "阿發飯團",
+        "phone": "+886 82 322 246",
+        "@id": "node/5125612121",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3196649,
+          24.4305566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4113230089",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "金門縣金寧鄉湖埔村埔邊131號",
+        "addr:hamlet": "湖埔村",
+        "addr:housenumber": "131",
+        "addr:place": "埔邊",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "十分飽",
+        "opening_hours": "Mo-Sa 09:30-13:30, 17:00-19:30",
+        "payment:cash": "yes",
+        "phone": "+886 82 371 202",
+        "@id": "node/4113230089",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3173578,
+          24.4393083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4309218272",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89344金門縣金城鎮珠浦西路10號",
+        "addr:housenumber": "10",
+        "addr:postcode": "89344",
+        "addr:province": "福建省",
+        "addr:street": "珠浦西路",
+        "amenity": "restaurant",
+        "branch": "金門金城店",
+        "capacity": "125",
+        "cuisine": "barbecue",
+        "fax": "+886 82 311 093",
+        "name": "野宴日式炭火燒肉",
+        "name:zh": "野宴日式炭火燒肉",
+        "opening_hours": "Mo-Fr 11:00-15:00,17:00-22:00; Sa-Su 11:00-22:00",
+        "phone": "+886 82 311 993",
+        "short_name": "野宴",
+        "website": "http://www.yayan.com.tw/yayan/index.html",
+        "@id": "node/4309218272",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3155604,
+          24.4355926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4309218281",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民生路45巷8弄8號",
+        "addr:housenumber": "8",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民生路45巷8弄",
+        "amenity": "restaurant",
+        "branch": "金門金城店",
+        "brand": "老先覺",
+        "cuisine": "chinese",
+        "name": "老先覺麻辣窯燒鍋",
+        "name:zh": "老先覺麻辣窯燒鍋",
+        "opening_hours": "Mo-Su 11:30-15:00,17:00-22:00",
+        "phone": "+886 82 312 564",
+        "short_name": "老先覺",
+        "website": "https://www.oldgod.com.tw/",
+        "@id": "node/4309218281",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3177412,
+          24.436028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4486723290",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮民生路45巷22號",
+        "addr:housenumber": "22",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "民生路45巷",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "福記港式燒臘",
+        "phone": "+886 82 321 119",
+        "@id": "node/4486723290",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3184613,
+          24.4352176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4504037691",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民權路122巷20號",
+        "addr:housenumber": "20",
+        "addr:province": "福建省",
+        "addr:street": "民權路122巷",
+        "amenity": "restaurant",
+        "cuisine": "sandwich",
+        "name": "蝸居",
+        "opening_hours": "Mo-Fr 06:00-11:00; Sa-Su 06:00-11:30",
+        "phone": "+886 82-375661",
+        "@id": "node/4504037691",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3163796,
+          24.4359308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4587300794",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "金門縣金寧鄉埔邊113號",
+        "addr:housenumber": "113",
+        "addr:place": "埔邊",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "name": "大漿 宵夜早餐",
+        "name:zh": "大漿 宵夜早餐",
+        "opening_hours": "Mo-Su 5:00-9:00,18:30-24:00",
+        "payment:cash": "yes",
+        "phone": "+886 82 322 303",
+        "source": "官網",
+        "@id": "node/4587300794",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3172716,
+          24.4392323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4593944139",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民權路104號",
+        "addr:housenumber": "104",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民權路",
+        "name": "金順興燒餅",
+        "name:zh": "金順興燒餅",
+        "opening_hours": "Tu-Su 06:00-11:00",
+        "phone": "+886 82 322 326",
+        "shop": "bakery",
+        "@id": "node/4593944139",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3164683,
+          24.435222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5205227142",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:floor": "1",
+        "addr:full": "89345金門縣金城鎮民生路45巷4弄2號一樓",
+        "addr:housenumber": "2",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民生路45巷4弄",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "delivery": "no",
+        "name": "Venetia 威尼獅義式手作廚房",
+        "opening_hours": "Mo-Su 11:30-20:00",
+        "outdoor_seating": "no",
+        "smoking": "no",
+        "takeaway": "yes",
+        "@id": "node/5205227142",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3186808,
+          24.4357274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4956035121",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "記得餐廳",
+        "name:zh": "記得餐廳",
+        "@id": "node/4956035121",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3115347,
+          24.4472628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2836007402",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮環島北路23號",
+        "addr:housenumber": "23",
+        "addr:province": "福建省",
+        "addr:street": "環島北路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "祥富素食館",
+        "phone": "+886 82 311 276",
+        "@id": "node/2836007402",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3224126,
+          24.4411846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2850457269",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89350金門縣金城鎮民權路228號",
+        "addr:housenumber": "228",
+        "addr:postcode": "89350",
+        "addr:province": "福建省",
+        "addr:street": "民權路",
+        "amenity": "fast_food",
+        "branch": "金門民權店",
+        "brand": "摩斯漢堡",
+        "brand:en": "MOS Burger",
+        "brand:wikidata": "Q1204169",
+        "brand:zh": "摩斯漢堡",
+        "cuisine": "burger",
+        "delivery": "yes",
+        "drive_through": "no",
+        "name": "摩斯漢堡",
+        "name:en": "MOS Burger",
+        "name:zh": "摩斯漢堡",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "operator": "安心食品服務股份有限公司",
+        "phone": "+886 82 324 065",
+        "takeaway": "yes",
+        "website": "https://www.mos.com.tw/",
+        "@id": "node/2850457269",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3204076,
+          24.4394759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3055638131",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "米糕城",
+        "@id": "node/3055638131",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3199144,
+          24.4403654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3257508367",
+      "properties": {
+        "name": "口福麵包",
+        "shop": "bakery",
+        "@id": "node/3257508367",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3188061,
+          24.4356314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3257508368",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民生路45巷1號",
+        "addr:housenumber": "1",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民生路45巷",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "facebook": "https://www.facebook.com/LianChengGuangDongZhou/",
+        "name": "聯成廣東粥",
+        "name:zh": "聯成廣東粥",
+        "opening_hours": "Mo-Su 06:00-13:00",
+        "phone": "+886 82 328 994",
+        "takeaway": "yes",
+        "@id": "node/3257508368",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3188919,
+          24.4355435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3257508369",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民生路45巷5號",
+        "addr:housenumber": "5",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民生路45巷",
+        "amenity": "fast_food",
+        "branch": "金門金城店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 82 372 205",
+        "takeaway": "yes",
+        "website": "http://tw.8way.com.tw/",
+        "@id": "node/3257508369",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3187846,
+          24.4354458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3743676091",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民生路45巷3號",
+        "addr:housenumber": "3",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民生路45巷",
+        "amenity": "restaurant",
+        "branch": "金門店",
+        "facebook": "https://www.facebook.com/toastandforest082316377/",
+        "internet_access": "wlan",
+        "name": "土司森林",
+        "name:zh": "土司森林",
+        "opening_hours": "Mo-Th 06:00-13:00,17:30-19:30; Fr-Su 06:00-13:30,17:30-20:00; Tu off",
+        "phone": "+886 82 316 377",
+        "website": "http://tandf.com.tw/",
+        "@id": "node/3743676091",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3188459,
+          24.4355056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4421888845",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89345金門縣金城鎮民生路37-3號",
+        "addr:housenumber": "37-3",
+        "addr:postcode": "89345",
+        "addr:province": "福建省",
+        "addr:street": "民生路",
+        "amenity": "cafe",
+        "branch": "金門店",
+        "brand": "清心福全",
+        "brand:en": "Ching Shin",
+        "brand:wikidata": "Q10391229",
+        "brand:wikipedia": "zh:清心福全冷飲站",
+        "brand:zh": "清心福全",
+        "cuisine": "bubble_tea",
+        "name": "清心福全",
+        "name:en": "Ching Shin",
+        "name:zh": "清心福全",
+        "operator": "清心福全股份有限公司",
+        "phone": "+886 82 375 113",
+        "shop": "beverages",
+        "takeaway": "yes",
+        "website": "https://www.chingshin.tw/",
+        "@id": "node/4421888845",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3190733,
+          24.4354563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5412039685",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮環島北路一段40號",
+        "addr:housenumber": "40",
+        "addr:province": "福建省",
+        "addr:street": "環島北路一段",
+        "amenity": "restaurant",
+        "cuisine": "hotpot",
+        "name": "檸檬香茅火鍋店",
+        "opening_hours": "Mo-Su 11:00-15:00, 17:00-22:00",
+        "phone": "+88682372234",
+        "website": "lemon-grass.com.tw",
+        "@id": "node/5412039685",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3223038,
+          24.4406586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6579720387",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "福建滷味",
+        "@id": "node/6579720387",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3218942,
+          24.4404458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6994187585",
+      "properties": {
+        "amenity": "cafe",
+        "name": "蜉蝣咖啡",
+        "@id": "node/6994187585",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3208352,
+          24.4380735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11021309227",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮民生路37-2號",
+        "addr:housenumber": "37-2",
+        "addr:province": "福建省",
+        "addr:street": "民生路",
+        "amenity": "restaurant",
+        "brand": "必勝客",
+        "brand:en": "Pizza Hut",
+        "brand:wikidata": "Q191615",
+        "brand:zh": "必勝客",
+        "cuisine": "pizza",
+        "name": "必勝客",
+        "name:en": "Pizza Hut",
+        "name:zh": "必勝客",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "operator": "富利餐飲股份有限公司",
+        "operator:en": "JARDINE FOOD SERVICES (TAIWAN) CO., LTD.",
+        "operator:zh": "富利餐飲股份有限公司",
+        "@id": "node/11021309227",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3190991,
+          24.4353767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12923164410",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮環島北路一段15號",
+        "addr:housenumber": "15",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "環島北路一段",
+        "amenity": "restaurant",
+        "branch": "金城分店",
+        "cuisine": "seafood",
+        "name": "信源海產店",
+        "opening_hours": "11:00-14:00,17:00-21:00; Th off",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:notes": "yes",
+        "phone": "+886 82 371437",
+        "takeaway": "yes",
+        "@id": "node/12923164410",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3221627,
+          24.4410147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12923164411",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "893金門縣金城鎮環島北路一段25號",
+        "addr:housenumber": "25",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "環島北路一段",
+        "amenity": "cafe",
+        "branch": "金門金城店",
+        "brand": "迷客夏",
+        "brand:en": "Milkshop",
+        "brand:wikidata": "Q67934215",
+        "brand:zh": "迷客夏",
+        "cuisine": "bubble_tea",
+        "name": "迷客夏",
+        "name:en": "Milkshop",
+        "name:zh": "迷客夏",
+        "opening_hours": "10:00-21:00",
+        "outdoor_seating": "no",
+        "phone": "+886 82 311338",
+        "takeaway": "yes",
+        "website": "https://www.milksha.com/",
+        "@id": "node/12923164411",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3224279,
+          24.4412023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5415716180",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "金門縣金寧鄉伯玉路一段218-6號",
+        "addr:housenumber": "218-6",
+        "addr:province": "福建省",
+        "addr:street": "伯玉路一段",
+        "amenity": "restaurant",
+        "name": "無鍋底火鍋",
+        "opening_hours": "Mo-Su 17:00-00:00",
+        "phone": "+886 8 232 8398",
+        "website": "https://www.wuguodi.com/",
+        "@id": "node/5415716180",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3266144,
+          24.435339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4334953491",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "89250金門縣金寧鄉大學路1號",
+        "addr:housenumber": "1",
+        "addr:postcode": "89250",
+        "addr:province": "福建省",
+        "addr:street": "大學路",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop;breakfast",
+        "name": "Lin+咖啡",
+        "@id": "node/4334953491",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3218574,
+          24.448177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5439284365",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:floor": "1",
+        "addr:full": "89244金門縣金寧鄉環島西路二段485巷2弄17號一樓",
+        "addr:housenumber": "17",
+        "addr:postcode": "89244",
+        "addr:province": "福建省",
+        "addr:street": "環島西路二段485巷2弄",
+        "amenity": "restaurant",
+        "name": "浯洲金鼎燒鍋",
+        "opening_hours": "Mo-Su 10:30-23:00",
+        "phone": "+886 8 232 1089",
+        "website": "https://www.facebook.com/ismebrandon1220/?hc_ref=ARSZ9rpy7nfxz_lJa1xndlD9BDvnppKicSmAlgC3srOyaL-esaET9eQDd7Yp8JB2IaQ&fref=nf",
+        "@id": "node/5439284365",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3207744,
+          24.4479521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2866320611",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "海鱻城",
+        "@id": "node/2866320611",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3489254,
+          24.4301272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5811452040",
+      "properties": {
+        "amenity": "cafe",
+        "name": "星巴克金門伯玉門市",
+        "@id": "node/5811452040",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3377686,
+          24.4402509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12923162173",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "892金門縣金寧鄉伯玉路二段297號",
+        "addr:housenumber": "297",
+        "addr:postcode": "892",
+        "addr:province": "福建省",
+        "addr:street": "伯玉路二段",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "branch": "伯玉旗艦店",
+        "cuisine": "beef;regional",
+        "name": "喬安牧場",
+        "opening_hours": "11:00-14:00,17:00-21:00",
+        "phone": "+886 82 326594",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "@id": "node/12923162173",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3399724,
+          24.440659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13575342447",
+      "properties": {
+        "amenity": "cafe",
+        "name": "寂寞山芭地",
+        "@id": "node/13575342447",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3379604,
+          24.4466785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4298578492",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "89250金門縣金寧鄉頂堡52-10號",
+        "addr:housenumber": "52",
+        "addr:place": "頂堡",
+        "addr:postcode": "89250",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "name": "吉得堡早餐",
+        "phone": "+886 82 327 960",
+        "takeaway": "yes",
+        "@id": "node/4298578492",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3391127,
+          24.4475468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13575342474",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "頂堡寶早餐店",
+        "@id": "node/13575342474",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3389027,
+          24.4477039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4690115996",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "Joan Ranch",
+        "@id": "node/4690115996",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3679432,
+          24.4357027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4532154189",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮信義新村88-40號",
+        "addr:housenumber": "88-40",
+        "addr:province": "福建省",
+        "addr:street": "信義新村",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop;cake;diner",
+        "name": "黑屋手作廚房",
+        "opening_hours": "Mo-Tu, Th-Fr 15:00-21:00; Sa-Su 12:00-21:00",
+        "phone": "+886 82 330 831",
+        "website": "https://www.facebook.com/Blackhouse8840/",
+        "@id": "node/4532154189",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4048841,
+          24.434391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3496950102",
+      "properties": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "成功鍋貼館",
+        "name:en": "Kuo Tie",
+        "name:zh": "成功鍋貼館",
+        "@id": "node/3496950102",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3900793,
+          24.4395255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4958243121",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "佑昇生億飲食店",
+        "name:zh": "佑昇生億飲食店",
+        "phone": "+886 82 332229",
+        "@id": "node/4958243121",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3913455,
+          24.4402125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6581230289",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "俊輝碳烤",
+        "@id": "node/6581230289",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4190687,
+          24.4338176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835983799",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮復興路45號",
+        "addr:housenumber": "45",
+        "addr:province": "福建省",
+        "addr:street": "復興路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "level": "1",
+        "name": "好媽媽素食館",
+        "phone": "+886 82 332 349",
+        "@id": "node/2835983799",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4161971,
+          24.441144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2836007403",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮中正路11號",
+        "addr:housenumber": "11",
+        "addr:province": "福建省",
+        "addr:street": "中正路",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "only",
+        "name": "喜鄉園蔬食",
+        "phone": "+886 82 330 553",
+        "@id": "node/2836007403",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4162922,
+          24.44044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4593844489",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "891金門縣金湖鎮復興路3號",
+        "addr:housenumber": "3",
+        "addr:postcode": "891",
+        "addr:province": "福建省",
+        "addr:street": "復興路",
+        "amenity": "restaurant",
+        "cuisine": "noodle",
+        "name": "談天樓",
+        "opening_hours": "Th-Tu 09:00-18:00",
+        "phone": "+886 82 332 766",
+        "@id": "node/4593844489",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4168832,
+          24.4407643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4593918396",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮復興路5號",
+        "addr:housenumber": "5",
+        "addr:province": "福建省",
+        "addr:street": "復興路",
+        "amenity": "restaurant",
+        "cuisine": "chinese;noodles",
+        "name": "喜相逢",
+        "@id": "node/4593918396",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.416859,
+          24.4407765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8385313386",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "891金門縣金湖鎮中正路24號",
+        "addr:housenumber": "24",
+        "addr:postcode": "891",
+        "addr:province": "福建省",
+        "addr:street": "中正路",
+        "amenity": "fast_food",
+        "branch": "金門金湖店",
+        "brand": "八方雲集",
+        "brand:en": "Eight Way",
+        "brand:wikidata": "Q28417381",
+        "brand:wikipedia": "zh:八方雲集",
+        "brand:zh": "八方雲集",
+        "cuisine": "dumplings",
+        "name": "八方雲集",
+        "name:en": "Eight Way",
+        "name:zh": "八方雲集",
+        "phone": "+886 82 335 504",
+        "takeaway": "yes",
+        "@id": "node/8385313386",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.416162,
+          24.440678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3496956634",
+      "properties": {
+        "amenity": "cafe",
+        "name": "Hómee Café 好響咖啡",
+        "@id": "node/3496956634",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4192402,
+          24.4394986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11021309226",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮太湖路二段198號",
+        "addr:housenumber": "198",
+        "addr:province": "福建省",
+        "addr:street": "太湖路二段",
+        "amenity": "fast_food",
+        "branch": "昇恆昌金湖廣場店",
+        "brand": "麥當勞",
+        "brand:en": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "brand:zh": "麥當勞",
+        "brand:zh-Hant": "麥當勞",
+        "cuisine": "burger",
+        "name": "麥當勞",
+        "name:en": "McDonald's",
+        "name:zh": "麥當勞",
+        "name:zh-Hant": "麥當勞",
+        "opening_hours": "24/7",
+        "takeaway": "yes",
+        "@id": "node/11021309226",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4187279,
+          24.4390867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8444506917",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮黃海路7號",
+        "addr:housenumber": "7",
+        "addr:province": "福建省",
+        "addr:street": "黃海路",
+        "amenity": "restaurant",
+        "name": "榕榕園",
+        "phone": "+886 82 331 993",
+        "@id": "node/8444506917",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4147243,
+          24.4429837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11914957643",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮黃海路5號",
+        "addr:housenumber": "5",
+        "addr:province": "福建省",
+        "addr:street": "黃海路",
+        "amenity": "cafe",
+        "branch": "山外店",
+        "cuisine": "bubble_tea",
+        "name": "軒韻手作茶飲",
+        "@id": "node/11914957643",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.414667,
+          24.4429185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4201906096",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "89142金門縣金湖鎮安民村2號",
+        "addr:housenumber": "2",
+        "addr:place": "安民",
+        "addr:postcode": "89142",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "鴻美餐飲百貨",
+        "opening_hours": "Mo-Su 10:00-15:00,17:00-20:00; Sa 10:00-15:00",
+        "phone": "+886 82 332 600",
+        "takeaway": "yes",
+        "@id": "node/4201906096",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4313818,
+          24.4462892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12923112691",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "891金門縣金湖鎮惠民富康農莊17號",
+        "addr:housenumber": "17",
+        "addr:postcode": "891",
+        "addr:province": "福建省",
+        "addr:street": "惠民富康農莊",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "contact:facebook": "https://www.facebook.com/kinyan2021",
+        "contact:instagram": "https://www.instagram.com/kinyan_2021/",
+        "cuisine": "beef;regional",
+        "name": "金牪餐廳",
+        "opening_hours": "11:30-14:30,17:00-20:00; We off",
+        "phone": "+886 8 2333320",
+        "takeaway": "yes",
+        "website": "https://cms.kinyanlab.com/",
+        "@id": "node/12923112691",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.438442,
+          24.4334332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5239314068",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "89244金門縣金寧鄉湖下220號16",
+        "addr:housenumber": "220",
+        "addr:place": "湖下",
+        "addr:postcode": "89244",
+        "addr:province": "福建省",
+        "addr:unit": "16",
+        "amenity": "cafe",
+        "description": "民宿",
+        "name": "湖下臻美",
+        "@id": "node/5239314068",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3075936,
+          24.4581273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376515194",
+      "properties": {
+        "amenity": "cafe",
+        "name": "咖州咖啡（大學店）",
+        "@id": "node/3376515194",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3246273,
+          24.4485067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8420013618",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "三嬸婆蚵爹",
+        "@id": "node/8420013618",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3071575,
+          24.4777478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8435074220",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "聯泰",
+        "@id": "node/8435074220",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3324057,
+          24.4543853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4298578494",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金寧鄉",
+        "addr:full": "89250金門縣金寧鄉頂堡133-6號",
+        "addr:housenumber": "133-6",
+        "addr:place": "頂堡",
+        "addr:postcode": "89250",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "thai",
+        "facebook": "https://www.facebook.com/%E9%87%91%E6%B3%B0%E6%A3%A7-1528227950745715/",
+        "name": "金泰棧",
+        "opening_hours": "Mo-Su 11:00-22:00",
+        "phone": "+886 82 325 995",
+        "@id": "node/4298578494",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3391946,
+          24.4483294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2849711824",
+      "properties": {
+        "amenity": "cafe",
+        "internet_access": "yes",
+        "name": "金門花園",
+        "@id": "node/2849711824",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3847738,
+          24.4484034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4201899991",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "閩南金門燒餅",
+        "@id": "node/4201899991",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.413119,
+          24.4897511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4681540534",
+      "properties": {
+        "shop": "bakery",
+        "@id": "node/4681540534",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4138651,
+          24.4893104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4681540804",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "Woo",
+        "website": "https://www.wu-tau.com/",
+        "@id": "node/4681540804",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4138532,
+          24.4883615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4685220010",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金沙鎮",
+        "addr:full": "金門縣金沙鎮1號",
+        "addr:housenumber": "1",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "cuisine": "breakfast",
+        "opening_hours": "Tu-Su 05:30-11:00",
+        "@id": "node/4685220010",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.414091,
+          24.4887833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8420024318",
+      "properties": {
+        "amenity": "restaurant",
+        "name": "貝蕾納",
+        "name:zh": "貝蕾納廚坊",
+        "@id": "node/8420024318",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4133418,
+          24.4891131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4683249059",
+      "properties": {
+        "amenity": "cafe",
+        "mapillary": "376191320297157",
+        "name": "Fountain coffee",
+        "@id": "node/4683249059",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4406198,
+          24.5038969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4683254766",
+      "properties": {
+        "amenity": "restaurant",
+        "@id": "node/4683254766",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4406981,
+          24.5041557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1116421076",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "烈嶼鄉",
+        "addr:full": "894金門縣烈嶼鄉雙口10-2號",
+        "addr:housenumber": "10-2",
+        "addr:place": "雙口",
+        "addr:postcode": "894",
+        "addr:province": "福建省",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "鄰家廚房",
+        "phone": "082363420",
+        "@id": "way/1116421076",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2303482,
+          24.4392359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1073256350",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "高粱酒香腸",
+        "@id": "way/1073256350",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3195832,
+          24.389971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1443489517",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "金門縣金城鎮金水里5鄰前水頭42號",
+        "addr:hamlet": "金水里",
+        "addr:housenumber": "42",
+        "addr:neighbourhood": "5",
+        "addr:place": "前水頭",
+        "addr:province": "福建省",
+        "amenity": "cafe",
+        "building": "house",
+        "name": "風獅爺文物坊",
+        "name:en": "Wind Lion God Café Shop",
+        "name:zh": "風獅爺文物坊",
+        "source": "local knowledge",
+        "tourism": "attraction",
+        "@id": "way/1443489517",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.298662,
+          24.4094994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/485524555",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:floor": "1",
+        "addr:full": "893金門縣金城鎮民族路318巷5號一樓",
+        "addr:housenumber": "5",
+        "addr:postcode": "893",
+        "addr:province": "福建省",
+        "addr:street": "民族路318巷",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "noodle",
+        "name": "牛家莊",
+        "name:fr": "le restaurant du village boeuf",
+        "opening_hours": "11:00-14:30; 17:00-21:30",
+        "phone": "+886 8 232 0099",
+        "@id": "way/485524555",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.31425,
+          24.4309735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/379681342",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional",
+        "level": "1",
+        "name": "國慶飯店",
+        "@id": "way/379681342",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3217696,
+          24.4274184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/330661224",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "盈春閣",
+        "@id": "way/330661224",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3293135,
+          24.4267039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/330661267",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "金麒麟",
+        "@id": "way/330661267",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3279944,
+          24.4265219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/408116839",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金城鎮",
+        "addr:full": "89347金門縣金城鎮模範街15號",
+        "addr:housenumber": "15",
+        "addr:postcode": "89347",
+        "addr:province": "福建省",
+        "addr:street": "模範街",
+        "amenity": "restaurant",
+        "building": "residential",
+        "building:levels": "2",
+        "facebook": "https://www.facebook.com/%E9%87%91%E9%96%80%E6%A8%A1%E7%AF%84%E8%A1%97-%E9%98%BF%E5%85%AC%E3%84%9F%E8%B1%86%E8%8A%B1-469084109947561/",
+        "name": "阿公ㄟ豆花",
+        "opening_hours": "Tu-Su 10:00-20:00",
+        "phone": "+886 82 325 870",
+        "takeaway": "yes",
+        "@id": "way/408116839",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3193774,
+          24.4318184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1393195099",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "891金門縣金湖鎮金湖鎮漁村160號",
+        "addr:housenumber": "160",
+        "addr:postcode": "891",
+        "addr:province": "福建省",
+        "addr:street": "金湖鎮漁村",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "beef_noodle",
+        "name": "良金牧場 (工廠總店-附設酒糟牛肉麵特色餐廳)",
+        "opening_hours": "Mo-Su 10:30-19:30",
+        "phone": "+886 8 233 7427",
+        "website": "https://www.liangjinfarm.com/",
+        "@id": "way/1393195099",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4065226,
+          24.437392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/330220933",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金湖鎮",
+        "addr:full": "金門縣金湖鎮湖前5-10號",
+        "addr:housenumber": "5-10",
+        "addr:province": "福建省",
+        "addr:street": "湖前",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "紅龍餐廳",
+        "opening_hours": "10:00 - 14:00, 15:30 - 21:00",
+        "phone": "+886 82 332511",
+        "website": "https://www.facebook.com/call.082.332511/info?tab=overview",
+        "@id": "way/330220933",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4132933,
+          24.4383876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1436756228",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "新天地海產店",
+        "@id": "way/1436756228",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4696414,
+          24.4478875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/477494262",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "石蚵之家美食館",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "phone": "+886 82 324 757",
+        "takeaway": "yes",
+        "@id": "way/477494262",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3175734,
+          24.4765349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/325867881",
+      "properties": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "@id": "way/325867881",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4172516,
+          24.4631652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/330733837",
+      "properties": {
+        "addr:city": "金門縣",
+        "addr:country": "TW",
+        "addr:district": "金沙鎮",
+        "addr:full": "金門縣金沙鎮山西22號",
+        "addr:housenumber": "22",
+        "addr:province": "福建省",
+        "addr:street": "山西",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "chinese",
+        "name": "山西拌麵長榮商行",
+        "opening_hours": "11:00-22:00",
+        "phone": "+886 82 351779",
+        "@id": "way/330733837",
+        "county_code": "TW-KIN",
+        "county_name": "金門縣"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4301334,
+          24.5028038
+        ]
+      }
+    }
+  ]
+}
